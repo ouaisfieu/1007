@@ -1,0 +1,71 @@
+# 1007 — le renseignement vu de Bruxelles
+
+**1007** (le code postal de Bruxelles-Ville, et un clin d'œil à 007) est un site pédagogique et interactif sur le renseignement, l'espionnage et l'ingérence à Bruxelles, capitale de l'UE et siège de l'OTAN.
+
+Le site ne se contente pas de restituer : il **analyse**, à la manière d'un service d'analyse, avec des jugements clés, des probabilités estimatives et des niveaux de confiance explicites. Tout repose sur des **sources ouvertes publiées**, citées et cotées.
+
+## Contenu de la première version
+
+| Rubrique | Contenu |
+|---|---|
+| Dossiers | 12 affaires : Justus Lipsius (2003), SWIFT, Belgacom, Assadi, enquêtes « chinoises » 2020, expulsions russes 2022, Qatargate, Creyelman, Voice of Europe, Huawei, réseau hongrois, SHAPE 2026 |
+| Analyses | Évaluation de fond « nid d'espions », note sur les modes opératoires, note réflexive sur les angles morts, guide de vigilance |
+| Acteurs | VSSE, SGRS, Comité R, OCAM, EU INTCEN, OTAN |
+| Cadre légal | Lois de 1991, 1998, 2010, réforme pénale 2024, Convention de Vienne |
+| Méthode | Cycle du renseignement, cotation des sources, probabilités et confiance, biais, ACH |
+| Interactif | Chronologie filtrable, carte Leaflet, recherche Pagefind, outils (calibration, cotation, matrice ACH sur cas fictif) |
+
+## Stack
+
+- [Eleventy 3](https://www.11ty.dev/) (générateur statique, Markdown + Nunjucks)
+- [Pagefind](https://pagefind.app/) (recherche entièrement statique)
+- [Leaflet](https://leafletjs.com/) + tuiles OpenStreetMap (carte)
+- Aucun framework JS, aucun traceur ; JavaScript léger et progressif
+- Déploiement GitHub Pages via GitHub Actions
+
+## Développer
+
+```bash
+npm install
+npm run dev        # serveur local avec rechargement : http://localhost:8080
+npm run build      # site statique dans _site/ + index de recherche
+npm test           # build + validation (sources, chronologie, liens internes)
+```
+
+La recherche n'est disponible qu'après `npm run build` (l'index Pagefind est généré à ce moment-là).
+
+## Publier sur GitHub Pages
+
+1. Dans les réglages du dépôt : **Settings → Pages → Source : GitHub Actions**.
+2. Chaque push sur `main` construit, valide et publie le site (workflow `.github/workflows/deploy.yml`).
+3. Chaque pull request est construite et validée sans être publiée.
+
+Le préfixe d'URL (`/1007/`) est géré automatiquement via la variable `PATH_PREFIX`.
+
+## Arborescence
+
+```
+src/
+  _data/            données structurées
+    sources.json    bibliographie (une entrée = une source cotée A–F)
+    chronologie.json
+    lieux.json      points de la carte
+    glossaire.json
+    site.json       navigation, statuts, catégories
+  _includes/layouts gabarits (base, fiche)
+  dossiers/         une affaire = un fichier Markdown
+  analyses/         produits d'analyse originaux
+  acteurs/  methode/  cadre-legal/  ...
+  assets/           CSS et JS
+scripts/valider.mjs contrôle qualité exécuté en CI
+```
+
+## Contribuer
+
+Voir [CONTRIBUTING.md](CONTRIBUTING.md) et la [charte éditoriale](src/a-propos/index.md). Règle d'or : **pas de fait sans source**.
+
+## Licences
+
+- Code : MIT
+- Contenu rédactionnel : CC BY-SA 4.0
+- Les sources citées restent la propriété de leurs auteurs.

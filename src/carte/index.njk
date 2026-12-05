@@ -1,0 +1,25 @@
+---
+title: "Carte"
+layout: layouts/base.njk
+description: "Carte interactive des lieux du renseignement à Bruxelles et en Belgique : institutions, lieux d'affaires, tribunaux."
+---
+<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">
+<header class="hero">
+  <p class="fiche__surtitre">Cartographie</p>
+  <h1>La géographie d'un carrefour</h1>
+  <p class="chapo">Les lieux évoqués dans les dossiers du site. Les positions sont <strong>indicatives</strong> (précision indiquée pour chaque point) : ce site ne publie ni adresses privées ni emplacements sensibles non publics.</p>
+</header>
+<div class="filtres" role="group" aria-label="Filtrer les lieux">
+  <label><input type="checkbox" data-filtre="institution" checked> Institutions</label>
+  <label><input type="checkbox" data-filtre="affaire" checked> Lieux d'affaires</label>
+  <label><input type="checkbox" data-filtre="justice" checked> Justice</label>
+</div>
+<div id="carte" role="region" aria-label="Carte interactive"></div>
+<div class="legende"><span><i style="background:#1f4e79"></i>Institution</span><span><i style="background:#a3201b"></i>Lieu d'affaire</span><span><i style="background:#9a6700"></i>Justice</span></div>
+<h2>Liste des lieux</h2>
+<ul>
+{% for l in lieux %}<li><strong>{{ l.nom }}</strong> ({{ l.precision }}) — {{ l.texte }} {% for lk in l.liens %}<a href="{{ lk[1] }}">{{ lk[0] }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</li>{% endfor %}
+</ul>
+<script id="lieux-data" type="application/json">{{ lieux | json | safe }}</script>
+<script src="/assets/vendor/leaflet/leaflet.js" defer></script>
+<script src="/assets/js/carte.js" defer></script>

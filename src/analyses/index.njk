@@ -1,0 +1,21 @@
+---
+title: "Analyses"
+layout: layouts/base.njk
+description: "Évaluations, notes et guides originaux, rédigés selon les standards d'un service d'analyse : jugements clés, probabilités, niveaux de confiance."
+---
+<header class="hero">
+  <p class="fiche__surtitre">Production d'analyse</p>
+  <h1>Analyses originales</h1>
+  <p class="chapo">Ici, le site ne restitue plus : il <strong>évalue</strong>. Chaque produit pose une question, formule des jugements clés avec leur <a href="/methode/probabilites/">probabilité et leur niveau de confiance</a>, expose ses hypothèses alternatives et ses lacunes.</p>
+</header>
+<ul class="grille">
+{% for p in collections.analyses %}
+  <li><a class="carte-item" href="{{ p.url }}">
+    <span class="meta">{{ p.data.reference }}</span>
+    <h3>{{ p.data.title }}</h3>
+    <p>{{ p.data.description }}</p>
+    <span><span class="badge badge--conf-{{ p.data.confiance }}">{{ p.data.confiance | confianceLabel }}</span></span>
+  </a></li>
+{% endfor %}
+  <li><a class="carte-item" href="/outils/#ach"><span class="meta">1007/EX — exercice</span><h3>Cas fictif « Atomium »</h3><p>Une matrice d'analyse des hypothèses concurrentes à remplir soi-même.</p></a></li>
+</ul>

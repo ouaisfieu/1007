@@ -1,0 +1,29 @@
+{
+  "name": "1007",
+  "version": "1.0.0",
+  "description": "1007 — le renseignement vu de Bruxelles : site pédagogique en sources ouvertes",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy && pagefind --site _site",
+    "check": "node scripts/valider.mjs",
+    "test": "npm run build && node scripts/valider.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ouaisfieu/1007.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ouaisfieu/1007/issues"
+  },
+  "homepage": "https://github.com/ouaisfieu/1007#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "leaflet": "^1.9.4",
+    "markdown-it": "^15.0.3",
+    "pagefind": "^1.6.0"
+  },
+  "type": "module"
+}

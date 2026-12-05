@@ -1,0 +1,46 @@
+{% extends "layouts/base.njk" %}
+{% block contenu %}
+{% set refs = content | sourcesCitees %}
+<article class="fiche fiche--{{ type or 'page' }}">
+  <header class="fiche__entete">
+    {% if reference %}<p class="fiche__ref">{{ reference }}</p>{% endif %}
+    {% if surtitre %}<p class="fiche__surtitre">{{ surtitre }}</p>{% endif %}
+    <h1>{{ title }}</h1>
+    {% if chapo %}<p class="chapo">{{ chapo }}</p>{% endif %}
+    <dl class="fiche__meta">
+      {% if periode %}<div><dt>Période</dt><dd>{{ periode }}</dd></div>{% endif %}
+      {% if acteurs %}<div><dt>Acteurs</dt><dd>{{ acteurs | join(", ") }}</dd></div>{% endif %}
+      {% if statut %}<div><dt>Statut</dt><dd><span class="badge badge--statut-{{ statut }}" title="{{ site.statuts[statut].desc }}">{{ site.statuts[statut].label }}</span></dd></div>{% endif %}
+      {% if confiance %}<div><dt>Confiance globale</dt><dd><a href="/a-propos/#confiance" class="badge badge--conf-{{ confiance }}">{{ confiance | confianceLabel }}</a></dd></div>{% endif %}
+      {% if maj %}<div><dt>Mise à jour</dt><dd>{{ maj | dateFr }}</dd></div>{% endif %}
+    </dl>
+  </header>
+  {% if enBref %}
+  <section class="enbref" aria-label="En bref">
+    <h2>En bref</h2>
+    <ul>{% for p in enBref %}<li>{{ p | safe }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  <div class="fiche__corps prose">
+    {{ content | safe }}
+  </div>
+  {% if refs.length %}
+  <section class="biblio" id="sources">
+    <h2>Sources citées</h2>
+    <ol>
+    {% for s in refs %}
+      <li id="src-{{ s.id }}">
+        <span class="badge badge--fiab-{{ s.fiabilite }}" title="Fiabilité de la source (voir la charte)">{{ s.fiabilite }}</span>
+        {{ s.editeur }}, « <a href="{{ s.url }}" rel="noopener external">{{ s.titre }}</a> », {{ s.date | dateFr }}{% if s.langue != "fr" %} <small>[{{ s.langue }}]</small>{% endif %}.
+        {% if s.note %}<small class="biblio__note">{{ s.note }}</small>{% endif %}
+      </li>
+    {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+  {% if voirAussi %}
+  <section class="voiraussi"><h2>Voir aussi</h2><ul>{% for l in voirAussi %}<li><a href="{{ l[1] }}">{{ l[0] }}</a></li>{% endfor %}</ul></section>
+  {% endif %}
+  <p class="fiche__contribuer"><a href="{{ site.depot }}/edit/main/{{ page.inputPath | replace('./', '') }}">Proposer une correction</a> — une erreur, une source manquante ? Le contenu est ouvert aux contributions.</p>
+</article>
+{% endblock %}

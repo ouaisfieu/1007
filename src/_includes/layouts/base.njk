@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.titre }} — {{ site.sousTitre }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>◉</text></svg>">
+{% block head %}{% endblock %}
+</head>
+<body data-base="{{ "/" | url }}">
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<div class="marquage" role="note">{{ site.marquage }}</div>
+<header class="entete">
+  <a class="logo" href="/"><span class="logo__num">1007</span><span class="logo__txt">{{ site.sousTitre }}</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav" aria-label="Navigation principale">
+    {% for item in site.nav %}
+    <a href="{{ item.url }}" {% if page.url == item.url or (item.url != "/" and page.url.startsWith(item.url)) %}aria-current="page"{% endif %}>{{ item.titre }}</a>
+    {% endfor %}
+    <a href="/recherche/" class="nav__recherche" aria-label="Rechercher">⌕</a>
+  </nav>
+</header>
+<main id="contenu" {% if pagefindIgnore %}{% else %}data-pagefind-body{% endif %}>
+{% block contenu %}{{ content | safe }}{% endblock %}
+</main>
+<footer class="pied">
+  <div class="marquage marquage--pied">{{ site.marquage }}</div>
+  <p><strong>1007</strong> est un projet pédagogique indépendant fondé exclusivement sur des sources ouvertes. Il n'est lié à aucun service de renseignement. Les personnes citées dans des procédures en cours sont présumées innocentes. <a href="/a-propos/">Charte éditoriale</a> · <a href="/glossaire/">Glossaire</a> · <a href="{{ site.depot }}">Code source</a></p>
+</footer>
+<div class="infobulle" role="tooltip" hidden></div>
+<script src="/assets/js/site.js" defer></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,19 @@
+---
+title: "Sources"
+layout: layouts/base.njk
+description: "Toutes les sources ouvertes utilisées par le site, avec leur cotation de fiabilité."
+---
+<header class="hero">
+  <p class="fiche__surtitre">Bibliographie</p>
+  <h1>Sources</h1>
+  <p class="chapo">Toutes les références du site, notées selon notre <a href="/a-propos/#fiabilite">grille de fiabilité</a>. Chaque fait publié doit pouvoir être relié à l'une d'elles.</p>
+</header>
+{% set types = { "officiel": "Documents officiels", "juridique": "Textes juridiques et décisions", "academique": "Ouvrages et articles de référence", "presse": "Presse et agences", "ong": "ONG et observatoires", "encyclopedie": "Encyclopédies", "partie": "Parties intéressées" } %}
+{% for cle, label in types %}
+<h2>{{ label }}</h2>
+<ul class="prose">
+{% for id, s in sources %}{% if s.type == cle %}
+  <li id="src-{{ id }}"><span class="badge badge--fiab-{{ s.fiabilite }}">{{ s.fiabilite }}</span> {{ s.editeur }}, « <a href="{{ s.url }}" rel="noopener external">{{ s.titre }}</a> », {{ s.date | dateFr }}{% if s.langue != "fr" %} <small>[{{ s.langue }}]</small>{% endif %}.{% if s.note %} <small>{{ s.note }}</small>{% endif %}</li>
+{% endif %}{% endfor %}
+</ul>
+{% endfor %}

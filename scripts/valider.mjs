@@ -1,0 +1,89 @@
+// Contrôle qualité de 1007 : à lancer après `npm run build`.
+// Vérifie la cohérence des données (sources, chronologie, lieux, fiches)
+// et l'absence de liens internes cassés dans le site généré.
+import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
+import { join } from "node:path";
+
+const erreurs = [];
+const err = (m) => erreurs.push(m);
+const lire = (p) => JSON.parse(readFileSync(p, "utf8"));
+
+const sources = lire("src/_data/sources.json");
+const chronologie = lire("src/_data/chronologie.json");
+const lieux = lire("src/_data/lieux.json");
+const site = lire("src/_data/site.json");
+
+// 1. Sources
+const TYPES = ["officiel", "juridique", "academique", "presse", "ong", "encyclopedie", "partie"];
+for (const [id, s] of Object.entries(sources)) {
+  for (const champ of ["court", "titre", "editeur", "date", "type", "fiabilite", "langue", "url"]) {
+    if (!s[champ]) err(`source ${id} : champ « ${champ} » manquant`);
+  }
+  if (s.url && !/^https:\/\//.test(s.url)) err(`source ${id} : l'URL doit commencer par https://`);
+  if (s.fiabilite && !/^[A-F]$/.test(s.fiabilite)) err(`source ${id} : fiabilité invalide (${s.fiabilite})`);
+  if (s.type && !TYPES.includes(s.type)) err(`source ${id} : type inconnu (${s.type})`);
+}
+
+// 2. Chronologie
+for (const e of chronologie) {
+  const n = `chronologie « ${e.titre} »`;
+  if (!/^\d{4}(-\d{2}(-\d{2})?)?$/.test(e.date)) err(`${n} : date invalide`);
+  if (!site.categories[e.categorie]) err(`${n} : catégorie inconnue`);
+  if (!site.statuts[e.statut]) err(`${n} : statut inconnu`);
+  if (!e.sources?.length) err(`${n} : aucune source`);
+  for (const id of e.sources || []) if (!sources[id]) err(`${n} : source inconnue ${id}`);
+}
+const dates = chronologie.map((e) => e.date);
+if (dates.join() !== [...dates].sort().join()) err("chronologie : les événements doivent être triés par date");
+
+// 3. Fiches Markdown : front matter minimal et au moins une source pour les dossiers et analyses
+const fm = (txt) => (txt.match(/^---\n([\s\S]*?)\n---/) || [])[1] || "";
+for (const dossier of ["dossiers", "analyses", "acteurs", "methode"]) {
+  for (const f of readdirSync(join("src", dossier)).filter((f) => f.endsWith(".md"))) {
+    const txt = readFileSync(join("src", dossier, f), "utf8");
+    const meta = fm(txt);
+    if (!/^title:/m.test(meta)) err(`${dossier}/${f} : title manquant`);
+    if (!/^description:/m.test(meta)) err(`${dossier}/${f} : description manquante`);
+    if (dossier === "dossiers") {
+      const st = (meta.match(/^statut:\s*(\S+)/m) || [])[1];
+      if (!site.statuts[st]) err(`${dossier}/${f} : statut absent ou inconnu`);
+    }
+    if (["dossiers", "analyses", "acteurs"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
+    for (const m of txt.matchAll(/\{% src "([^"]+)"/g)) if (!sources[m[1]]) err(`${dossier}/${f} : source inconnue ${m[1]}`);
+  }
+}
+
+// 4. Site généré : liens internes
+if (!existsSync("_site")) {
+  err("_site introuvable : lancer `npm run build` avant la validation");
+} else {
+  const prefixe = (process.env.PATH_PREFIX || "/").replace(/\/$/, "");
+  const fichiers = [];
+  const parcourir = (d) => readdirSync(d).forEach((f) => {
+    const p = join(d, f);
+    statSync(p).isDirectory() ? parcourir(p) : p.endsWith(".html") && fichiers.push(p);
+  });
+  parcourir("_site");
+  const existe = (url) => {
+    let chemin = url.split("#")[0].split("?")[0];
+    if (prefixe && chemin.startsWith(prefixe)) chemin = chemin.slice(prefixe.length);
+    const p = join("_site", decodeURIComponent(chemin));
+    return existsSync(p) && (statSync(p).isFile() || existsSync(join(p, "index.html")));
+  };
+  for (const f of fichiers) {
+    const html = readFileSync(f, "utf8");
+    for (const m of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+      const url = m[1];
+      if (url.startsWith("//") || url.includes("/pagefind/")) continue;
+      if (!existe(url)) err(`${f} : lien interne cassé ${url}`);
+    }
+  }
+  for (const l of lieux) for (const [, u] of l.liens) if (!existe(u)) err(`lieu ${l.id} : lien cassé ${u}`);
+  for (const e of chronologie) if (e.lien && !existe(e.lien)) err(`chronologie « ${e.titre} » : lien cassé ${e.lien}`);
+}
+
+if (erreurs.length) {
+  console.error(`✗ ${erreurs.length} problème(s) :\n- ` + erreurs.join("\n- "));
+  process.exit(1);
+}
+console.log(`✓ Validation réussie : ${Object.keys(sources).length} sources, ${chronologie.length} événements, ${lieux.length} lieux.`);

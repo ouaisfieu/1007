@@ -1,0 +1,38 @@
+{
+  "titre": "1007",
+  "sousTitre": "Le renseignement vu de Bruxelles",
+  "description": "Site pédagogique en sources ouvertes sur l'espionnage, l'ingérence et le contre-renseignement à Bruxelles, capitale de l'UE et siège de l'OTAN.",
+  "langue": "fr",
+  "depot": "https://github.com/ouaisfieu/1007",
+  "marquage": "NON CLASSIFIÉ — SOURCES OUVERTES",
+  "nav": [
+    { "titre": "Briefing", "url": "/" },
+    { "titre": "Dossiers", "url": "/dossiers/" },
+    { "titre": "Analyses", "url": "/analyses/" },
+    { "titre": "Acteurs", "url": "/acteurs/" },
+    { "titre": "Cadre légal", "url": "/cadre-legal/" },
+    { "titre": "Chronologie", "url": "/chronologie/" },
+    { "titre": "Carte", "url": "/carte/" },
+    { "titre": "Méthode", "url": "/methode/" },
+    { "titre": "Outils", "url": "/outils/" },
+    { "titre": "Sources", "url": "/sources/" }
+  ],
+  "statuts": {
+    "etabli": { "label": "Fait établi", "desc": "Fait public, documenté par des sources primaires ou concordantes." },
+    "juge": { "label": "Jugé", "desc": "A fait l'objet d'une décision de justice (éventuellement non définitive)." },
+    "instruction": { "label": "Enquête judiciaire en cours", "desc": "Procédure ouverte, pas de jugement : présomption d'innocence." },
+    "classe": { "label": "Classé / sans suite", "desc": "La procédure a été arrêtée sans poursuite." },
+    "attribue-presse": { "label": "Attribution par la presse", "desc": "Attribution ou faits établis par des enquêtes journalistiques, sans confirmation judiciaire." },
+    "allegation": { "label": "Allégation", "desc": "Information rapportée, contestée par les intéressés, non vérifiée par une autorité." },
+    "estimation": { "label": "Estimation", "desc": "Chiffre ou jugement attribué à une autorité, sans méthode publique." },
+    "non-attribue": { "label": "Non attribué", "desc": "Les faits sont établis mais aucun auteur n'a été publiquement désigné." }
+  },
+  "categories": {
+    "technique": "Interception / cyber",
+    "humain": "Espionnage humain",
+    "influence": "Influence / corruption",
+    "contre-espionnage": "Contre-espionnage",
+    "etat-terrorisme": "Action violente d'État",
+    "cadre": "Cadre légal et institutionnel"
+  }
+}
