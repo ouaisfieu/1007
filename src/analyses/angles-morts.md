@@ -9,6 +9,7 @@ chapo: "Un site fondé sur des sources ouvertes ne voit que ce qui a été rendu
 voirAussi:
   - ["Les biais cognitifs", "/methode/biais/"]
   - ["Évaluer une source", "/methode/sources/"]
+  - ["Évaluation : hors de l'État", "/analyses/hors-de-l-etat/"]
 ---
 
 ## Le problème du réverbère

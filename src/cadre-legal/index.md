@@ -72,6 +72,16 @@ La Convention de Vienne de 1961 sur les relations diplomatiques encadre le statu
 
 C'est pourquoi la réponse normale à un officier de renseignement sous couverture diplomatique est l'expulsion, comme en 2022 ([dossier](/dossiers/expulsions-russes-2022/)), tandis que l'[affaire Assadi](/dossiers/assadi-2018-2023/) a pu être jugée parce que l'intéressé a été arrêté hors du pays où il était accrédité.
 
+<h2 id="miroir">5. Le cadre belge au miroir</h2>
+
+Comparé à ses voisins, le cadre belge se distingue sur trois points, détaillés dans la [grille comparative](/comparer/#grille) :
+
+- **l'autorisation des méthodes exceptionnelles** passe par l'avis conforme d'une commission de magistrats, la Commission BIM, sous le contrôle a posteriori du Comité permanent R {% src "loi-mrd-2010" %}. La France confie l'avis préalable à une autorité indépendante, la CNCTR {% src "cnctr-ra-2025" %}, et le Royaume-Uni à un « double verrou » ministre plus juge-commissaire {% src "ipco-double-lock" %} ;
+- **la protection pénale des institutions internationales** est acquise en Belgique depuis 2024, alors que l'Autriche ne punit encore que l'espionnage dirigé contre elle-même et prépare une réforme {% src "afp-2026-autriche" %}, et que la Suisse ne punit l'espionnage politique au préjudice d'États étrangers que s'il est militaire {% src "cp-ch-272" %} ;
+- **il n'existe pas de registre de l'influence étrangère**, contrairement aux États-Unis, au Royaume-Uni et à la France {% src "hatvp-2025-registre" %} ; une directive européenne est en négociation {% src "bt-2026-directive" %}.
+
+Pour la lecture analytique de ces écarts, voir l'évaluation [Le modèle belge au miroir](/analyses/modele-belge-au-miroir/).
+
 {% encadre "attention", "Avertissement" %}
 Cette page est une synthèse pédagogique, non un avis juridique. Les textes évoluent : référez-vous aux versions consolidées officielles (Moniteur belge, Justel) avant toute utilisation professionnelle.
 {% endencadre %}

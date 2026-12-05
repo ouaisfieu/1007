@@ -63,6 +63,14 @@ Probabilités disponibles : `presque-impossible`, `tres-improbable`, `improbable
 
 Autres shortcodes : `{% encadre "info|attention|reflexion", "Titre" %}…{% endencadre %}` et `{% terme "id-du-glossaire" %}`.
 
+## Ajouter un pays à la grille comparative
+
+1. Ajoutez une entrée dans `src/_data/pays.json` avec les champs `id`, `nom`, `url` (`/comparer/<id>/`), `famille`, `architecture`, `controle`, `autorisation`, `registre`, `moyens` et `sources` (identifiants de `sources.json`). Pour un pays qui accueille des organisations internationales, ajoutez `capitaleHote` (`ville`, `protectionPenale`, `posture`).
+2. Créez la fiche `src/comparer/<id>.md` (champs `title`, `description`, `ordre`, `famille`, `maj`, `enBref`, `voirAussi`), avec au moins une source citée.
+3. Une case sans source vérifiée s'écrit « Non documenté ici. » : un trou visible vaut mieux qu'un chiffre invérifiable.
+
+Le validateur vérifie la présence des champs, l'existence de la fiche et celle des sources.
+
 ## Ajouter un événement ou un lieu
 
 - `src/_data/chronologie.json` : garder l'ordre chronologique ; `categorie` et `statut` doivent exister dans `site.json`.

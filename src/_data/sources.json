@@ -726,5 +726,573 @@
     "fiabilite": "A",
     "langue": "en",
     "url": "https://commission.europa.eu/topics/defence/safer-together-path-towards-fully-prepared-union_en"
+  },
+  "comiter-ra-2024": {
+    "court": "Comité R, rapport 2024",
+    "titre": "Rapport d'activités 2024",
+    "editeur": "Comité permanent de contrôle des services de renseignement et de sécurité",
+    "date": "2025-04-15",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.comiteri.be/images/pdf/Jaarverslagen/Activiteitenverslag_2024_FR.pdf"
+  },
+  "rtbf-2021-vsse-recrutement": {
+    "court": "RTBF, 30 sept. 2021",
+    "titre": "L'exercice de cache-cache de la Sûreté de l'État, qui recrute des agents",
+    "editeur": "RTBF",
+    "date": "2021-09-30",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.rtbf.be/article/lexercice-de-cache-cache-de-la-surete-de-letat-qui-recrute-des-agents-10851501"
+  },
+  "loi-detectives-1991": {
+    "court": "Loi détectives 1991",
+    "titre": "Loi du 19 juillet 1991 organisant la profession de détective privé",
+    "editeur": "SPF Intérieur (BeSafe)",
+    "date": "1991-07-19",
+    "type": "juridique",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.besafe.be/sites/default/files/2022-08/Loi%2019.07.1991.pdf",
+    "note": "Version coordonnée publiée par le SPF Intérieur."
+  },
+  "odni-about": {
+    "court": "ODNI, présentation",
+    "titre": "About – Office of the Director of National Intelligence",
+    "editeur": "Office of the Director of National Intelligence",
+    "date": "consulté en 2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.odni.gov/about/"
+  },
+  "odni-nip-2025": {
+    "court": "ODNI, 31 oct. 2025",
+    "titre": "DNI Releases Appropriated Budget Figure For 2025 National Intelligence Program",
+    "editeur": "Office of the Director of National Intelligence",
+    "date": "2025-10-31",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.odni.gov/4623/pr-39-25/"
+  },
+  "crs-2026-702": {
+    "court": "CRS, 22 juin 2026",
+    "titre": "The Impact of FISA Section 702's Repeal (Legal Sidebar LSB11444)",
+    "editeur": "Congressional Research Service (copie EveryCRSReport)",
+    "date": "2026-06-22",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.everycrsreport.com/reports/LSB11444.html"
+  },
+  "npr-2026-702": {
+    "court": "NPR, 12 juin 2026",
+    "titre": "A key U.S. spy tool has lapsed — now what?",
+    "editeur": "NPR",
+    "date": "2026-06-12",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.npr.org/2026/06/12/nx-s1-5856291/fisa-702-surveillance"
+  },
+  "crs-fara": {
+    "court": "CRS, FARA",
+    "titre": "Foreign Agents Registration Act (FARA): An Overview (In Focus IF10499)",
+    "editeur": "Congressional Research Service (copie EveryCRSReport)",
+    "date": "2024-01-05",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.everycrsreport.com/reports/IF10499.html"
+  },
+  "cjue-2020-schrems2": {
+    "court": "CJUE, 16 juil. 2020",
+    "titre": "Communiqué de presse n° 91/20 : arrêt dans l'affaire C-311/18, Data Protection Commissioner / Facebook Ireland et Maximillian Schrems",
+    "editeur": "Cour de justice de l'Union européenne (copie Statewatch)",
+    "date": "2020-07-16",
+    "type": "juridique",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.statewatch.org/media/1316/eu-cjeu-schrems-ii-pr-16-7-20.pdf"
+  },
+  "iapp-2025-latombe": {
+    "court": "IAPP, 3 sept. 2025",
+    "titre": "European General Court dismisses Latombe challenge, upholds EU-US Data Privacy Framework",
+    "editeur": "IAPP",
+    "date": "2025-09-03",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://iapp.org/news/a/european-general-court-dismisses-latombe-challenge-upholds-eu-us-data-privacy-framework"
+  },
+  "doj-2024-apt31": {
+    "court": "DOJ, 25 mars 2024",
+    "titre": "Seven Hackers Associated with Chinese Government Charged with Computer Intrusions Targeting Perceived Critics of China and U.S. Businesses and Politicians",
+    "editeur": "U.S. Department of Justice",
+    "date": "2024-03-25",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.justice.gov/archives/opa/pr/seven-hackers-associated-chinese-government-charged-computer-intrusions-targeting-perceived",
+    "note": "Acte d'accusation : les personnes visées sont présumées innocentes."
+  },
+  "sia-2024-25": {
+    "court": "SIA, comptes 2024-25",
+    "titre": "Security and Intelligence Agencies Financial Statement 2024-25",
+    "editeur": "Cabinet Office (HC 1375)",
+    "date": "2025-11-04",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.gov.uk/government/publications/security-and-intelligence-agencies-financial-statement-2024-25/security-and-intelligence-agencies-financial-statement-2024-25-html"
+  },
+  "isc-2025": {
+    "court": "ISC, rapport 2023-2025",
+    "titre": "Annual Report 2023–2025 — Press Notice",
+    "editeur": "Intelligence and Security Committee of Parliament",
+    "date": "2025-12",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://isc.independent.gov.uk/wp-content/uploads/2025/12/ISC-Annual-Report-2023%E2%80%932025-Press-Notice.pdf"
+  },
+  "ipco-double-lock": {
+    "court": "IPCO, double lock",
+    "titre": "The Double Lock",
+    "editeur": "Investigatory Powers Commissioner's Office",
+    "date": "consulté en 2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.ipco.org.uk/what-we-do/the-double-lock"
+  },
+  "uk-2025-firs": {
+    "court": "Home Office, 1er juil. 2025",
+    "titre": "UK launches Foreign Influence Registration Scheme",
+    "editeur": "Home Office",
+    "date": "2025-07-01",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.gov.uk/government/news/uk-launches-foreign-influence-registration-scheme"
+  },
+  "bverfg-2020-bnd": {
+    "court": "BVerfG, 19 mai 2020",
+    "titre": "Ausland-Ausland-Fernmeldeaufklärung nach dem BND-Gesetz verstößt in derzeitiger Form gegen Grundrechte des Grundgesetzes (communiqué n° 37/2020, 1 BvR 2835/17)",
+    "editeur": "Bundesverfassungsgericht",
+    "date": "2020-05-19",
+    "type": "juridique",
+    "fiabilite": "A",
+    "langue": "de",
+    "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2020/bvg20-037.html"
+  },
+  "bundestag-2025-bfv": {
+    "court": "Bundestag, 29 oct. 2025",
+    "titre": "Haushalt 2026 des Bundesamtes für Verfassungsschutz (hib 553/2025)",
+    "editeur": "Deutscher Bundestag",
+    "date": "2025-10-29",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "de",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1118094"
+  },
+  "lto-2026-kontrollrat": {
+    "court": "LTO, 14 sept. 2026",
+    "titre": "Interview mit Geheimdienstkontrolleur Josef Hoch: « Wirkungsvoller als die Kontrolle eines Gerichts »",
+    "editeur": "Legal Tribune Online",
+    "date": "2026-09-14",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "de",
+    "url": "https://www.lto.de/recht/hintergruende/h/josef-hoch-geheimdienste-kontrolle-bnd-reform-unabhaengiger-kontrollrat"
+  },
+  "elysee-cnrlt": {
+    "court": "Élysée, CNRLT",
+    "titre": "La coordination nationale du renseignement et de la lutte contre le terrorisme",
+    "editeur": "Présidence de la République",
+    "date": "2025-02-24",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.elysee.fr/cnrlt"
+  },
+  "next-2026-cnctr": {
+    "court": "Next, 25 juin 2026",
+    "titre": "En 10 ans, +50 % de techniques de renseignement, +25 % de personnes surveillées",
+    "editeur": "Next",
+    "date": "2026-06-25",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://next.ink/244022/en-10-ans-50-de-techniques-de-renseignement-25-de-personnes-surveillees",
+    "note": "Analyse du rapport annuel 2025 de la CNCTR."
+  },
+  "hatvp-2025-registre": {
+    "court": "HATVP, 10 oct. 2025",
+    "titre": "Entry into force of the framework for regulating foreign influence in France",
+    "editeur": "Haute Autorité pour la transparence de la vie publique",
+    "date": "2025-10-10",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.hatvp.fr/?p=18220"
+  },
+  "nos-2018-referendum": {
+    "court": "NOS, 29 mars 2018",
+    "titre": "Kiesraad: meerderheid kiezers tegen Inlichtingenwet",
+    "editeur": "NOS",
+    "date": "2018-03-29",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "nl",
+    "url": "https://nos.nl/artikel/2224865-kiesraad-meerderheid-kiezers-tegen-inlichtingenwet"
+  },
+  "tk-2018-wiv": {
+    "court": "Tweede Kamer, avr. 2018",
+    "titre": "Debat over uitslag referendum inlichtingenwet",
+    "editeur": "Tweede Kamer der Staten-Generaal",
+    "date": "2018-04",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "nl",
+    "url": "https://www.tweedekamer.nl/nieuws/kamernieuws/debat-over-uitslag-referendum-inlichtingenwet"
+  },
+  "nl-2025-spionage": {
+    "court": "Gouv. néerlandais, 15 mai 2025",
+    "titre": "More forms of espionage to be a criminal offence from 15 May onwards",
+    "editeur": "Government of the Netherlands, ministère de la Justice et de la Sécurité",
+    "date": "2025-05-15",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.government.nl/latest/news/2025/05/15/more-forms-of-espionage-to-be-a-criminal-offence-from-15-may-onwards"
+  },
+  "aivd-2022-cpi": {
+    "court": "AIVD, 16 juin 2022",
+    "titre": "AIVD disrupts activities of Russian intelligence officer targeting the International Criminal Court",
+    "editeur": "AIVD",
+    "date": "2022-06-16",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://english.aivd.nl/latest/news/2022/06/16/aivd-disrupts-activities-of-russian-intelligence-officer-targeting-the-international-criminal-court"
+  },
+  "aljazeera-2018-opcw": {
+    "court": "Al Jazeera, 4 oct. 2018",
+    "titre": "Netherlands 'disrupted Russian hacking attack against OPCW'",
+    "editeur": "Al Jazeera",
+    "date": "2018-10-04",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.aljazeera.com/news/2018/10/4/netherlands-disrupted-russian-hacking-attack-against-opcw"
+  },
+  "ch-2017-lrens-resultat": {
+    "court": "Conseil fédéral, 12 janv. 2017",
+    "titre": "Arrêté du Conseil fédéral constatant le résultat de la votation populaire du 25 septembre 2016",
+    "editeur": "Conseil fédéral suisse (copie Swissvotes)",
+    "date": "2017-01-12",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://swissvotes.ch/vote/607.00/erwahrung-fr.pdf"
+  },
+  "cp-ch-272": {
+    "court": "Code pénal suisse, art. 272",
+    "titre": "Code pénal suisse du 21 décembre 1937, art. 272 (Service de renseignements politiques)",
+    "editeur": "Droit-bilingue.ch (reproduction non officielle)",
+    "date": "consulté en 2026",
+    "type": "juridique",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://droit-bilingue.ch/fr-en/3/31/311.0-272-335.html",
+    "note": "Seule la publication de la Chancellerie fédérale fait foi."
+  },
+  "cp-ch-301": {
+    "court": "Code pénal suisse, art. 301",
+    "titre": "Code pénal suisse du 21 décembre 1937, art. 301 (Espionnage militaire au préjudice d'un État étranger)",
+    "editeur": "Droit-bilingue.ch (reproduction non officielle)",
+    "date": "consulté en 2026",
+    "type": "juridique",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://droit-bilingue.ch/fr-en/3/31/311.0-301-367.html",
+    "note": "Seule la publication de la Chancellerie fédérale fait foi."
+  },
+  "ndb-2026": {
+    "court": "Conseil fédéral, 25 juin 2026",
+    "titre": "« La sécurité de la Suisse 2026 » : pas de retour au calme pour la Suisse",
+    "editeur": "Conseil fédéral suisse / Service de renseignement de la Confédération",
+    "date": "2026-06-25",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.admin.ch/fr/newnsb/jyRmuld1hBVy"
+  },
+  "swissinfo-2023-espionnage": {
+    "court": "Swissinfo, 6 août 2023",
+    "titre": "Switzerland's hands-off approach to espionage",
+    "editeur": "SWI swissinfo.ch",
+    "date": "2023-08-06",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.swissinfo.ch/eng/switzerland-s-hands-off-approach-to-espionage/48709314"
+  },
+  "swissinfo-2022-expulsions": {
+    "court": "Swissinfo, 8 avr. 2022",
+    "titre": "Switzerland will not expel Russian diplomats, says president",
+    "editeur": "SWI swissinfo.ch",
+    "date": "2022-04-08",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.swissinfo.ch/eng/business/switzerland-will-not-expel-russian-diplomats--says-president/47501970"
+  },
+  "ap-2024-ott": {
+    "court": "AP, 8 avr. 2024",
+    "titre": "An espionage scandal rocks Austria, laying bare alleged Russian spying operations across Europe",
+    "editeur": "Associated Press (via KSAT)",
+    "date": "2024-04-08",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.ksat.com/news/world/2024/04/08/an-espionage-scandal-rocks-austria-laying-bare-alleged-russian-spying-operations-across-europe/"
+  },
+  "nos-2026-ott": {
+    "court": "NOS, 20 mai 2026",
+    "titre": "Cel voor Oostenrijker die bij geheime dienst spioneerde voor Rusland",
+    "editeur": "NOS",
+    "date": "2026-05-20",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "nl",
+    "url": "https://nos.nl/l/2615184"
+  },
+  "afp-2026-autriche": {
+    "court": "AFP, 11 nov. 2026",
+    "titre": "Austria advances law change to crack down on espionage",
+    "editeur": "AFP (via Arab News)",
+    "date": "2026-11-11",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.arabnews.com/world/austria-advances-law-change-to-crack-down-on-espionage-3011217"
+  },
+  "ukv-2024": {
+    "court": "UKV, rapport 2024",
+    "titre": "Bericht über die Tätigkeit der Unabhängigen Kontrollkommission Verfassungsschutz im Jahr 2024",
+    "editeur": "Unabhängige Kontrollkommission Verfassungsschutz (publié par le ministère de l'Intérieur)",
+    "date": "2025-07-24",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "de",
+    "url": "https://www.bmi.gv.at/downloads/files/ukv_jahresbericht_2024.pdf"
+  },
+  "wiki-dsn": {
+    "court": "Wikipedia, DSN",
+    "titre": "Directorate State Protection and Intelligence Service",
+    "editeur": "Wikipedia (en)",
+    "date": "consulté en 2026",
+    "type": "encyclopedie",
+    "fiabilite": "C",
+    "langue": "en",
+    "url": "https://en.wikipedia.org/wiki/Directorate_State_Protection_and_Intelligence_Service",
+    "note": "Utilisé uniquement pour la date de création de la DSN."
+  },
+  "aljazeera-2013-srel": {
+    "court": "Al Jazeera, 11 juil. 2013",
+    "titre": "Luxembourg PM resigns over spying scandal",
+    "editeur": "Al Jazeera",
+    "date": "2013-07-11",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.aljazeera.com/news/2013/7/11/luxembourg-pm-resigns-over-spying-scandal"
+  },
+  "lu-sre-2024": {
+    "court": "Gouv. luxembourgeois, SRE 2024",
+    "titre": "Rapport d'activité 2024 — Le Service de renseignement de l'État (extrait)",
+    "editeur": "Ministère d'État du Luxembourg",
+    "date": "2025-07",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://sre.gouvernement.lu/dam-assets/publications/rapport-dactivit/2024-rapport-activite-me-extrait-sre.pdf"
+  },
+  "register-2020-tet": {
+    "court": "The Register, 25 août 2020",
+    "titre": "The Viking Snowden: Denmark spy chief 'relieved of duty' after whistleblower reveals illegal snooping on citizens",
+    "editeur": "The Register",
+    "date": "2020-08-25",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.theregister.com/2020/08/25/denmark_domestic_spying/"
+  },
+  "aljazeera-2021-danemark": {
+    "court": "Al Jazeera, 31 mai 2021",
+    "titre": "US spied on Merkel, EU officials through Danish cables: Report",
+    "editeur": "Al Jazeera",
+    "date": "2021-05-31",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.aljazeera.com/news/2021/5/31/us-spied-on-merkel-top-eu-officials-through-danish-cables"
+  },
+  "thelocal-2023-findsen": {
+    "court": "The Local (AFP), 2 nov. 2023",
+    "titre": "Denmark drops state secrets case against ex-minister and spy boss",
+    "editeur": "The Local Denmark (AFP)",
+    "date": "2023-11-02",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.thelocal.dk/20231102/denmark-drops-state-secrets-case-against-ex-minister-and-spy-boss"
+  },
+  "bellingcat-2018-chepiga": {
+    "court": "Bellingcat, 26 sept. 2018",
+    "titre": "Skripal Suspect Boshirov Identified as GRU Colonel Anatoliy Chepiga",
+    "editeur": "Bellingcat (avec The Insider)",
+    "date": "2018-09-26",
+    "type": "ong",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.bellingcat.com/news/uk-and-europe/2018/09/26/skripal-suspect-boshirov-identified-gru-colonel-anatoliy-chepiga/"
+  },
+  "disinfolab-2020-indian": {
+    "court": "EU DisinfoLab, 9 déc. 2020",
+    "titre": "Indian Chronicles: deep dive into a 15-year operation targeting the EU and UN to serve Indian interests",
+    "editeur": "EU DisinfoLab",
+    "date": "2020-12-09",
+    "type": "ong",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.disinfo.eu/publications/indian-chronicles-deep-dive-into-a-15-year-operation-targeting-the-eu-and-un-to-serve-indian-interests",
+    "note": "Le rapport publie un droit de réponse des organisations mises en cause."
+  },
+  "disinfolab-doppelganger": {
+    "court": "EU DisinfoLab, Doppelganger",
+    "titre": "Doppelganger – Media clones serving Russian propaganda (dossier de référence)",
+    "editeur": "EU DisinfoLab",
+    "date": "2022-09",
+    "type": "ong",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.disinfo.eu/doppelganger-hub"
+  },
+  "bt-2021-pegasus": {
+    "court": "Brussels Times, 21 juil. 2021",
+    "titre": "Revealed: Charles Michel as PM was targetted by Pegasus spyware",
+    "editeur": "The Brussels Times",
+    "date": "2021-07-21",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.brusselstimes.com/news/belgium-all-news/178377/revealed-charles-michel-as-pm-was-targetted-by-pegasus-spyware/",
+    "note": "Le titre va plus loin que le contenu : la présence d'un numéro sur la liste ne prouve pas une infection."
+  },
+  "bt-2024-sede": {
+    "court": "Brussels Times, 21 févr. 2024",
+    "titre": "Spyware found on phones of MEPs sitting on security and defence committee",
+    "editeur": "The Brussels Times",
+    "date": "2024-02-21",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://brusselstimes.com/934463/spyware-found-on-phones-of-meps-sitting-on-security-and-defence-committee"
+  },
+  "pe-2023-pega": {
+    "court": "Parlement européen, 8 mai 2023",
+    "titre": "Spyware: MEPs sound alarm on threat to democracy and demand reforms",
+    "editeur": "Parlement européen",
+    "date": "2023-05-08",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20230505IPR84901/spyware-meps-sound-alarm-on-threat-to-democracy-and-demand-reforms"
+  },
+  "eurojust-2025-noname": {
+    "court": "Eurojust, 16 juil. 2025",
+    "titre": "Hacktivist group responsible for cyberattacks on critical infrastructure in Europe taken down",
+    "editeur": "Eurojust",
+    "date": "2025-07-16",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.eurojust.europa.eu/news/hacktivist-group-responsible-cyberattacks-critical-infrastructure-europe-taken-down"
+  },
+  "eunews-2025-huawei": {
+    "court": "Eunews, 13 mars 2025",
+    "titre": "Belgian prosecutors investigate alleged corruption involving Huawei and MEPs",
+    "editeur": "Eunews",
+    "date": "2025-03-13",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.eunews.it/en/2025/03/13/belgian-prosecutors-investigate-alleged-corruption-involving-huawei-and-meps/"
+  },
+  "registre-transparence": {
+    "court": "Registre de transparence UE",
+    "titre": "Qu'est-ce que le registre de transparence ?",
+    "editeur": "Registre de transparence de l'Union européenne",
+    "date": "consulté en 2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://transparency-register.europa.eu/index_fr"
+  },
+  "bt-2026-directive": {
+    "court": "Brussels Times, 2 déc. 2026",
+    "titre": "EU sets path for lobbying transparency, targets non-EU influence campaigns",
+    "editeur": "The Brussels Times",
+    "date": "2026-12-02",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.brusselstimes.com/2433214/eu-sets-path-for-lobbying-transparency-targets-non-eu-influence-campaigns"
+  },
+  "cnctr-ra-2025": {
+    "court": "CNCTR, rapport 2025",
+    "titre": "Rapport d'activité 2025 (10e rapport)",
+    "editeur": "Commission nationale de contrôle des techniques de renseignement (publié par vie-publique.fr)",
+    "date": "2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/303861.pdf"
+  },
+  "tib-2024": {
+    "court": "TIB, rapport 2024",
+    "titre": "Jaarverslag TIB 2024",
+    "editeur": "Toetsingscommissie Inzet Bevoegdheden (publié par l'Eerste Kamer)",
+    "date": "2025-03-18",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "nl",
+    "url": "https://eerstekamer.nl/overig/20250318/jaarverslag_tib_2024/document"
+  },
+  "admin-lrens": {
+    "court": "Conseil fédéral, LRens",
+    "titre": "Loi fédérale sur le renseignement (LRens)",
+    "editeur": "Conseil fédéral suisse (admin.ch)",
+    "date": "consulté en 2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.admin.ch/fr/loi-renseignement"
+  },
+  "asrens-2025-25-3": {
+    "court": "AS-Rens, inspection 25-3",
+    "titre": "Inspection 25-3 : Prévention de l'espionnage au sein du SRC (résumé)",
+    "editeur": "Autorité de surveillance indépendante des activités de renseignement (AS-Rens)",
+    "date": "2025-09-30",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.ab-nd.admin.ch/dam/fr/sd-web/a76IzpXTP0ah/2025-09-30%2025-03%20Zusammenfassung%20FR.pdf"
   }
 }
