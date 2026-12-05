@@ -1,31 +1,632 @@
 [
-  { "date": "1998-11-30", "titre": "Loi organique des services de renseignement et de sécurité", "resume": "Premier cadre légal complet pour la VSSE (civile) et le SGRS (militaire) : missions, compétences, limites. Texte socle, modifié à de nombreuses reprises depuis.", "categorie": "cadre", "acteurs": ["Belgique"], "statut": "etabli", "sources": ["comiter-legislation", "comiter-codex"], "lien": "/cadre-legal/" },
-  { "date": "2003-02-28", "titre": "Écoutes découvertes au Justus Lipsius", "resume": "Une inspection de sécurité de routine découvre des dispositifs d'écoute sur des lignes téléphoniques utilisées par les délégations française, allemande, britannique, espagnole, italienne et autrichienne au siège du Conseil de l'UE.", "categorie": "technique", "acteurs": ["Inconnu"], "statut": "non-attribue", "sources": ["statewatch-2003-bugs", "irishtimes-2003-bugs"], "lien": "/dossiers/justus-lipsius-2003/" },
-  { "date": "2003-04-14", "titre": "Le Conseil porte plainte contre X", "resume": "Le Conseil Affaires générales autorise le secrétaire général adjoint à déposer plainte contre X auprès du parquet général de Bruxelles, sur base de l'article 314bis du Code pénal (écoutes illégales).", "categorie": "cadre", "acteurs": ["UE", "Belgique"], "statut": "etabli", "sources": ["statewatch-2003-bugs"], "lien": "/dossiers/justus-lipsius-2003/" },
-  { "date": "2006-06", "titre": "Révélation de l'accès américain aux données SWIFT", "resume": "La presse américaine révèle que le Trésor des États-Unis accède, dans le cadre de son programme de traque du financement du terrorisme (TFTP), aux messages financiers de SWIFT, coopérative établie à La Hulpe.", "categorie": "technique", "acteurs": ["États-Unis"], "statut": "etabli", "sources": ["swift-press-2006", "pi-swift"], "lien": "/dossiers/swift-2006/" },
-  { "date": "2006-11", "titre": "Les autorités européennes de protection des données désavouent SWIFT", "resume": "Le groupe des autorités européennes de protection des données estime que SWIFT a enfreint les règles européennes en transférant des données aux autorités américaines.", "categorie": "cadre", "acteurs": ["UE", "États-Unis"], "statut": "etabli", "sources": ["jurist-2006-swift"], "lien": "/dossiers/swift-2006/" },
-  { "date": "2010-02-04", "titre": "Loi MRD sur les méthodes de recueil", "resume": "La loi encadre les méthodes « spécifiques » et « exceptionnelles » (écoutes, intrusions, observations) et crée un contrôle a priori par une commission administrative et a posteriori par le Comité R.", "categorie": "cadre", "acteurs": ["Belgique"], "statut": "etabli", "sources": ["loi-mrd-2010"], "lien": "/cadre-legal/" },
-  { "date": "2011", "titre": "Compromission progressive de Belgacom", "resume": "Selon les documents Snowden et l'enquête belge rapportée par la presse, le GCHQ britannique compromet par étapes les réseaux de Belgacom, notamment via les postes de trois ingénieurs.", "categorie": "technique", "acteurs": ["Royaume-Uni"], "statut": "attribue-presse", "sources": ["intercept-2018-belgacom"], "lien": "/dossiers/belgacom-2013/" },
-  { "date": "2013-07", "titre": "Belgacom porte plainte", "resume": "Après la détection d'une intrusion en juin 2013, l'opérateur dépose plainte : le parquet fédéral ouvre une enquête.", "categorie": "contre-espionnage", "acteurs": ["Belgique"], "statut": "etabli", "sources": ["intercept-2018-belgacom"], "lien": "/dossiers/belgacom-2013/" },
-  { "date": "2013-09-20", "titre": "« Operation Socialist » révélée", "resume": "Des documents fournis par Edward Snowden attribuent au GCHQ le piratage de Belgacom, opérateur historique qui sert aussi des institutions européennes.", "categorie": "technique", "acteurs": ["Royaume-Uni"], "statut": "attribue-presse", "sources": ["lalibre-2013-belgacom", "wiki-op-socialist"], "lien": "/dossiers/belgacom-2013/" },
-  { "date": "2018-06", "titre": "Attentat contre un rassemblement d'opposants iraniens déjoué", "resume": "Un projet d'attentat contre un meeting d'opposants iraniens à Villepinte (France) est déjoué ; un couple est arrêté en Belgique et un diplomate iranien en poste à Vienne est interpellé en Allemagne.", "categorie": "etat-terrorisme", "acteurs": ["Iran"], "statut": "juge", "sources": ["aljazeera-2021-assadi"], "lien": "/dossiers/assadi-2018-2023/" },
-  { "date": "2019-02-09", "titre": "« 250 espions chinois et 200 russes » à Bruxelles", "resume": "Selon Welt am Sonntag, le Service européen pour l'action extérieure met en garde ses diplomates et estime à environ 250 les espions chinois et 200 les espions russes à Bruxelles. Pékin dément.", "categorie": "contre-espionnage", "acteurs": ["Chine", "Russie", "UE"], "statut": "estimation", "sources": ["rferl-2019-spies", "scmp-2019-spies", "statewatch-2019-steakhouse"], "lien": "/analyses/nid-d-espions/" },
-  { "date": "2020-01", "titre": "Un ex-diplomate européen visé par une enquête allemande", "resume": "Des perquisitions visent Gerhard Sabathil, ancien haut fonctionnaire européen devenu lobbyiste, soupçonné d'espionnage au profit de la Chine. Le parquet fédéral allemand classe la procédure le 24 novembre 2020.", "categorie": "humain", "acteurs": ["Chine"], "statut": "classe", "sources": ["euobs-2020-sabathil", "ansa-2020-sabathil"], "lien": "/dossiers/affaires-chinoises-2020/" },
-  { "date": "2020-09-17", "titre": "Enquête sur le directeur d'un think tank bruxellois", "resume": "De Standaard révèle une enquête belgo-britannique visant Fraser Cameron (EU-Asia Centre), soupçonné d'avoir transmis des informations à des agents chinois se présentant comme journalistes. L'intéressé dément.", "categorie": "humain", "acteurs": ["Chine"], "statut": "allegation", "sources": ["bt-2020-cameron"], "lien": "/dossiers/affaires-chinoises-2020/" },
-  { "date": "2021-02-04", "titre": "Un diplomate iranien condamné à 20 ans à Anvers", "resume": "Le tribunal d'Anvers condamne Assadollah Assadi à vingt ans de prison pour le projet d'attentat de Villepinte : première condamnation de ce type visant un diplomate en poste dans l'UE.", "categorie": "etat-terrorisme", "acteurs": ["Iran"], "statut": "juge", "sources": ["aljazeera-2021-assadi"], "lien": "/dossiers/assadi-2018-2023/" },
-  { "date": "2022-03-29", "titre": "21 diplomates russes expulsés", "resume": "La Belgique déclare 21 diplomates russes persona non grata pour espionnage et menace sécuritaire, dans une vague d'expulsions européennes après l'invasion de l'Ukraine.", "categorie": "contre-espionnage", "acteurs": ["Russie"], "statut": "etabli", "sources": ["belga-2022-expulsions", "lalibre-2022-expulsions"], "lien": "/dossiers/expulsions-russes-2022/" },
-  { "date": "2022-12-09", "titre": "« Qatargate » : perquisitions et 1,5 million d'euros saisis", "resume": "Des perquisitions visent des eurodéputés, assistants et ex-élus soupçonnés de corruption au profit du Qatar (puis du Maroc). Le gouvernement belge indique que la Sûreté de l'État travaillait sur le dossier depuis plus d'un an avec des services étrangers.", "categorie": "influence", "acteurs": ["Qatar", "Maroc"], "statut": "instruction", "sources": ["reuters-2022-qatar", "lalibre-2022-qatar-cash"], "lien": "/dossiers/qatargate-2022/" },
-  { "date": "2023-04-17", "titre": "Le Comité R enquête sur l'ingérence par le financement", "resume": "Ouverture d'une enquête de contrôle sur la manière dont la VSSE et le SGRS détectent le financement de partis, d'institutions ou d'élus par des puissances étrangères.", "categorie": "cadre", "acteurs": ["Belgique"], "statut": "etabli", "sources": ["comiter-ingerence-fin"], "lien": "/acteurs/comite-r/" },
-  { "date": "2023-05-26", "titre": "Assadi échangé contre Olivier Vandecasteele", "resume": "Via une médiation omanaise, la Belgique libère le diplomate condamné en échange de l'humanitaire belge Olivier Vandecasteele, détenu en Iran.", "categorie": "etat-terrorisme", "acteurs": ["Iran"], "statut": "etabli", "sources": ["ap-2023-swap"], "lien": "/dossiers/assadi-2018-2023/" },
-  { "date": "2023-12-15", "titre": "Un ex-élu flamand « piloté » par un officier chinois", "resume": "Financial Times, Le Monde et Der Spiegel publient des messages indiquant que Frank Creyelman (ex-Vlaams Belang) a agi de 2019 à 2022 comme informateur et relais d'influence d'un agent du ministère chinois de la Sécurité d'État. Il est exclu de son parti.", "categorie": "influence", "acteurs": ["Chine"], "statut": "attribue-presse", "sources": ["rtbf-2023-creyelman", "vrt-2023-creyelman"], "lien": "/dossiers/creyelman-2023/" },
-  { "date": "2024-01-31", "titre": "Espionnage et ingérence : la commission Justice adopte le texte", "resume": "Les dispositions sur l'espionnage (jusqu'à 10 ans) et l'ingérence étrangère (jusqu'à 5 ans) sont détachées de la réforme du Code pénal pour entrer en vigueur plus vite.", "categorie": "cadre", "acteurs": ["Belgique"], "statut": "etabli", "sources": ["rtbf-2024-01-espionnage"], "lien": "/cadre-legal/" },
-  { "date": "2024-02-22", "titre": "La Chambre adopte le nouveau Code pénal", "resume": "Adoption de la réforme globale du Code pénal belge, dont les nouvelles incriminations ont été préparées depuis 2023.", "categorie": "cadre", "acteurs": ["Belgique"], "statut": "etabli", "sources": ["lalibre-2024-02-code-penal", "justice-reforme-cp"], "lien": "/cadre-legal/" },
-  { "date": "2024-03", "titre": "Voice of Europe : un réseau d'influence russe exposé", "resume": "Après une enquête tchèque, le Premier ministre belge affirme que les services belges ont confirmé l'existence d'un réseau d'ingérence pro-russe ayant payé des responsables politiques européens.", "categorie": "influence", "acteurs": ["Russie"], "statut": "instruction", "sources": ["euronews-2024-03-voe", "euronews-2024-04-voe"], "lien": "/dossiers/voice-of-europe-2024/" },
-  { "date": "2024-04", "titre": "L'espionnage et l'ingérence deviennent punissables en temps de paix", "resume": "Selon la VSSE, depuis avril 2024 l'espionnage et l'ingérence sont incriminés dans le Code pénal, alors qu'auparavant seul le contexte militaire ou de guerre était visé.", "categorie": "cadre", "acteurs": ["Belgique"], "statut": "etabli", "sources": ["vsse-ir-2024"], "lien": "/cadre-legal/" },
-  { "date": "2024-04-12", "titre": "Le parquet fédéral ouvre une enquête sur l'ingérence russe", "resume": "Le parquet fédéral enquête sur les paiements présumés à des eurodéputés ; le Premier ministre déclare : « les paiements n'ont pas eu lieu en Belgique, mais l'ingérence, oui ».", "categorie": "influence", "acteurs": ["Russie"], "statut": "instruction", "sources": ["euronews-2024-04-voe"], "lien": "/dossiers/voice-of-europe-2024/" },
-  { "date": "2025-03-13", "titre": "Perquisitions chez Huawei et au Parlement européen", "resume": "Enquête pour corruption au Parlement européen au bénéfice présumé de Huawei : perquisitions dans 21 domiciles et bureaux, puis cinq inculpations. Le Parlement interdit temporairement l'accès aux lobbyistes de l'entreprise.", "categorie": "influence", "acteurs": ["Chine"], "statut": "instruction", "sources": ["euronews-2025-03-huawei", "euronews-2025-03-huawei-charges"], "lien": "/dossiers/huawei-2025/" },
-  { "date": "2025-09-30", "titre": "Un ex-assistant d'eurodéputé condamné pour espionnage", "resume": "À Dresde, Jian Guo, ancien assistant de l'eurodéputé AfD Maximilian Krah, est condamné pour espionnage au profit de la Chine, notamment sur des dossiers du Parlement européen.", "categorie": "humain", "acteurs": ["Chine"], "statut": "juge", "sources": ["nbc-2025-jianguo"], "lien": "/dossiers/creyelman-2023/" },
-  { "date": "2025-10-09", "titre": "Un réseau d'espionnage hongrois visait la Commission", "resume": "Direkt36, Der Spiegel/Paper Trail Media et De Tijd révèlent que le renseignement extérieur hongrois a tenté, entre 2012 et 2018, de recruter des fonctionnaires hongrois de la Commission sous couverture diplomatique. La Commission ouvre une enquête interne.", "categorie": "humain", "acteurs": ["Hongrie"], "statut": "attribue-presse", "sources": ["direkt36-2025-hongrie", "euronews-2025-10-hongrie"], "lien": "/dossiers/hongrie-2025/" },
-  { "date": "2025-12-12", "titre": "Qatargate : trois ans après, toujours pas de procès", "resume": "Trois ans après les perquisitions, l'ex-vice-présidente du Parlement Eva Kaili attend toujours un procès ; la défense dénonce les méthodes de l'enquête.", "categorie": "influence", "acteurs": ["Qatar", "Maroc"], "statut": "instruction", "sources": ["euronews-2025-kaili"], "lien": "/dossiers/qatargate-2022/" },
-  { "date": "2026-07-25", "titre": "Une stagiaire du SHAPE arrêtée pour espionnage présumé", "resume": "Le parquet fédéral annonce l'arrestation d'une stagiaire canadienne du quartier général militaire de l'OTAN à Casteau, signalée par la sécurité du SHAPE au SGRS. Des sources citées par Reuters évoquent la Chine ; le parquet ne confirme pas.", "categorie": "humain", "acteurs": ["Chine ?"], "statut": "instruction", "sources": ["lalibre-2026-shape"], "lien": "/dossiers/shape-2026/" }
+  {
+    "date": "1998-11-30",
+    "titre": "Loi organique des services de renseignement et de sécurité",
+    "resume": "Premier cadre légal complet pour la VSSE (civile) et le SGRS (militaire) : missions, compétences, limites. Texte socle, modifié à de nombreuses reprises depuis.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "comiter-legislation",
+      "comiter-codex"
+    ],
+    "lien": "/cadre-legal/"
+  },
+  {
+    "date": "2003-02-28",
+    "titre": "Écoutes découvertes au Justus Lipsius",
+    "resume": "Une inspection de sécurité de routine découvre des dispositifs d'écoute sur des lignes téléphoniques utilisées par les délégations française, allemande, britannique, espagnole, italienne et autrichienne au siège du Conseil de l'UE.",
+    "categorie": "technique",
+    "acteurs": [
+      "Inconnu"
+    ],
+    "statut": "non-attribue",
+    "sources": [
+      "statewatch-2003-bugs",
+      "irishtimes-2003-bugs"
+    ],
+    "lien": "/dossiers/justus-lipsius-2003/"
+  },
+  {
+    "date": "2003-04-14",
+    "titre": "Le Conseil porte plainte contre X",
+    "resume": "Le Conseil Affaires générales autorise le secrétaire général adjoint à déposer plainte contre X auprès du parquet général de Bruxelles, sur base de l'article 314bis du Code pénal (écoutes illégales).",
+    "categorie": "cadre",
+    "acteurs": [
+      "UE",
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "statewatch-2003-bugs"
+    ],
+    "lien": "/dossiers/justus-lipsius-2003/"
+  },
+  {
+    "date": "2006-06",
+    "titre": "Révélation de l'accès américain aux données SWIFT",
+    "resume": "La presse américaine révèle que le Trésor des États-Unis accède, dans le cadre de son programme de traque du financement du terrorisme (TFTP), aux messages financiers de SWIFT, coopérative établie à La Hulpe.",
+    "categorie": "technique",
+    "acteurs": [
+      "États-Unis"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "swift-press-2006",
+      "pi-swift"
+    ],
+    "lien": "/dossiers/swift-2006/"
+  },
+  {
+    "date": "2006-11",
+    "titre": "Les autorités européennes de protection des données désavouent SWIFT",
+    "resume": "Le groupe des autorités européennes de protection des données estime que SWIFT a enfreint les règles européennes en transférant des données aux autorités américaines.",
+    "categorie": "cadre",
+    "acteurs": [
+      "UE",
+      "États-Unis"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "jurist-2006-swift"
+    ],
+    "lien": "/dossiers/swift-2006/"
+  },
+  {
+    "date": "2010-02-04",
+    "titre": "Loi MRD sur les méthodes de recueil",
+    "resume": "La loi encadre les méthodes « spécifiques » et « exceptionnelles » (écoutes, intrusions, observations) et crée un contrôle a priori par une commission administrative et a posteriori par le Comité R.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "loi-mrd-2010"
+    ],
+    "lien": "/cadre-legal/"
+  },
+  {
+    "date": "2011",
+    "titre": "Compromission progressive de Belgacom",
+    "resume": "Selon les documents Snowden et l'enquête belge rapportée par la presse, le GCHQ britannique compromet par étapes les réseaux de Belgacom, notamment via les postes de trois ingénieurs.",
+    "categorie": "technique",
+    "acteurs": [
+      "Royaume-Uni"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "intercept-2018-belgacom"
+    ],
+    "lien": "/dossiers/belgacom-2013/"
+  },
+  {
+    "date": "2013-07",
+    "titre": "Belgacom porte plainte",
+    "resume": "Après la détection d'une intrusion en juin 2013, l'opérateur dépose plainte : le parquet fédéral ouvre une enquête.",
+    "categorie": "contre-espionnage",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "intercept-2018-belgacom"
+    ],
+    "lien": "/dossiers/belgacom-2013/"
+  },
+  {
+    "date": "2013-09-20",
+    "titre": "« Operation Socialist » révélée",
+    "resume": "Des documents fournis par Edward Snowden attribuent au GCHQ le piratage de Belgacom, opérateur historique qui sert aussi des institutions européennes.",
+    "categorie": "technique",
+    "acteurs": [
+      "Royaume-Uni"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "lalibre-2013-belgacom",
+      "wiki-op-socialist"
+    ],
+    "lien": "/dossiers/belgacom-2013/"
+  },
+  {
+    "date": "2015-05-28",
+    "titre": "Soupçons d’interceptions allemandes sur des câbles belges",
+    "resume": "Un élu écologiste autrichien affirme que le BND a intercepté pour la NSA quinze câbles optiques entrant et sortant de Belgique. Le parquet fédéral ouvre une enquête début juin.",
+    "categorie": "technique",
+    "acteurs": [
+      "Allemagne",
+      "États-Unis"
+    ],
+    "statut": "allegation",
+    "sources": [
+      "dh-2015-bnd",
+      "bt-2015-bnd"
+    ],
+    "lien": "/dossiers/bnd-2015/"
+  },
+  {
+    "date": "2018-06",
+    "titre": "Attentat contre un rassemblement d'opposants iraniens déjoué",
+    "resume": "Un projet d'attentat contre un meeting d'opposants iraniens à Villepinte (France) est déjoué ; un couple est arrêté en Belgique et un diplomate iranien en poste à Vienne est interpellé en Allemagne.",
+    "categorie": "etat-terrorisme",
+    "acteurs": [
+      "Iran"
+    ],
+    "statut": "juge",
+    "sources": [
+      "aljazeera-2021-assadi"
+    ],
+    "lien": "/dossiers/assadi-2018-2023/"
+  },
+  {
+    "date": "2019-02-09",
+    "titre": "« 250 espions chinois et 200 russes » à Bruxelles",
+    "resume": "Selon Welt am Sonntag, le Service européen pour l'action extérieure met en garde ses diplomates et estime à environ 250 les espions chinois et 200 les espions russes à Bruxelles. Pékin dément.",
+    "categorie": "contre-espionnage",
+    "acteurs": [
+      "Chine",
+      "Russie",
+      "UE"
+    ],
+    "statut": "estimation",
+    "sources": [
+      "rferl-2019-spies",
+      "scmp-2019-spies",
+      "statewatch-2019-steakhouse"
+    ],
+    "lien": "/analyses/nid-d-espions/"
+  },
+  {
+    "date": "2020-01",
+    "titre": "Un ex-diplomate européen visé par une enquête allemande",
+    "resume": "Des perquisitions visent Gerhard Sabathil, ancien haut fonctionnaire européen devenu lobbyiste, soupçonné d'espionnage au profit de la Chine. Le parquet fédéral allemand classe la procédure le 24 novembre 2020.",
+    "categorie": "humain",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "classe",
+    "sources": [
+      "euobs-2020-sabathil",
+      "ansa-2020-sabathil"
+    ],
+    "lien": "/dossiers/affaires-chinoises-2020/"
+  },
+  {
+    "date": "2020-09-17",
+    "titre": "Enquête sur le directeur d'un think tank bruxellois",
+    "resume": "De Standaard révèle une enquête belgo-britannique visant Fraser Cameron (EU-Asia Centre), soupçonné d'avoir transmis des informations à des agents chinois se présentant comme journalistes. L'intéressé dément.",
+    "categorie": "humain",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "allegation",
+    "sources": [
+      "bt-2020-cameron"
+    ],
+    "lien": "/dossiers/affaires-chinoises-2020/"
+  },
+  {
+    "date": "2021",
+    "titre": "Des élus belges ciblés par APT31",
+    "resume": "Des députés et eurodéputés belges critiques de Pékin sont ciblés par des campagnes de cyberespionnage, dont une attribuée au groupe APT31. Le FBI le découvre en 2022 ; les élus l’apprennent en avril 2024.",
+    "categorie": "technique",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "belga-2024-apt31",
+      "dh-2024-apt31"
+    ],
+    "lien": "/dossiers/apt31-parlementaires-2024/"
+  },
+  {
+    "date": "2021-02-04",
+    "titre": "Un diplomate iranien condamné à 20 ans à Anvers",
+    "resume": "Le tribunal d'Anvers condamne Assadollah Assadi à vingt ans de prison pour le projet d'attentat de Villepinte : première condamnation de ce type visant un diplomate en poste dans l'UE.",
+    "categorie": "etat-terrorisme",
+    "acteurs": [
+      "Iran"
+    ],
+    "statut": "juge",
+    "sources": [
+      "aljazeera-2021-assadi"
+    ],
+    "lien": "/dossiers/assadi-2018-2023/"
+  },
+  {
+    "date": "2021-10-06",
+    "titre": "L’OTAN expulse huit membres de la mission russe",
+    "resume": "L’Alliance retire l’accréditation de huit membres de la mission russe qu’elle qualifie d’officiers de renseignement non déclarés et réduit la mission de 20 à 10 postes.",
+    "categorie": "contre-espionnage",
+    "acteurs": [
+      "Russie",
+      "OTAN"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "euronews-2021-otan"
+    ],
+    "lien": "/dossiers/ambassade-russe-2025/"
+  },
+  {
+    "date": "2022-03-29",
+    "titre": "21 diplomates russes expulsés",
+    "resume": "La Belgique déclare 21 diplomates russes persona non grata pour espionnage et menace sécuritaire, dans une vague d'expulsions européennes après l'invasion de l'Ukraine.",
+    "categorie": "contre-espionnage",
+    "acteurs": [
+      "Russie"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "belga-2022-expulsions",
+      "lalibre-2022-expulsions"
+    ],
+    "lien": "/dossiers/expulsions-russes-2022/"
+  },
+  {
+    "date": "2022-12-09",
+    "titre": "« Qatargate » : perquisitions et 1,5 million d'euros saisis",
+    "resume": "Des perquisitions visent des eurodéputés, assistants et ex-élus soupçonnés de corruption au profit du Qatar (puis du Maroc). Le gouvernement belge indique que la Sûreté de l'État travaillait sur le dossier depuis plus d'un an avec des services étrangers.",
+    "categorie": "influence",
+    "acteurs": [
+      "Qatar",
+      "Maroc"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "reuters-2022-qatar",
+      "lalibre-2022-qatar-cash"
+    ],
+    "lien": "/dossiers/qatargate-2022/"
+  },
+  {
+    "date": "2023",
+    "titre": "Vingt Russes expulsés de Belgique sans annonce",
+    "resume": "Deuxième vague d’expulsions (onze personnes rattachées au SVR, sept au GRU, deux au FSB selon un consortium de presse), restée confidentielle jusqu’en mars 2025.",
+    "categorie": "contre-espionnage",
+    "acteurs": [
+      "Russie"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "bt-2025-russes"
+    ],
+    "lien": "/dossiers/ambassade-russe-2025/"
+  },
+  {
+    "date": "2023-04-17",
+    "titre": "Le Comité R enquête sur l'ingérence par le financement",
+    "resume": "Ouverture d'une enquête de contrôle sur la manière dont la VSSE et le SGRS détectent le financement de partis, d'institutions ou d'élus par des puissances étrangères.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "comiter-ingerence-fin"
+    ],
+    "lien": "/acteurs/comite-r/"
+  },
+  {
+    "date": "2023-05-26",
+    "titre": "Assadi échangé contre Olivier Vandecasteele",
+    "resume": "Via une médiation omanaise, la Belgique libère le diplomate condamné en échange de l'humanitaire belge Olivier Vandecasteele, détenu en Iran.",
+    "categorie": "etat-terrorisme",
+    "acteurs": [
+      "Iran"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "ap-2023-swap"
+    ],
+    "lien": "/dossiers/assadi-2018-2023/"
+  },
+  {
+    "date": "2023-12-15",
+    "titre": "Un ex-élu flamand « piloté » par un officier chinois",
+    "resume": "Financial Times, Le Monde et Der Spiegel publient des messages indiquant que Frank Creyelman (ex-Vlaams Belang) a agi de 2019 à 2022 comme informateur et relais d'influence d'un agent du ministère chinois de la Sécurité d'État. Il est exclu de son parti.",
+    "categorie": "influence",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "rtbf-2023-creyelman",
+      "vrt-2023-creyelman"
+    ],
+    "lien": "/dossiers/creyelman-2023/"
+  },
+  {
+    "date": "2024-01-31",
+    "titre": "Espionnage et ingérence : la commission Justice adopte le texte",
+    "resume": "Les dispositions sur l'espionnage (jusqu'à 10 ans) et l'ingérence étrangère (jusqu'à 5 ans) sont détachées de la réforme du Code pénal pour entrer en vigueur plus vite.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "rtbf-2024-01-espionnage"
+    ],
+    "lien": "/cadre-legal/"
+  },
+  {
+    "date": "2024-02-22",
+    "titre": "La Chambre adopte le nouveau Code pénal",
+    "resume": "Adoption de la réforme globale du Code pénal belge, dont les nouvelles incriminations ont été préparées depuis 2023.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "lalibre-2024-02-code-penal",
+      "justice-reforme-cp"
+    ],
+    "lien": "/cadre-legal/"
+  },
+  {
+    "date": "2024-03",
+    "titre": "Voice of Europe : un réseau d'influence russe exposé",
+    "resume": "Après une enquête tchèque, le Premier ministre belge affirme que les services belges ont confirmé l'existence d'un réseau d'ingérence pro-russe ayant payé des responsables politiques européens.",
+    "categorie": "influence",
+    "acteurs": [
+      "Russie"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "euronews-2024-03-voe",
+      "euronews-2024-04-voe"
+    ],
+    "lien": "/dossiers/voice-of-europe-2024/"
+  },
+  {
+    "date": "2024-04",
+    "titre": "L'espionnage et l'ingérence deviennent punissables en temps de paix",
+    "resume": "Selon la VSSE, depuis avril 2024 l'espionnage et l'ingérence sont incriminés dans le Code pénal, alors qu'auparavant seul le contexte militaire ou de guerre était visé.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "vsse-ir-2024"
+    ],
+    "lien": "/cadre-legal/"
+  },
+  {
+    "date": "2024-04-12",
+    "titre": "Le parquet fédéral ouvre une enquête sur l'ingérence russe",
+    "resume": "Le parquet fédéral enquête sur les paiements présumés à des eurodéputés ; le Premier ministre déclare : « les paiements n'ont pas eu lieu en Belgique, mais l'ingérence, oui ».",
+    "categorie": "influence",
+    "acteurs": [
+      "Russie"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "euronews-2024-04-voe"
+    ],
+    "lien": "/dossiers/voice-of-europe-2024/"
+  },
+  {
+    "date": "2024-04-29",
+    "titre": "Les élus ciblés par APT31 réclament une attribution",
+    "resume": "Cinq élus belges demandent une enquête judiciaire, une attribution formelle à APT31 et des sanctions.",
+    "categorie": "technique",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "dh-2024-apt31"
+    ],
+    "lien": "/dossiers/apt31-parlementaires-2024/"
+  },
+  {
+    "date": "2024-10-30",
+    "titre": "Le rapport Niinistö plaide pour un service de renseignement de l’UE",
+    "resume": "Remis à la présidente de la Commission, le rapport recommande à long terme un service européen de coopération en matière de renseignement.",
+    "categorie": "cadre",
+    "acteurs": [
+      "UE"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "ce-niinisto",
+      "ac-2024-niinisto"
+    ],
+    "lien": "/acteurs/intcen/"
+  },
+  {
+    "date": "2025-03-12",
+    "titre": "L’ambassade de Russie décrite comme un poste de renseignement",
+    "resume": "Un consortium de presse publie la liste des 20 Russes expulsés en 2023 et décrit le ciblage d’employés d’Umicore et la surveillance de la diaspora.",
+    "categorie": "contre-espionnage",
+    "acteurs": [
+      "Russie"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "bt-2025-russes",
+      "ei-2025-ambassade"
+    ],
+    "lien": "/dossiers/ambassade-russe-2025/"
+  },
+  {
+    "date": "2025-03-13",
+    "titre": "Perquisitions chez Huawei et au Parlement européen",
+    "resume": "Enquête pour corruption au Parlement européen au bénéfice présumé de Huawei : perquisitions dans 21 domiciles et bureaux, puis cinq inculpations. Le Parlement interdit temporairement l'accès aux lobbyistes de l'entreprise.",
+    "categorie": "influence",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "euronews-2025-03-huawei",
+      "euronews-2025-03-huawei-charges"
+    ],
+    "lien": "/dossiers/huawei-2025/"
+  },
+  {
+    "date": "2025-04-30",
+    "titre": "« China Targets » : un ex-bourgmestre de Huy averti par la VSSE",
+    "resume": "Selon l’enquête coordonnée par l’ICIJ, un élu local aurait accepté de renseigner un contact chinois sur un député critique de Pékin ; la VSSE l’a averti deux fois. Pas de poursuites ; l’intéressé dément.",
+    "categorie": "influence",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "allegation",
+    "sources": [
+      "lavenir-2025-huy"
+    ],
+    "lien": "/dossiers/huy-2025/"
+  },
+  {
+    "date": "2025-09-30",
+    "titre": "Un ex-assistant d'eurodéputé condamné pour espionnage",
+    "resume": "À Dresde, Jian Guo, ancien assistant de l'eurodéputé AfD Maximilian Krah, est condamné pour espionnage au profit de la Chine, notamment sur des dossiers du Parlement européen.",
+    "categorie": "humain",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "juge",
+    "sources": [
+      "nbc-2025-jianguo"
+    ],
+    "lien": "/dossiers/creyelman-2023/"
+  },
+  {
+    "date": "2025-10-09",
+    "titre": "Un réseau d'espionnage hongrois visait la Commission",
+    "resume": "Direkt36, Der Spiegel/Paper Trail Media et De Tijd révèlent que le renseignement extérieur hongrois a tenté, entre 2012 et 2018, de recruter des fonctionnaires hongrois de la Commission sous couverture diplomatique. La Commission ouvre une enquête interne.",
+    "categorie": "humain",
+    "acteurs": [
+      "Hongrie"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "direkt36-2025-hongrie",
+      "euronews-2025-10-hongrie"
+    ],
+    "lien": "/dossiers/hongrie-2025/"
+  },
+  {
+    "date": "2025-11",
+    "titre": "Vague de drones au-dessus de sites sensibles",
+    "resume": "Hausse importante des signalements à l’automne 2025. Le SGRS juge certaines opérations coordonnées mais estime qu’aucun élément matériel ne confirme l’hypothèse russe.",
+    "categorie": "contre-espionnage",
+    "acteurs": [
+      "Inconnu"
+    ],
+    "statut": "non-attribue",
+    "sources": [
+      "vsse-ir-2025",
+      "sgrs-ra-2025"
+    ],
+    "lien": "/dossiers/drones-2025/"
+  },
+  {
+    "date": "2025-11-11",
+    "titre": "La Commission envisage sa propre cellule de renseignement",
+    "resume": "Selon le Financial Times, la Commission étudie une cellule au sein de son secrétariat général ; le SEAE et des capitales y seraient opposés.",
+    "categorie": "cadre",
+    "acteurs": [
+      "UE"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "eunews-2025-cellule"
+    ],
+    "lien": "/acteurs/intcen/"
+  },
+  {
+    "date": "2025-12-12",
+    "titre": "Qatargate : trois ans après, toujours pas de procès",
+    "resume": "Trois ans après les perquisitions, l'ex-vice-présidente du Parlement Eva Kaili attend toujours un procès ; la défense dénonce les méthodes de l'enquête.",
+    "categorie": "influence",
+    "acteurs": [
+      "Qatar",
+      "Maroc"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "euronews-2025-kaili"
+    ],
+    "lien": "/dossiers/qatargate-2022/"
+  },
+  {
+    "date": "2026-06-16",
+    "titre": "Affaire Huawei : une seule immunité levée",
+    "resume": "Le Parlement européen lève l’immunité de Fulvio Martusciello mais pas celle de Salvatore De Meo, après des mois de blocage en commission JURI.",
+    "categorie": "influence",
+    "acteurs": [
+      "Chine"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "eunews-2026-huawei",
+      "tnw-2026-huawei"
+    ],
+    "lien": "/dossiers/huawei-2025/"
+  },
+  {
+    "date": "2026-07-22",
+    "titre": "La Commission crée un Security College Secretariat",
+    "resume": "Nouvelle unité d’analyse sécuritaire et géopolitique au secrétariat général de la Commission, opérationnelle au 1er septembre 2026.",
+    "categorie": "cadre",
+    "acteurs": [
+      "UE"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "bt-2026-scs"
+    ],
+    "lien": "/acteurs/intcen/"
+  },
+  {
+    "date": "2026-07-25",
+    "titre": "Une stagiaire du SHAPE arrêtée pour espionnage présumé",
+    "resume": "Le parquet fédéral annonce l'arrestation d'une stagiaire canadienne du quartier général militaire de l'OTAN à Casteau, signalée par la sécurité du SHAPE au SGRS. Des sources citées par Reuters évoquent la Chine ; le parquet ne confirme pas.",
+    "categorie": "humain",
+    "acteurs": [
+      "Chine ?"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "lalibre-2026-shape"
+    ],
+    "lien": "/dossiers/shape-2026/"
+  },
+  {
+    "date": "2026-09-01",
+    "titre": "Entrée en vigueur du nouveau Code pénal",
+    "resume": "Le Code pénal de 1867 est remplacé, après un report depuis le 8 avril 2026.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "justice-cp-2026"
+    ],
+    "lien": "/cadre-legal/"
+  },
+  {
+    "date": "2026-09-07",
+    "titre": "BelGaN : un ex-chercheur arrêté pour espionnage présumé",
+    "resume": "Le parquet fédéral annonce l’arrestation en mai d’un ancien chercheur du fabricant de puces GaN, soupçonné d’avoir transféré des technologies vers la Chine. Il conteste.",
+    "categorie": "humain",
+    "acteurs": [
+      "Chine ?"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "euronews-2026-belgan"
+    ],
+    "lien": "/dossiers/belgan-2026/"
+  }
 ]

@@ -12,6 +12,7 @@ enBref:
   - "Selon la VSSE, des agents ont dû quitter l'ambassade, la mission auprès de l'UE et le consulat d'Anvers."
   - "La menace russe se déplace ensuite vers des intermédiaires et des « freelances » recrutés en ligne."
 voirAussi:
+  - ["La vague d'expulsions cachée de 2023", "/dossiers/ambassade-russe-2025/"]
   - ["Voice of Europe (2024)", "/dossiers/voice-of-europe-2024/"]
   - ["Note : de l'espion à l'intermédiaire", "/analyses/du-diplomate-a-l-intermediaire/"]
 ---

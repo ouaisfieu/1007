@@ -511,5 +511,220 @@
     "fiabilite": "A",
     "langue": "fr",
     "url": "https://legal.un.org/avl/pdf/ha/vcdr/vcdr_f.pdf"
+  },
+  "vsse-ir-2025": {
+    "court": "VSSE 2025",
+    "titre": "Intelligence Report 2025",
+    "editeur": "Sûreté de l’État (VSSE)",
+    "date": "2026-01",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://vsse.be/sites/default/files/2026-01/IR25-FR_0.pdf",
+    "note": "Rapport public publié en janvier 2026. Pages citées d’après la version française."
+  },
+  "sgrs-ra-2025": {
+    "court": "SGRS 2025",
+    "titre": "Rapport annuel 2025",
+    "editeur": "Service général du renseignement et de la sécurité (SGRS)",
+    "date": "2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.sgrs.be/wp-content/uploads/RA25FR.pdf"
+  },
+  "comiter-retro-2025": {
+    "court": "Comité R, 2025",
+    "titre": "Les activités du Comité R/I en 2025 (rétrospective)",
+    "editeur": "Comité permanent R",
+    "date": "2026-06",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.comiteri.be/wp-content/uploads/2026/06/RI-Retrospective-2025_FR.def_.pdf"
+  },
+  "justice-cp-2026": {
+    "court": "SPF Justice, 1er sept. 2026",
+    "titre": "1er septembre historique : entrée en vigueur du nouveau Code pénal",
+    "editeur": "SPF Justice",
+    "date": "2026-09-01",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.justice.belgium.be/fr/nouvelles/autres_communiques/1er_septembre_historique_entree_en_vigueur_du_nouveau_code_penal"
+  },
+  "ceio-2020": {
+    "court": "CEIO, chiffres 2020",
+    "titre": "Bruxelles, capitale internationale — Les chiffres 2020",
+    "editeur": "Commissaire à l’Europe et aux Organisations internationales (Région de Bruxelles-Capitale)",
+    "date": "2020",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.commissioner.brussels/wp-content/uploads/2024/05/Bruxelles-Capitale-internationale-2020_FR.pdf",
+    "note": "Données majoritairement 2018-2020 ; plusieurs chiffres sont des estimations signalées comme telles par l’éditeur."
+  },
+  "bt-2025-russes": {
+    "court": "Brussels Times, 12 mars 2025",
+    "titre": "‘Higher appetite for risk’: The 20 Russian spies expelled from Belgium",
+    "editeur": "The Brussels Times",
+    "date": "2025-03-12",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.brusselstimes.com/1481742/higher-appetite-for-risk-the-20-russian-spies-expelled-from-belgium",
+    "note": "Reprend l’enquête d’EUobserver, De Morgen, Humo, Le Monde et RFE/RL."
+  },
+  "ei-2025-ambassade": {
+    "court": "European Interest, 11 mars 2025",
+    "titre": "European media investigation reveals the Russian Embassy in Brussels was a spy ring",
+    "editeur": "European Interest",
+    "date": "2025-03-11",
+    "type": "presse",
+    "fiabilite": "C",
+    "langue": "en",
+    "url": "https://www.europeaninterest.eu/european-media-investigation-reveals-the-russian-embassy-in-brussels-was-a-spy-ring/",
+    "note": "Synthèse secondaire de l’enquête du consortium."
+  },
+  "euronews-2021-otan": {
+    "court": "Euronews, 6 oct. 2021",
+    "titre": "NATO expels 8 Russian mission staff, saying they were undeclared intelligence officers",
+    "editeur": "Euronews",
+    "date": "2021-10-06",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/2021/10/06/nato-expels-8-russian-mission-staff-saying-they-were-undeclared-intelligence-officers"
+  },
+  "belga-2024-apt31": {
+    "court": "Belga, avr. 2024",
+    "titre": "Belgian MPs targeted by Chinese hackers call for investigation and sanctions",
+    "editeur": "Belga News Agency",
+    "date": "2024-04",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.belganewsagency.eu/belgian-mps-targeted-by-chinese-hackers-call-for-investigation-and-sanctions"
+  },
+  "dh-2024-apt31": {
+    "court": "DH, 29 avr. 2024",
+    "titre": "Cinq élus belges visés par des cyberattaques chinoises réclament des mesures fortes",
+    "editeur": "La DH / Les Sports+",
+    "date": "2024-04-29",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.dhnet.be/actu/belgique/2024/04/29/cinq-elus-belges-vises-par-des-cyberattaques-chinoises-reclament-des-mesures-fortes-FGO3MGSO7RCVXB46YLMJIFC3HY/"
+  },
+  "lavenir-2025-huy": {
+    "court": "L’Avenir, 30 avr. 2025",
+    "titre": "L’ancien bourgmestre de Huy rabroué par la Sûreté de l’État : Eric Dosogne aurait espionné un député fédéral pour la Chine",
+    "editeur": "L’Avenir (Belga)",
+    "date": "2025-04-30",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.lavenir.net/regions/huy-waremme/huy/2025/04/30/lancien-bourgmestre-de-huy-rabroue-par-la-surete-de-letat-eric-dosogne-aurait-espionne-un-depute-federal-pour-la-chine-YSC562YBVZE7XJAYWMP5OJO27A/",
+    "note": "Reprend l’enquête « China Targets » coordonnée par l’ICIJ (Le Soir, De Tijd, Knack, RTBF)."
+  },
+  "bt-2025-huy": {
+    "court": "Brussels Times, 2025",
+    "titre": "‘China Targets’: How Beijing found a friend in a small Belgian town",
+    "editeur": "The Brussels Times",
+    "date": "2025",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://brusselstimes.com/belgium/1557831/china-targets-how-beijing-found-a-friend-in-a-small-belgian-town/"
+  },
+  "euronews-2026-belgan": {
+    "court": "Euronews, 7 sept. 2026",
+    "titre": "Belgian prosecutors detain former researcher and probe alleged Chinese espionage at bankrupt chipmaker",
+    "editeur": "Euronews",
+    "date": "2026-09-07",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/2026/09/07/belgian-prosecutors-detain-former-reasearcher-and-probe-alleged-chinese-espionage-at-bankr"
+  },
+  "bt-2015-bnd": {
+    "court": "Brussels Times, 7 juin 2015",
+    "titre": "Belgium’s internet spied on by the Germans: “the Belgian justice department investigates suspicions of spying”",
+    "editeur": "The Brussels Times",
+    "date": "2015-06-07",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.brusselstimes.com/33260/online-belgium-spied-on-by-the-germans-the-belgian-justice-department-investigates-suspicions-of-spying"
+  },
+  "dh-2015-bnd": {
+    "court": "DH, 28 mai 2015",
+    "titre": "Berlin accusé d’avoir piraté des câbles de Belgacom pour la NSA",
+    "editeur": "La DH",
+    "date": "2015-05-28",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.dhnet.be/actu/monde/2015/05/28/berlin-accuse-davoir-pirate-des-cables-de-belgacom-pour-la-nsa-34ZRGZPAQBCQLHADWYQVPHLIRE/"
+  },
+  "tnw-2026-huawei": {
+    "court": "TNW, 4 juin 2026",
+    "titre": "EU Parliament shields MEPs from Huawei corruption probe",
+    "editeur": "The Next Web",
+    "date": "2026-06-04",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://thenextweb.com/news/eu-parliament-huawei-immunity-vote"
+  },
+  "eunews-2026-huawei": {
+    "court": "Eunews, 16 juin 2026",
+    "titre": "Huawei case: Parliament grants authorisation to proceed against Martusciello",
+    "editeur": "Eunews",
+    "date": "2026-06-16",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.eunews.it/en/2026/06/16/huawei-case-parliament-grants-authorisation-to-proceed-against-martusciello/"
+  },
+  "bt-2026-scs": {
+    "court": "Brussels Times, 22 juil. 2026",
+    "titre": "EU launches new security analysis unit amid rising geopolitical tensions",
+    "editeur": "The Brussels Times",
+    "date": "2026-07-22",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.brusselstimes.com/2241405/eu-launches-new-security-analysis-unit-amid-rising-geopolitical-tensions"
+  },
+  "eunews-2025-cellule": {
+    "court": "Eunews, 11 nov. 2025",
+    "titre": "Von der Leyen wants to snatch European intelligence from Kallas",
+    "editeur": "Eunews",
+    "date": "2025-11-11",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.eunews.it/en/2025/11/11/von-der-leyen-wants-to-snatch-european-intelligence-from-kallas/"
+  },
+  "ac-2024-niinisto": {
+    "court": "Atlantic Council, 30 oct. 2024",
+    "titre": "Why this former Finnish president wants a new European spy agency",
+    "editeur": "Atlantic Council",
+    "date": "2024-10-30",
+    "type": "academique",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.atlanticcouncil.org/blogs/new-atlanticist/why-this-former-finnish-president-wants-a-new-european-spy-agency/"
+  },
+  "ce-niinisto": {
+    "court": "Commission, rapport Niinistö",
+    "titre": "Safer Together — Strengthening Europe’s civilian and military preparedness and readiness (rapport de Sauli Niinistö)",
+    "editeur": "Commission européenne",
+    "date": "2024-10-30",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://commission.europa.eu/topics/defence/safer-together-path-towards-fully-prepared-union_en"
   }
 }

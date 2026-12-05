@@ -36,6 +36,18 @@ Pour les sources de ce site, nous appliquons une grille simplifiée, visible à 
 | **D** | Partie intéressée (communiqué d'une entreprise ou d'un État mis en cause) : indispensable pour connaître sa position, insuffisante seule |
 | **E/F** | Non utilisées comme base d'un fait sur ce site |
 
+## Atelier : vérifier une synthèse secondaire
+
+Les synthèses (rapports de think tanks, dossiers de presse, recherches automatisées) sont précieuses pour défricher un sujet, mais elles transmettent leurs erreurs. En préparant les mises à jour de ce site, nous avons confronté une synthèse sur l'espionnage à Bruxelles aux sources primaires qu'elle citait. Quelques écarts relevés, parmi d'autres affirmations que nous n'avons pas pu vérifier et donc pas reprises :
+
+| Ce qu'affirmait la synthèse | Ce que disent les sources primaires |
+|---|---|
+| Le rapport 2025 de la VSSE décrit des recrutements russes via Telegram | Le rapport 2025 évoque des agents « jetables » ; Telegram y apparaît dans un autre contexte. C'est le rapport **2024** qui décrit les recrutements via Telegram {% src "vsse-ir-2024", "p. 8-9" %} |
+| L'immunité de trois eurodéputés sur quatre refusée dans l'affaire Huawei | Le 16 juin 2026, le Parlement lève l'immunité d'un élu et refuse celle d'un autre ; le sort des autres demandes n'est pas établi par nos sources {% src "eunews-2026-huawei" %} |
+| Une cellule de renseignement de la Commission entrée en fonction en décembre 2026 | Le *Security College Secretariat* a été annoncé le 22 juillet 2026 pour une entrée en fonction le 1er septembre {% src "bt-2026-scs" %} |
+
+Aucun de ces écarts ne change le tableau d'ensemble, mais chacun aurait produit une erreur datée et vérifiable. **Règle** : une synthèse indique où chercher ; seule la source primaire permet d'affirmer.
+
 {% encadre "reflexion", "Les pièges" %}
 - **Circularité** : dix articles qui reprennent la même dépêche ne sont qu'une seule source. Remontez toujours à l'origine.
 - **Source officielle ≠ vérité** : un rapport de service dit ce que le service *veut et peut* rendre public.

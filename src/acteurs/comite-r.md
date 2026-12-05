@@ -17,6 +17,14 @@ voirAussi:
 
 Le {% terme "comite-r" %} a été créé par la loi organique du 18 juillet 1991 du contrôle des services de police et de renseignement {% src "comiter-legislation" %}. Il contrôle la VSSE, le SGRS et l'OCAM, enquête sur plaintes ou à la demande du Parlement, et joue un rôle de juridiction a posteriori pour les méthodes spécifiques et exceptionnelles de recueil prévues par la loi de 2010 {% src "loi-mrd-2010" %}.
 
+## L'activité en chiffres (2025)
+
+Selon sa rétrospective 2025, le Comité R a contrôlé **3 135 méthodes particulières de renseignement** (2 067 spécifiques, 1 068 exceptionnelles), reçu 63 plaintes et enregistré **385 recours** devant l'Organe de recours en matière d'habilitations, soit une hausse de 84 % par rapport à 2024. Parmi ses enquêtes de contrôle clôturées figurent « Les menaces envers les opposants politiques présents en Belgique », « Connaître et contrôler le Cyber Command du SGRS » et une enquête consacrée à un rapport français contesté sur les Frères musulmans {% src "comiter-retro-2025" %}.
+
+{% jugement "probable", "moderee", "J1" %}
+La forte hausse des recours en matière d'habilitations est vraisemblablement liée à l'**extension des vérifications de sécurité** à de nouveaux secteurs civils (le SGRS mène 17 000 enquêtes en 2025 {% src "sgrs-ra-2025", "p. 32" %}) : plus l'État filtre, plus le contrôle des refus devient un enjeu de droits individuels.
+{% endjugement %}
+
 ## Un exemple : l'enquête sur l'ingérence par le financement
 
 Ouverte le 17 avril 2023, cette enquête de contrôle examine comment la VSSE et le SGRS détectent le financement de partis, d'institutions ou d'élus par des puissances étrangères {% src "comiter-ingerence-fin" %}. Ses constats sont instructifs :

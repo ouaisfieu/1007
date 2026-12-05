@@ -27,4 +27,14 @@ Selon sa fiche officielle, l'INTCEN « n'a aucune capacité de collecte » et n'
 L'architecture européenne crée une **dépendance au partage volontaire** des États membres : l'Union est une cible majeure du renseignement étranger, mais elle ne dispose pas de capacité propre de contre-espionnage offensif ; sa protection repose sur la sécurité interne des institutions et sur le service du pays hôte, la VSSE.
 {% endjugement %}
 
+## Réformer ? Le rapport Niinistö et la bataille des structures
+
+Le 30 octobre 2024, l'ancien président finlandais Sauli Niinistö remet à la présidente de la Commission un rapport sur la préparation civile et militaire de l'Union {% src "ce-niinisto" %}. Il y recommande, « à long terme », un véritable **service de coopération en matière de renseignement** de l'UE, qui ne doublerait pas les services nationaux, et le renforcement de la SIAC comme canal officiel d'échange {% src "ac-2024-niinisto" %}.
+
+En novembre 2025, le *Financial Times* révèle que la Commission envisage une petite cellule de renseignement au sein de son secrétariat général ; selon le même journal, de hauts responsables du SEAE, dont dépend l'INTCEN, y seraient opposés, ainsi que des capitales {% src "eunews-2025-cellule" %}. Le 22 juillet 2026, la Commission annonce la création d'un **Security College Secretariat**, opérationnel au 1er septembre, chargé d'analyser les tendances sécuritaires et géopolitiques pour la présidente et le collège, en coordination avec la SIAC {% src "bt-2026-scs" %}.
+
+{% jugement "probable", "moderee", "J2" %}
+Ces évolutions ajoutent des **structures d'analyse** sans régler le problème de fond : l'Union reste dépendante de ce que les États membres acceptent de partager, et la multiplication des points d'entrée à Bruxelles peut même compliquer ce partage.
+{% endjugement %}
+
 L'affaire hongroise de 2025 ajoute une difficulté : le partage repose sur la confiance entre États membres, alors que l'un d'eux est accusé d'avoir espionné les institutions communes {% src "direkt36-2025-hongrie" %}.
