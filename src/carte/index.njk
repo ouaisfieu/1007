@@ -1,7 +1,7 @@
 ---
 title: "Carte"
 layout: layouts/base.njk
-description: "Carte interactive des lieux du renseignement à Bruxelles et en Belgique : institutions, lieux d'affaires, tribunaux."
+description: "Carte interactive des lieux du renseignement à Bruxelles et en Belgique : institutions, lieux d'affaires, tribunaux, points de vigilance."
 ---
 <link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">
 <header class="hero">
@@ -13,9 +13,10 @@ description: "Carte interactive des lieux du renseignement à Bruxelles et en Be
   <label><input type="checkbox" data-filtre="institution" checked> Institutions</label>
   <label><input type="checkbox" data-filtre="affaire" checked> Lieux d'affaires</label>
   <label><input type="checkbox" data-filtre="justice" checked> Justice</label>
+  <label><input type="checkbox" data-filtre="vigilance" checked> Points de vigilance</label>
 </div>
 <div id="carte" role="region" aria-label="Carte interactive"></div>
-<div class="legende"><span><i style="background:#1f4e79"></i>Institution</span><span><i style="background:#a3201b"></i>Lieu d'affaire</span><span><i style="background:#9a6700"></i>Justice</span></div>
+<div class="legende"><span><i style="background:#1f4e79"></i>Institution</span><span><i style="background:#a3201b"></i>Lieu d'affaire</span><span><i style="background:#9a6700"></i>Justice</span><span><i style="background:#5b3f8c"></i>Point de vigilance</span></div>
 <h2>Liste des lieux</h2>
 <ul>
 {% for l in lieux %}<li><strong>{{ l.nom }}</strong> ({{ l.precision }}) — {{ l.texte }} {% for lk in l.liens %}<a href="{{ lk[1] }}">{{ lk[0] }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</li>{% endfor %}

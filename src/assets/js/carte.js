@@ -4,7 +4,7 @@
   if (!el || !window.L) return;
   const base = document.body.dataset.base || "/";
   const lieux = JSON.parse(document.getElementById("lieux-data").textContent);
-  const couleurs = { institution: "#1f4e79", affaire: "#a3201b", justice: "#9a6700" };
+  const couleurs = { institution: "#1f4e79", affaire: "#a3201b", justice: "#9a6700", vigilance: "#5b3f8c" };
   const carte = L.map(el, { scrollWheelZoom: false }).setView([50.85, 4.38], 12);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 18,

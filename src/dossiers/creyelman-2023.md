@@ -14,6 +14,7 @@ enBref:
 voirAussi:
   - ["Note : de l'espion à l'intermédiaire", "/analyses/du-diplomate-a-l-intermediaire/"]
   - ["Huawei (2025)", "/dossiers/huawei-2025/"]
+  - ["Vulnérabilité : élus et entourages", "/vulnerabilites/elus/"]
 ---
 
 ## Les faits

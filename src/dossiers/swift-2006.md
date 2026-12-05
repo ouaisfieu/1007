@@ -14,6 +14,7 @@ enBref:
 voirAussi:
   - ["Glossaire : FININT", "/glossaire/#finint"]
   - ["Belgacom (2013)", "/dossiers/belgacom-2013/"]
+  - ["Vulnérabilité : place financière et sanctions", "/vulnerabilites/finance-sanctions/"]
 ---
 
 ## Les faits

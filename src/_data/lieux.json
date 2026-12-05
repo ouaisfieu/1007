@@ -175,5 +175,80 @@
         "/dossiers/huy-2025/"
       ]
     ]
+  },
+  {
+    "id": "euroclear",
+    "nom": "Euroclear — dépositaire central",
+    "lat": 50.8575,
+    "lng": 4.3598,
+    "categorie": "vigilance",
+    "precision": "quartier",
+    "texte": "Le dépositaire central détient environ 185 milliards d'euros d'avoirs de la banque centrale russe immobilisés depuis 2022 : un risque juridique et politique concentré sur la Belgique.",
+    "liens": [
+      [
+        "Vulnérabilité : place financière et sanctions",
+        "/vulnerabilites/finance-sanctions/"
+      ]
+    ]
+  },
+  {
+    "id": "grande-mosquee",
+    "nom": "Grande Mosquée du Cinquantenaire",
+    "lat": 50.8411,
+    "lng": 4.3906,
+    "categorie": "vigilance",
+    "precision": "bâtiment",
+    "texte": "Confiée en 1967 à la Ligue islamique mondiale, reprise par l'État en 2018. La presse a rapporté en 2020 des soupçons d'influence marocaine, contestés par les intéressés.",
+    "liens": [
+      [
+        "Vulnérabilité : diasporas et cultes",
+        "/vulnerabilites/diasporas-cultes/"
+      ]
+    ]
+  },
+  {
+    "id": "port-anvers",
+    "nom": "Port d'Anvers-Bruges (Anvers)",
+    "lat": 51.29,
+    "lng": 4.33,
+    "categorie": "vigilance",
+    "precision": "zone portuaire",
+    "texte": "Porte d'entrée de la cocaïne en Europe : corruption et intimidation d'agents portuaires et douaniers, enquête « Steamboat » du Parquet européen en 2026 (présomption d'innocence).",
+    "liens": [
+      [
+        "Vulnérabilité : ports et infrastructures",
+        "/vulnerabilites/ports-infrastructures/"
+      ]
+    ]
+  },
+  {
+    "id": "zeebrugge",
+    "nom": "Terminal à conteneurs de Zeebrugge",
+    "lat": 51.33,
+    "lng": 3.19,
+    "categorie": "vigilance",
+    "precision": "zone portuaire",
+    "texte": "Terminal détenu à 100 % depuis 2017 par COSCO Shipping Ports, filiale d'un groupe public chinois. Position acquise avant le filtrage des investissements étrangers.",
+    "liens": [
+      [
+        "Vulnérabilité : ports et infrastructures",
+        "/vulnerabilites/ports-infrastructures/"
+      ]
+    ]
+  },
+  {
+    "id": "liege-airport",
+    "nom": "Liège Airport — hub logistique",
+    "lat": 50.6374,
+    "lng": 5.4432,
+    "categorie": "vigilance",
+    "precision": "zone aéroportuaire",
+    "texte": "Hub de Cainiao, filiale d'Alibaba, issu d'un accord de 2018. La VSSE a indiqué en 2023 y surveiller d'éventuelles activités d'espionnage ou d'ingérence ; aucune infraction n'est établie.",
+    "liens": [
+      [
+        "Vulnérabilité : ports et infrastructures",
+        "/vulnerabilites/ports-infrastructures/"
+      ]
+    ]
   }
 ]

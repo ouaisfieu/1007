@@ -148,6 +148,37 @@
     "lien": "/dossiers/bnd-2015/"
   },
   {
+    "date": "2018-03-16",
+    "titre": "Grande Mosquée : l'État reprend la main",
+    "resume": "Le gouvernement fédéral rompt la convention de 1967 qui confiait la Grande Mosquée du Cinquantenaire à la Ligue islamique mondiale, financée par l'Arabie saoudite, suivant une recommandation de la commission d'enquête sur les attentats.",
+    "categorie": "influence",
+    "acteurs": [
+      "Belgique",
+      "Arabie saoudite"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "rtbf-2018-grande-mosquee"
+    ],
+    "lien": "/vulnerabilites/diasporas-cultes/"
+  },
+  {
+    "date": "2018-04-26",
+    "titre": "Kazakhgate : la Chambre adopte les conclusions de sa commission d'enquête",
+    "resume": "La commission critique une intervention française dans des procédures judiciaires belges visant un homme d'affaires proche du pouvoir kazakh et relève des manquements déontologiques. Un révélateur des failles d'intégrité exploitables par un intérêt étranger.",
+    "categorie": "influence",
+    "acteurs": [
+      "Belgique",
+      "France",
+      "Kazakhstan"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "bt-2018-kazakhgate"
+    ],
+    "lien": "/vulnerabilites/integrite/"
+  },
+  {
     "date": "2018-06",
     "titre": "Attentat contre un rassemblement d'opposants iraniens déjoué",
     "resume": "Un projet d'attentat contre un meeting d'opposants iraniens à Villepinte (France) est déjoué ; un couple est arrêté en Belgique et un diplomate iranien en poste à Vienne est interpellé en Allemagne.",
@@ -160,6 +191,20 @@
       "aljazeera-2021-assadi"
     ],
     "lien": "/dossiers/assadi-2018-2023/"
+  },
+  {
+    "date": "2018-07",
+    "titre": "La Chambre se dote d'un registre des lobbies",
+    "resume": "Un registre et un code de conduite annexés au règlement de la Chambre (article 163ter). Le code ne prévoit pas de sanction, et le gouvernement fédéral n'a toujours pas de registre en 2026.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "chambre-2018-lobbies"
+    ],
+    "lien": "/vulnerabilites/lobbying/"
   },
   {
     "date": "2019-02-09",
@@ -178,6 +223,21 @@
       "statewatch-2019-steakhouse"
     ],
     "lien": "/analyses/nid-d-espions/"
+  },
+  {
+    "date": "2019-12-11",
+    "titre": "La VUB met fin à son Institut Confucius",
+    "resume": "L'université bruxelloise annonce la fin, en 2020, de sa coopération avec l'institut financé par l'État chinois, après l'interdiction d'entrée sur le territoire de son directeur, accusé d'espionnage.",
+    "categorie": "influence",
+    "acteurs": [
+      "Belgique",
+      "Chine"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "bt-2019-vub-confucius"
+    ],
+    "lien": "/vulnerabilites/universites/"
   },
   {
     "date": "2020-01",
@@ -207,6 +267,21 @@
       "bt-2020-cameron"
     ],
     "lien": "/dossiers/affaires-chinoises-2020/"
+  },
+  {
+    "date": "2020-12-04",
+    "titre": "Grande Mosquée : l'influence marocaine aurait remplacé l'influence saoudienne",
+    "resume": "La presse rapporte un avis négatif du ministre de la Justice sur la reconnaissance de la mosquée, fondé sur des éléments de la Sûreté de l'État. Les intéressés contestent.",
+    "categorie": "influence",
+    "acteurs": [
+      "Belgique",
+      "Maroc"
+    ],
+    "statut": "attribue-presse",
+    "sources": [
+      "vrt-2020-grande-mosquee"
+    ],
+    "lien": "/vulnerabilites/diasporas-cultes/"
   },
   {
     "date": "2020-12-09",
@@ -386,6 +461,21 @@
     "lien": "/dossiers/assadi-2018-2023/"
   },
   {
+    "date": "2023-10-05",
+    "titre": "La VSSE garde un œil sur Alibaba à Liège",
+    "resume": "La Sûreté de l'État indique travailler à détecter d'éventuelles activités d'espionnage ou d'ingérence d'entités chinoises, dont Alibaba, présente à l'aéroport de Liège. Aucune infraction n'est établie.",
+    "categorie": "contre-espionnage",
+    "acteurs": [
+      "Belgique",
+      "Chine"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "euronews-2023-alibaba"
+    ],
+    "lien": "/vulnerabilites/ports-infrastructures/"
+  },
+  {
     "date": "2023-12-15",
     "titre": "Un ex-élu flamand « piloté » par un officier chinois",
     "resume": "Financial Times, Le Monde et Der Spiegel publient des messages indiquant que Frank Creyelman (ex-Vlaams Belang) a agi de 2019 à 2022 comme informateur et relais d'influence d'un agent du ministère chinois de la Sécurité d'État. Il est exclu de son parti.",
@@ -547,6 +637,22 @@
     "lien": "/dossiers/huawei-2025/"
   },
   {
+    "date": "2025-03-25",
+    "titre": "Corruption transnationale : trois affaires abouties en douze ans",
+    "resume": "Le groupe de travail de l'OCDE salue des réformes législatives significatives, mais pointe un manque de ressources « à chaque étape de la procédure » et l'absence d'entreprise sanctionnée depuis 2013.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique",
+      "OCDE"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "ocde-2025-phase4-cp",
+      "ocde-2025-phase4"
+    ],
+    "lien": "/vulnerabilites/justice/"
+  },
+  {
     "date": "2025-04-30",
     "titre": "« China Targets » : un ex-bourgmestre de Huy averti par la VSSE",
     "resume": "Selon l’enquête coordonnée par l’ICIJ, un élu local aurait accepté de renseigner un contact chinois sur un député critique de Pékin ; la VSSE l’a averti deux fois. Pas de poursuites ; l’intéressé dément.",
@@ -559,6 +665,21 @@
       "lavenir-2025-huy"
     ],
     "lien": "/dossiers/huy-2025/"
+  },
+  {
+    "date": "2025-09-25",
+    "titre": "Cultes : la Cour constitutionnelle annule une condition flamande sur les financements",
+    "resume": "La Cour annule la disposition qui excluait de la reconnaissance les communautés religieuses locales recevant des financements ou soutiens compromettant leur indépendance : une ingérence jugée disproportionnée dans la liberté de culte.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique",
+      "Flandre"
+    ],
+    "statut": "juge",
+    "sources": [
+      "cc-2025-124"
+    ],
+    "lien": "/vulnerabilites/diasporas-cultes/"
   },
   {
     "date": "2025-09-30",
@@ -588,6 +709,20 @@
       "euronews-2025-10-hongrie"
     ],
     "lien": "/dossiers/hongrie-2025/"
+  },
+  {
+    "date": "2025-10-27",
+    "titre": "Un juge anversois alerte sur un « narco-État »",
+    "resume": "Dans une lettre ouverte, un juge d'instruction décrit des structures mafieuses installées, des travailleurs portuaires achetés ou menacés et des magistrats sous protection. Un jugement d'acteur, sans données publiques à l'appui.",
+    "categorie": "influence",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "estimation",
+    "sources": [
+      "bt-2025-juge-narco"
+    ],
+    "lien": "/vulnerabilites/ports-infrastructures/"
   },
   {
     "date": "2025-11",
@@ -634,6 +769,80 @@
     "lien": "/dossiers/qatargate-2022/"
   },
   {
+    "date": "2025-12-16",
+    "titre": "Le GAFI place la Belgique en suivi renforcé",
+    "resume": "Cadre anti-blanchiment largement conforme sur le papier, efficacité jugée modérée sur la plupart des résultats : manque persistant de ressources, superviseurs qui sanctionnent rarement.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique",
+      "GAFI"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "gafi-2025-belgique"
+    ],
+    "lien": "/vulnerabilites/finance-sanctions/"
+  },
+  {
+    "date": "2026-01-06",
+    "titre": "GRECO : des progrès « minimes » au sommet de l'exécutif",
+    "resume": "Deux rapports de suivi du Conseil de l'Europe : 8 recommandations sur 22 mises en œuvre pour le gouvernement central et la police, et une prise en compte « très limitée » des recommandations sur les parlementaires.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique",
+      "Conseil de l'Europe"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "greco-2026-belgique"
+    ],
+    "lien": "/vulnerabilites/integrite/"
+  },
+  {
+    "date": "2026-01-30",
+    "titre": "« Steamboat » : le Parquet européen vise la corruption au port d'Anvers",
+    "resume": "Perquisitions et arrestations dans une enquête visant un agent des douanes et deux dirigeants de sociétés de dédouanement, soupçonnés d'avoir éludé plus de 11 millions d'euros de droits. Présomption d'innocence.",
+    "categorie": "influence",
+    "acteurs": [
+      "Belgique",
+      "Parquet européen"
+    ],
+    "statut": "instruction",
+    "sources": [
+      "eppo-2026-steamboat"
+    ],
+    "lien": "/vulnerabilites/ports-infrastructures/"
+  },
+  {
+    "date": "2026-04",
+    "titre": "La Belgique adopte une Stratégie nationale de sécurité",
+    "resume": "Elle fixe l'objectif de contrer les ingérences étrangères, y compris dans l'éducation et la recherche, et prévoit un Conseil national de sécurité élargi aux entités fédérées.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "sns-2026"
+    ],
+    "lien": "/vulnerabilites/federalisme/"
+  },
+  {
+    "date": "2026-05-11",
+    "titre": "Publication de la directive européenne contre la corruption",
+    "resume": "La directive impose aux États membres des stratégies nationales, des évaluations de risques et des organes spécialisés dotés de moyens suffisants. La Belgique n'a aujourd'hui ni stratégie anticorruption ni structure de coordination.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Union européenne",
+      "Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "eucrim-2026-directive"
+    ],
+    "lien": "/vulnerabilites/evaluations-internationales/"
+  },
+  {
     "date": "2026-06-16",
     "titre": "Affaire Huawei : une seule immunité levée",
     "resume": "Le Parlement européen lève l’immunité de Fulvio Martusciello mais pas celle de Salvatore De Meo, après des mois de blocage en commission JURI.",
@@ -647,6 +856,21 @@
       "tnw-2026-huawei"
     ],
     "lien": "/dossiers/huawei-2025/"
+  },
+  {
+    "date": "2026-07-17",
+    "titre": "État de droit : aucun progrès sur le lobbying et les portes tournantes",
+    "resume": "Le chapitre belge du rapport annuel de la Commission européenne formule cinq recommandations et constate l'absence de progrès sur la transparence du lobbying et l'encadrement des portes tournantes.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique",
+      "Commission européenne"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "ce-rol-2026-be"
+    ],
+    "lien": "/vulnerabilites/lobbying/"
   },
   {
     "date": "2026-07-22",
@@ -675,6 +899,22 @@
       "lalibre-2026-shape"
     ],
     "lien": "/dossiers/shape-2026/"
+  },
+  {
+    "date": "2026-08-07",
+    "titre": "Premier refus du filtrage des investissements étrangers",
+    "resume": "Le Comité de filtrage interfédéral bloque le rachat de l'hélicoptériste ostendais NHV par une filiale d'un groupe chinois, au nom de la sécurité nationale et des intérêts stratégiques.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Belgique",
+      "Chine"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "dh-2026-nhv",
+      "bt-2026-nhv-sgrs"
+    ],
+    "lien": "/vulnerabilites/ports-infrastructures/"
   },
   {
     "date": "2026-09-01",

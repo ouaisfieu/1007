@@ -13,6 +13,7 @@
       {% if statut %}<div><dt>Statut</dt><dd><span class="badge badge--statut-{{ statut }}" title="{{ site.statuts[statut].desc }}">{{ site.statuts[statut].label }}</span></dd></div>{% endif %}
       {% if confiance %}<div><dt>Confiance globale</dt><dd><a href="/a-propos/#confiance" class="badge badge--conf-{{ confiance }}">{{ confiance | confianceLabel }}</a></dd></div>{% endif %}
       {% if duree %}<div><dt>Durée</dt><dd>{{ duree }}</dd></div>{% endif %}
+      {% if domaine %}{% set vd = vulnerabilites.domaines | where("id", domaine) | first %}{% if vd %}{% set vv = vd | vuln %}<div><dt>Vulnérabilité</dt><dd class="vuln-axes"><a href="/vulnerabilites/#matrice" class="badge badge--vuln-{{ vv.cle }}" title="Score sur 15 : exposition + fragilité + (6 − capacité de réponse)">{{ vv.label }} · {{ vv.score }}/15</a> <small>exposition {{ vd.exposition }} · fragilité {{ vd.fragilite }} · capacité {{ vd.capacite }} · {{ vv.tendance }}</small> <a href="/a-propos/#confiance" class="badge badge--conf-{{ vd.confiance }}">{{ vd.confiance | confianceLabel }}</a></dd></div>{% endif %}{% endif %}
       {% if maj %}<div><dt>Mise à jour</dt><dd>{{ maj | dateFr }}</dd></div>{% endif %}
     </dl>
   </header>

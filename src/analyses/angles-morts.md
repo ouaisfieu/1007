@@ -10,6 +10,7 @@ voirAussi:
   - ["Les biais cognitifs", "/methode/biais/"]
   - ["Évaluer une source", "/methode/sources/"]
   - ["Évaluation : hors de l'État", "/analyses/hors-de-l-etat/"]
+  - ["Évaluation nationale de vulnérabilité", "/analyses/evaluation-nationale-vulnerabilite/"]
 ---
 
 ## Le problème du réverbère

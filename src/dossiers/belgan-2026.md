@@ -14,6 +14,7 @@ enBref:
 voirAussi:
   - ["Fiche : VSSE (filtrage des investissements)", "/acteurs/vsse/"]
   - ["Évaluation : Bruxelles, nid d'espions", "/analyses/nid-d-espions/"]
+  - ["Vulnérabilité : sécurité du savoir", "/vulnerabilites/universites/"]
 ---
 
 {% encadre "attention", "Affaire en cours" %}

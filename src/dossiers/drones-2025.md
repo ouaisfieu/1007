@@ -14,6 +14,7 @@ enBref:
 voirAussi:
   - ["Méthode : biais cognitifs", "/methode/biais/"]
   - ["L'ambassade de Russie, poste de renseignement", "/dossiers/ambassade-russe-2025/"]
+  - ["Vulnérabilité : ports et infrastructures critiques", "/vulnerabilites/ports-infrastructures/"]
 ---
 
 ## Les faits

@@ -1,0 +1,72 @@
+---
+title: "Vulnérabilités : la Belgique face à l'ingérence et à la corruption"
+layout: layouts/base.njk
+description: "Corpus et matrice : douze domaines où la Belgique est exposée à l'ingérence étrangère et à la corruption, évalués selon l'exposition, la fragilité et la capacité de réponse, avec leurs sources de référence."
+---
+<header class="hero">
+  <p class="fiche__ref">1007/CORPUS/VULN · mis à jour le 5 décembre 2026</p>
+  <p class="fiche__surtitre">Vulnérabilités</p>
+  <h1>La Belgique face à l'ingérence et à la corruption</h1>
+  <p class="chapo">Les autres rubriques de 1007 regardent les <strong>acteurs</strong> : qui espionne, qui s'ingère, qui contrôle. Celle-ci regarde les <strong>failles</strong> : ce qui, dans les règles, les institutions et les moyens belges, facilite le succès d'une ingérence ou d'une corruption. Elle rassemble une matrice, quatorze fiches thématiques et un corpus de documents de référence, et débouche sur une <a href="/analyses/evaluation-nationale-vulnerabilite/">évaluation nationale de vulnérabilité</a> assortie de recommandations.</p>
+</header>
+
+<div class="prose">
+{% encadre "info", "Pourquoi relier ingérence et corruption" %}
+Le droit belge définit l'ingérence comme une tentative d'influencer une décision par des moyens « illicites, trompeurs ou clandestins ». La corruption en est le moyen le plus ancien. Les affaires récentes le montrent : le [Qatargate](/dossiers/qatargate-2022/) et l'enquête [Huawei](/dossiers/huawei-2025/) sont instruites comme des affaires de corruption, et la VSSE décrit une « zone grise entre lobbying, ingérence et corruption ». Une faille d'intégrité exploitable par un corrupteur privé l'est aussi par un service étranger. Cette rubrique traite donc les deux ensemble.
+{% endencadre %}
+</div>
+
+<h2 id="matrice">La matrice</h2>
+<div class="prose">
+<p>Chaque domaine est noté sur trois axes, de 1 à 5 :</p>
+<ul>
+  <li><strong>Exposition</strong> : la cible attire-t-elle des acteurs hostiles, et la menace y est-elle documentée ?</li>
+  <li><strong>Fragilité</strong> : les règles et les garde-fous laissent-ils des failles ?</li>
+  <li><strong>Capacité de réponse</strong> : l'État détecte-t-il, enquête-t-il, sanctionne-t-il et corrige-t-il ? Plus elle est forte, plus elle <em>réduit</em> la vulnérabilité.</li>
+</ul>
+<p>Le score (de 3 à 15) additionne l'exposition, la fragilité et l'inverse de la capacité. Il se lit par bandes : {% for n in niveauxVuln %}<span class="badge badge--vuln-{{ n.cle }}">{{ n.label }}</span> à partir de {{ n.min }}{% if not loop.last %}, {% endif %}{% endfor %}.</p>
+</div>
+
+{% include "matrice-vulnerabilite.njk" %}
+
+<div class="prose">
+{% encadre "attention", "Ce que cette matrice est, et n'est pas" %}
+Les notes sont des **jugements de la rédaction de 1007**, argumentés dans chaque fiche à partir de sources ouvertes citées. Elles ne résultent ni d'un modèle statistique ni d'un accès à des informations classifiées. Elles servent à **comparer** des domaines entre eux et à **suivre** leur évolution, pas à mesurer un risque absolu. Le niveau de confiance indique la solidité de la base : élevé quand plusieurs évaluateurs indépendants convergent, faible quand une seule source ou des perceptions fondent la note. Les désaccords sont bienvenus : [proposer une correction]({{ site.depot }}/edit/main/src/_data/vulnerabilites.json).
+{% endencadre %}
+</div>
+
+<h2>Les fiches</h2>
+<ul class="grille">
+{% for p in collections.vulnerabilites %}
+  {% set vd = vulnerabilites.domaines | where("id", p.data.domaine) | first %}
+  <li><a class="carte-item" href="{{ p.url }}">
+    <span class="meta">{% if p.data.etiquette %}{{ p.data.etiquette }}{% else %}Domaine {{ p.data.ordre }}{% endif %}</span>
+    <h3>{{ p.data.title }}</h3>
+    <p>{{ p.data.description }}</p>
+    {% if vd %}{% set vv = vd | vuln %}<span><span class="badge badge--vuln-{{ vv.cle }}">{{ vv.label }} · {{ vv.score }}/15</span></span>{% endif %}
+  </a></li>
+{% endfor %}
+  <li><a class="carte-item carte-item--final" href="/analyses/evaluation-nationale-vulnerabilite/"><span class="meta">1007/EVAL/2026-04</span><h3>Évaluation nationale de vulnérabilité</h3><p>La synthèse : jugements clés, hypothèses alternatives et treize recommandations.</p></a></li>
+</ul>
+
+<h2 id="corpus">Le corpus de référence</h2>
+<div class="prose">
+<p>Les documents ci-dessous forment le socle de la rubrique. Chacun est coté selon la <a href="/a-propos/#fiabilite">grille de fiabilité</a> du site ; la <a href="/sources/">bibliographie complète</a> recense toutes les sources de 1007.</p>
+</div>
+{% for g in vulnerabilites.corpus %}
+<h3>{{ g.groupe }}</h3>
+<div class="prose biblio">
+<p>{{ g.description }}</p>
+<ul>
+{% for id in g.sources %}{% set s = id | sourceById %}
+  <li><span class="badge badge--fiab-{{ s.fiabilite }}" title="Fiabilité de la source">{{ s.fiabilite }}</span> {{ s.editeur }}, « <a href="{{ s.url }}" rel="noopener external">{{ s.titre }}</a> », {{ s.date | dateFr }}{% if s.langue != "fr" %} <small>[{{ s.langue }}]</small>{% endif %}.</li>
+{% endfor %}
+</ul>
+</div>
+{% endfor %}
+
+<div class="prose">
+{% encadre "reflexion", "Ce que le corpus ne contient pas" %}
+Ni rapport classifié, ni témoignage anonyme, ni donnée que 1007 n'a pu vérifier dans une source publiée. Les sources néerlandophones restent sous-représentées, comme dans le reste du site ([angles morts](/analyses/angles-morts/)). Plusieurs domaines mériteraient leur propre fiche : défense et industrie d'armement, énergie et nucléaire, télécommunications, gouvernance locale et intercommunales, sport. Ce sont des invitations à <a href="{{ site.depot }}">contribuer</a>.
+{% endencadre %}
+</div>

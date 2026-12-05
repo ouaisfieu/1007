@@ -15,6 +15,8 @@ enBref:
 voirAussi:
   - ["Qatargate (2022)", "/dossiers/qatargate-2022/"]
   - ["Note : de l'espion à l'intermédiaire", "/analyses/du-diplomate-a-l-intermediaire/"]
+  - ["Vulnérabilité : lobbying et transparence", "/vulnerabilites/lobbying/"]
+  - ["Vulnérabilité : ports et infrastructures critiques", "/vulnerabilites/ports-infrastructures/"]
 ---
 
 {% encadre "attention", "Présomption d'innocence" %}

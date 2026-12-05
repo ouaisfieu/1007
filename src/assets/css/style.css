@@ -191,3 +191,24 @@ label.faux, label.faux-si-coche:has(input:checked) { background: color-mix(in sr
 .grille-pays__ref th, .grille-pays__ref td { background: var(--papier); }
 .grille-pays__ref th[scope="row"] { border-left: 4px solid var(--accent); }
 .grille-pays__sources { font-size: .78rem; min-width: 9rem; }
+
+/* Rubrique « Vulnérabilités » : matrice et niveaux */
+.matrice caption { caption-side: bottom; text-align: left; font-size: .8rem; color: var(--doux); padding-top: .5rem; }
+.matrice th, .matrice td { vertical-align: middle; }
+.matrice th[scope="row"] { min-width: 14rem; }
+.matrice--compacte { font-size: .85rem; }
+.tableau-defilant .matrice--compacte { min-width: 36rem; }
+.matrice--compacte th[scope="row"] { min-width: 11rem; }
+.matrice__note { text-align: center !important; font: 700 .9rem var(--mono); background: color-mix(in srgb, var(--accent) calc(var(--n) * 11%), var(--papier)); }
+.matrice__note--capacite { font-style: italic; }
+.matrice__score { text-align: center !important; font: 700 1rem var(--mono); }
+.matrice__tendance { white-space: nowrap; font-size: .85rem; }
+.matrice__competences { font-size: .8rem; color: var(--doux); min-width: 14rem; }
+.badge--vuln-faible { color: var(--ok); }
+.badge--vuln-moderee { color: var(--moyen); }
+.badge--vuln-elevee { color: var(--accent); }
+.badge--vuln-tres-elevee { color: #fff; background: var(--accent); border-color: var(--accent); }
+.vuln-axes { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.vuln-axes small { font: .75rem var(--mono); color: var(--doux); }
+.reco { counter-reset: reco; }
+.reco th[scope="row"] { font: 700 .85rem var(--mono); white-space: nowrap; }

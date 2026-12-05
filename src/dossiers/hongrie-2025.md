@@ -14,6 +14,7 @@ enBref:
 voirAussi:
   - ["Note : angles morts des sources ouvertes", "/analyses/angles-morts/"]
   - ["Fiche : EU INTCEN", "/acteurs/intcen/"]
+  - ["Vulnérabilité : lobbying et transparence", "/vulnerabilites/lobbying/"]
 ---
 
 ## Les faits

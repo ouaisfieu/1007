@@ -16,6 +16,8 @@ voirAussi:
   - ["VSSE", "/acteurs/vsse/"]
   - ["Comité R", "/acteurs/comite-r/"]
   - ["Cadre légal belge", "/cadre-legal/"]
+  - ["Évaluation nationale de vulnérabilité", "/analyses/evaluation-nationale-vulnerabilite/"]
+  - ["Vulnérabilité : lobbying et transparence", "/vulnerabilites/lobbying/"]
 ---
 
 ## Organisation
