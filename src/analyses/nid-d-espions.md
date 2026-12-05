@@ -12,6 +12,7 @@ voirAussi:
   - ["Note : la surface d'attaque en chiffres", "/analyses/surface-d-attaque/"]
   - ["Chronologie", "/chronologie/"]
   - ["Évaluation : le modèle belge au miroir", "/analyses/modele-belge-au-miroir/"]
+  - ["Évaluation nationale de vulnérabilité", "/analyses/evaluation-nationale-vulnerabilite/"]
 ---
 
 ## Jugements clés

@@ -14,6 +14,7 @@ enBref:
 voirAussi:
   - ["Huy : un élu local et le renseignement chinois", "/dossiers/huy-2025/"]
   - ["Belgacom (2013)", "/dossiers/belgacom-2013/"]
+  - ["Vulnérabilité : élus et entourages", "/vulnerabilites/elus/"]
 ---
 
 ## Les faits

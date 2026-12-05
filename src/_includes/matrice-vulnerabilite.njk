@@ -1,0 +1,12 @@
+{#- Matrice de vulnérabilité (données : src/_data/vulnerabilites.json).
+    Sortie sans ligne vide ni indentation pour pouvoir être incluse dans un fichier Markdown.
+    Variable facultative : matriceCompacte (masque les colonnes Confiance et Niveaux de pouvoir). -#}
+<div class="tableau-defilant"><table class="matrice{% if matriceCompacte %} matrice--compacte{% endif %}">
+<caption>Domaines classés par score décroissant. Exposition et fragilité : 1 = faible, 5 = forte. Capacité de réponse : 1 = faible, 5 = forte (elle <em>réduit</em> la vulnérabilité). Score = exposition + fragilité + (6 − capacité), de 3 à 15.</caption>
+<thead><tr><th scope="col">Domaine</th><th scope="col">Exposition</th><th scope="col">Fragilité</th><th scope="col">Capacité de réponse</th><th scope="col">Score</th><th scope="col">Niveau</th><th scope="col">Tendance</th>{% if not matriceCompacte %}<th scope="col">Confiance</th><th scope="col">Niveaux de pouvoir concernés</th>{% endif %}</tr></thead>
+<tbody>
+{%- for d in vulnerabilites.domaines | parScoreVuln %}{% set v = d | vuln %}
+<tr><th scope="row"><a href="{{ d.url }}">{{ d.titre }}</a></th><td class="matrice__note" style="--n:{{ d.exposition }}">{{ d.exposition }}</td><td class="matrice__note" style="--n:{{ d.fragilite }}">{{ d.fragilite }}</td><td class="matrice__note matrice__note--capacite" style="--n:{{ 6 - d.capacite }}">{{ d.capacite }}</td><td class="matrice__score">{{ v.score }}</td><td><span class="badge badge--vuln-{{ v.cle }}">{{ v.label }}</span></td><td class="matrice__tendance">{{ v.tendance }}</td>{% if not matriceCompacte %}<td><span class="badge badge--conf-{{ d.confiance }}">{{ d.confiance | confianceLabel }}</span></td><td class="matrice__competences">{{ d.competences | join(" · ") }}</td>{% endif %}</tr>
+{%- endfor %}
+</tbody>
+</table></div>

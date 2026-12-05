@@ -14,6 +14,8 @@ enBref:
 voirAussi:
   - ["Cadre légal : l'incrimination d'ingérence", "/cadre-legal/#ingerence"]
   - ["Qatargate (2022)", "/dossiers/qatargate-2022/"]
+  - ["Vulnérabilité : élus et entourages", "/vulnerabilites/elus/"]
+  - ["Vulnérabilité : médias et désinformation", "/vulnerabilites/medias/"]
 ---
 
 {% encadre "attention", "Présomption d'innocence" %}

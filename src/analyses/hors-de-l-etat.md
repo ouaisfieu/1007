@@ -11,6 +11,8 @@ voirAussi:
   - ["Note : de l'espion à l'intermédiaire", "/analyses/du-diplomate-a-l-intermediaire/"]
   - ["Note : angles morts des sources ouvertes", "/analyses/angles-morts/"]
   - ["Comparer : la rubrique", "/comparer/"]
+  - ["Vulnérabilité : médias et désinformation", "/vulnerabilites/medias/"]
+  - ["Évaluation nationale de vulnérabilité", "/analyses/evaluation-nationale-vulnerabilite/"]
 ---
 
 ## Jugements clés

@@ -14,6 +14,7 @@ enBref:
 voirAussi:
   - ["Les écoutes du Justus Lipsius (2003)", "/dossiers/justus-lipsius-2003/"]
   - ["Note : angles morts des sources ouvertes", "/analyses/angles-morts/"]
+  - ["Vulnérabilité : ports et infrastructures critiques", "/vulnerabilites/ports-infrastructures/"]
 ---
 
 ## Les faits

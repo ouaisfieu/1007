@@ -9,6 +9,8 @@ chapo: "Que nous apprennent les affaires publiques, prises ensemble, sur la mani
 voirAussi:
   - ["Évaluation : Bruxelles, nid d'espions", "/analyses/nid-d-espions/"]
   - ["Guide de vigilance", "/analyses/guide-vigilance/"]
+  - ["Vulnérabilité : élus et entourages", "/vulnerabilites/elus/"]
+  - ["Évaluation nationale de vulnérabilité", "/analyses/evaluation-nationale-vulnerabilite/"]
 ---
 
 ## Matrice comparative

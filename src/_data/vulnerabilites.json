@@ -1,0 +1,194 @@
+{
+  "domaines": [
+    {
+      "id": "lobbying",
+      "titre": "Lobbying et transparence de l'influence",
+      "url": "/vulnerabilites/lobbying/",
+      "exposition": 5,
+      "fragilite": 4,
+      "capacite": 2,
+      "tendance": "stable",
+      "confiance": "moderee",
+      "competences": ["Chambre et gouvernement fédéral", "Parlements et gouvernements des entités fédérées", "Institutions de l'UE (registre propre)"],
+      "resume": "Un registre parlementaire sans contrainte réelle, rien pour le gouvernement fédéral, pas de registre de l'influence étrangère : la Commission ne constate « aucun progrès ».",
+      "dossiers": [["Huawei (2025-)", "/dossiers/huawei-2025/"], ["Qatargate (2022-)", "/dossiers/qatargate-2022/"]],
+      "sources": ["ce-rol-2026-be", "chambre-2018-lobbies", "vsse-ir-2025", "bt-2026-directive"]
+    },
+    {
+      "id": "integrite",
+      "titre": "Intégrité des décideurs : conflits d'intérêts, cadeaux, portes tournantes",
+      "url": "/vulnerabilites/integrite/",
+      "exposition": 4,
+      "fragilite": 4,
+      "capacite": 2,
+      "tendance": "hausse",
+      "confiance": "elevee",
+      "competences": ["Chambre (Commission fédérale de déontologie)", "Gouvernement fédéral (ministres et cabinets)", "Cour des comptes (déclarations)", "Entités fédérées (règles propres)"],
+      "resume": "Aucune règle de « portes tournantes », des déclarations de patrimoine sous pli scellé jamais vérifiées, des recommandations du GRECO de 2014 toujours partiellement appliquées.",
+      "dossiers": [["Qatargate (2022-)", "/dossiers/qatargate-2022/"]],
+      "sources": ["greco-2026-belgique", "ce-rol-2026-be", "bt-2026-cpi"]
+    },
+    {
+      "id": "elus",
+      "titre": "Élus, assistants et entourages",
+      "url": "/vulnerabilites/elus/",
+      "exposition": 5,
+      "fragilite": 3,
+      "capacite": 3,
+      "tendance": "hausse",
+      "confiance": "moderee",
+      "competences": ["Assemblées fédérales et fédérées", "Parlement européen (immunités)", "Communes (bourgmestres)", "VSSE et SGRS (sensibilisation)"],
+      "resume": "Les élus et leurs collaborateurs sont la première cible de l'ingérence chinoise à Bruxelles et une cible privilégiée de l'ingérence russe ; la sensibilisation préventive reste à systématiser.",
+      "dossiers": [["Creyelman (2023-2025)", "/dossiers/creyelman-2023/"], ["Huy (2020-2025)", "/dossiers/huy-2025/"], ["APT31 (2021-2024)", "/dossiers/apt31-parlementaires-2024/"], ["Voice of Europe (2024)", "/dossiers/voice-of-europe-2024/"]],
+      "sources": ["vsse-ir-2025", "comiter-ingerence-fin", "tnw-2026-huawei"]
+    },
+    {
+      "id": "financement-politique",
+      "titre": "Financement des partis et des campagnes",
+      "url": "/vulnerabilites/financement-politique/",
+      "exposition": 3,
+      "fragilite": 2,
+      "capacite": 3,
+      "tendance": "stable",
+      "confiance": "moderee",
+      "competences": ["Chambre (Commission de contrôle)", "VSSE (pool de renseignement financier)", "CTIF"],
+      "resume": "Un financement public massif et des dons plafonnés rendent les partis peu dépendants de l'argent privé ; le risque se déplace vers l'argent liquide, les structures écrans et les personnes.",
+      "dossiers": [["Qatargate (2022-)", "/dossiers/qatargate-2022/"], ["Voice of Europe (2024)", "/dossiers/voice-of-europe-2024/"]],
+      "sources": ["comiter-ingerence-fin", "rtbf-2023-dotations", "lalibre-2026-dotations"]
+    },
+    {
+      "id": "justice",
+      "titre": "Moyens d'enquête et de sanction",
+      "url": "/vulnerabilites/justice/",
+      "exposition": 4,
+      "fragilite": 3,
+      "capacite": 2,
+      "tendance": "stable",
+      "confiance": "elevee",
+      "competences": ["Justice fédérale (parquets, juges d'instruction)", "Police fédérale (OCRC)", "CTIF", "Parquet européen"],
+      "resume": "Le droit a été modernisé, mais l'OCDE, le GAFI et la Commission convergent : le manque de moyens « à chaque étape » empêche les affaires d'aboutir.",
+      "dossiers": [["Qatargate (2022-)", "/dossiers/qatargate-2022/"], ["Huawei (2025-)", "/dossiers/huawei-2025/"]],
+      "sources": ["ocde-2025-phase4-cp", "gafi-2025-belgique", "ce-rol-2026-be", "bt-2025-juge-narco"]
+    },
+    {
+      "id": "lanceurs-d-alerte",
+      "titre": "Signalement et protection des lanceurs d'alerte",
+      "url": "/vulnerabilites/lanceurs-d-alerte/",
+      "exposition": 3,
+      "fragilite": 2,
+      "capacite": 3,
+      "tendance": "baisse",
+      "confiance": "moderee",
+      "competences": ["Fédéral (Médiateur fédéral, coordinateur)", "Entités fédérées (leurs administrations)", "Employeurs (canaux internes)"],
+      "resume": "Les lois de 2022 sont jugées conformes aux standards internationaux ; leur usage reste faible dans le secteur public et leur évaluation est en cours.",
+      "dossiers": [],
+      "sources": ["mediateur-2023-integrite", "ocde-2025-phase4-cp", "ce-rol-2026-be"]
+    },
+    {
+      "id": "ports-infrastructures",
+      "titre": "Ports, logistique et infrastructures critiques",
+      "url": "/vulnerabilites/ports-infrastructures/",
+      "exposition": 5,
+      "fragilite": 3,
+      "capacite": 3,
+      "tendance": "stable",
+      "confiance": "moderee",
+      "competences": ["Région flamande et autorités portuaires", "Fédéral (douanes, police, justice)", "Comité de filtrage interfédéral", "Communes"],
+      "resume": "Anvers, porte d'entrée de la cocaïne en Europe, expose ses travailleurs et ses agents à la corruption ; les terminaux, plateformes logistiques et sous-traitants stratégiques attirent des investisseurs liés à des États.",
+      "dossiers": [["Drones au-dessus des sites sensibles (2025)", "/dossiers/drones-2025/"]],
+      "sources": ["vsse-ir-2025", "belga-2026-cocaine", "eppo-2026-steamboat", "euronews-2023-alibaba", "dh-2026-nhv"]
+    },
+    {
+      "id": "finance-sanctions",
+      "titre": "Place financière, sanctions et blanchiment",
+      "url": "/vulnerabilites/finance-sanctions/",
+      "exposition": 5,
+      "fragilite": 3,
+      "capacite": 3,
+      "tendance": "stable",
+      "confiance": "moderee",
+      "competences": ["Fédéral (Finances, Trésorerie)", "CTIF", "Superviseurs financiers", "UE (sanctions)"],
+      "resume": "Euroclear concentre en Belgique le risque juridique et politique des avoirs russes immobilisés ; le GAFI juge le dispositif anti-blanchiment conforme sur le papier mais sous-doté.",
+      "dossiers": [["SWIFT (2006)", "/dossiers/swift-2006/"]],
+      "sources": ["egmont-2026-euroclear", "gafi-2025-belgique"]
+    },
+    {
+      "id": "diasporas-cultes",
+      "titre": "Diasporas, cultes et répression transnationale",
+      "url": "/vulnerabilites/diasporas-cultes/",
+      "exposition": 4,
+      "fragilite": 3,
+      "capacite": 3,
+      "tendance": "stable",
+      "confiance": "moderee",
+      "competences": ["Fédéral (Justice : cultes et ministres du culte ; VSSE)", "Régions (reconnaissance des communautés locales)", "Communes et polices locales"],
+      "resume": "Des États tiers surveillent leurs diasporas et cherchent à peser sur l'islam de Belgique ; les réponses publiques se heurtent au droit (liberté de culte) et à la difficulté de prouver.",
+      "dossiers": [],
+      "sources": ["vsse-ir-2025", "comiter-2023-toujgani", "cc-2025-124", "bt-2025-china-targets"]
+    },
+    {
+      "id": "universites",
+      "titre": "Universités et recherche",
+      "url": "/vulnerabilites/universites/",
+      "exposition": 4,
+      "fragilite": 3,
+      "capacite": 3,
+      "tendance": "stable",
+      "confiance": "moderee",
+      "competences": ["Communautés (enseignement supérieur et recherche)", "Régions (contrôle des exportations)", "Universités (autorégulation)", "VSSE (sensibilisation)"],
+      "resume": "Universités, centres de recherche et spin-offs sont dans le viseur chinois selon la VSSE ; la réponse repose surtout sur l'autorégulation des établissements.",
+      "dossiers": [["BelGaN (2026)", "/dossiers/belgan-2026/"], ["Enquêtes « chinoises » (2020)", "/dossiers/affaires-chinoises-2020/"]],
+      "sources": ["vsse-ir-2025", "uantwerpen-kennisveiligheid", "bt-2019-vub-confucius"]
+    },
+    {
+      "id": "medias",
+      "titre": "Médias, information et désinformation",
+      "url": "/vulnerabilites/medias/",
+      "exposition": 3,
+      "fragilite": 2,
+      "capacite": 3,
+      "tendance": "stable",
+      "confiance": "faible",
+      "competences": ["Communautés (régulateurs et médias publics)", "Fédéral (VSSE, Conseil national de sécurité)", "UE (sanctions, règlements numériques)"],
+      "resume": "Les campagnes existent et visent surtout l'échelon européen ; leur effet mesuré sur le public belge est faible, mais les régulateurs manquent de moyens.",
+      "dossiers": [["Voice of Europe (2024)", "/dossiers/voice-of-europe-2024/"]],
+      "sources": ["ce-rol-2026-be", "vrt-2024-cns-elections", "edmo-2024-pravda", "vsse-ir-2025"]
+    },
+    {
+      "id": "marches-publics",
+      "titre": "Marchés publics et commande publique",
+      "url": "/vulnerabilites/marches-publics/",
+      "exposition": 4,
+      "fragilite": 3,
+      "capacite": 2,
+      "tendance": "stable",
+      "confiance": "faible",
+      "competences": ["Tous les niveaux de pouvoir (pouvoirs adjudicateurs)", "Cour des comptes", "Audit fédéral"],
+      "resume": "Un tiers des entreprises disent avoir perdu un marché à cause de la corruption ; près d'un appel d'offres sur quatre ne reçoit qu'une offre.",
+      "dossiers": [],
+      "sources": ["ce-rol-2026-be"]
+    }
+  ],
+  "corpus": [
+    {
+      "groupe": "Évaluations internationales",
+      "description": "Ce que disent de la Belgique les évaluateurs extérieurs : leurs constats convergent, et c'est ce qui leur donne du poids.",
+      "sources": ["greco-2026-belgique", "ocde-2025-phase4", "ocde-2025-phase4-cp", "ce-rol-2026-be", "gafi-2025-belgique", "bt-2026-cpi"]
+    },
+    {
+      "groupe": "Documents officiels belges",
+      "description": "Rapports publics des services, de leur organe de contrôle et du gouvernement : la parole de l'État sur ses propres vulnérabilités.",
+      "sources": ["sns-2026", "vsse-ir-2025", "vsse-ir-2024", "sgrs-ra-2025", "comiter-ingerence-fin", "comiter-2023-toujgani", "comiter-ra-2024", "comiter-retro-2025"]
+    },
+    {
+      "groupe": "Textes et décisions",
+      "description": "Le droit applicable et les décisions qui en fixent les limites.",
+      "sources": ["chambre-2018-lobbies", "mediateur-2023-integrite", "comiter-codex", "loi-mrd-2010", "justice-cp-2026", "cc-2025-124", "eucrim-2026-directive", "bt-2026-directive", "registre-transparence"]
+    },
+    {
+      "groupe": "Analyses et enquêtes indépendantes",
+      "description": "Think tanks, observatoires, parquet européen et journalisme d'investigation : ce que l'État ne dit pas lui-même.",
+      "sources": ["egmont-2026-euroclear", "edmo-2024-pravda", "bt-2025-china-targets", "lalibre-2026-dotations", "bt-2025-juge-narco", "eppo-2026-steamboat"]
+    }
+  ]
+}

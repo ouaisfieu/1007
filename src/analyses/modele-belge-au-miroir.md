@@ -11,6 +11,8 @@ voirAussi:
   - ["Fiche Belgique (référence)", "/comparer/belgique/"]
   - ["Évaluation : le renseignement hors de l'État", "/analyses/hors-de-l-etat/"]
   - ["Évaluation : Bruxelles, nid d'espions", "/analyses/nid-d-espions/"]
+  - ["Évaluation nationale de vulnérabilité", "/analyses/evaluation-nationale-vulnerabilite/"]
+  - ["Vulnérabilité : lobbying et transparence", "/vulnerabilites/lobbying/"]
 ---
 
 ## Jugements clés

@@ -36,7 +36,7 @@ export default function (eleventyConfig) {
   // ---- Collections -------------------------------------------------------
   const byOrder = (a, b) => (a.data.ordre ?? 99) - (b.data.ordre ?? 99) || a.data.title.localeCompare(b.data.title, "fr");
   const parDateDesc = (a, b) => b.date - a.date;
-  for (const section of ["methode", "acteurs", "dossiers", "analyses", "parcours", "comparer"]) {
+  for (const section of ["methode", "acteurs", "dossiers", "analyses", "parcours", "comparer", "vulnerabilites"]) {
     eleventyConfig.addCollection(section, (api) =>
       api
         .getFilteredByGlob(`src/${section}/*.md`)
@@ -121,6 +121,31 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("sourceById", (id) => ({ id, ...sources[id] }));
   eleventyConfig.addFilter("where", (arr = [], key, val) => arr.filter((x) => x[key] === val));
   eleventyConfig.addFilter("sortBy", (arr = [], key) => [...arr].sort((a, b) => String(a[key]).localeCompare(String(b[key]), "fr")));
+
+  // ---- Matrice de vulnérabilité ------------------------------------------
+  // Score = exposition + fragilité + (6 − capacité de réponse), de 3 à 15.
+  // Les seuils sont une convention de lecture de 1007, pas une norme.
+  const NIVEAUX_VULN = [
+    { cle: "faible", label: "Faible", min: 3 },
+    { cle: "moderee", label: "Modérée", min: 6 },
+    { cle: "elevee", label: "Élevée", min: 9 },
+    { cle: "tres-elevee", label: "Très élevée", min: 12 },
+  ];
+  const TENDANCES = {
+    hausse: "↗ en hausse",
+    stable: "→ stable",
+    baisse: "↘ en baisse",
+  };
+  eleventyConfig.addFilter("vuln", (d = {}) => {
+    const score = d.exposition + d.fragilite + (6 - d.capacite);
+    const niveau = [...NIVEAUX_VULN].reverse().find((n) => score >= n.min) || NIVEAUX_VULN[0];
+    return { score, cle: niveau.cle, label: niveau.label, tendance: TENDANCES[d.tendance] || d.tendance };
+  });
+  eleventyConfig.addFilter("parScoreVuln", (arr = []) => {
+    const sc = (d) => d.exposition + d.fragilite + (6 - d.capacite);
+    return [...arr].sort((a, b) => sc(b) - sc(a) || a.titre.localeCompare(b.titre, "fr"));
+  });
+  eleventyConfig.addGlobalData("niveauxVuln", NIVEAUX_VULN);
 
   eleventyConfig.addGlobalData("probaEchelle", PROBA);
   eleventyConfig.addGlobalData("confianceEchelle", CONFIANCE);

@@ -14,6 +14,7 @@ const lieux = lire("src/_data/lieux.json");
 const site = lire("src/_data/site.json");
 const pays = lire("src/_data/pays.json");
 const quiz = lire("src/_data/quiz.json");
+const vulnerabilites = lire("src/_data/vulnerabilites.json");
 
 // 1. Sources
 const TYPES = ["officiel", "juridique", "academique", "presse", "ong", "encyclopedie", "partie"];
@@ -40,7 +41,7 @@ if (dates.join() !== [...dates].sort().join()) err("chronologie : les événemen
 
 // 3. Fiches Markdown : front matter minimal et au moins une source pour les dossiers et analyses
 const fm = (txt) => (txt.match(/^---\n([\s\S]*?)\n---/) || [])[1] || "";
-for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours", "comparer"]) {
+for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours", "comparer", "vulnerabilites"]) {
   for (const f of readdirSync(join("src", dossier)).filter((f) => f.endsWith(".md"))) {
     const txt = readFileSync(join("src", dossier, f), "utf8");
     const meta = fm(txt);
@@ -50,7 +51,12 @@ for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours",
       const st = (meta.match(/^statut:\s*(\S+)/m) || [])[1];
       if (!site.statuts[st]) err(`${dossier}/${f} : statut absent ou inconnu`);
     }
-    if (["dossiers", "analyses", "acteurs", "parcours", "comparer"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
+    if (["dossiers", "analyses", "acteurs", "parcours", "comparer", "vulnerabilites"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
+    if (dossier === "vulnerabilites") {
+      if (!/^ordre:/m.test(meta)) err(`vulnerabilites/${f} : ordre manquant`);
+      const dom = (meta.match(/^domaine:\s*"?([^"\n]+)"?/m) || [])[1];
+      if (dom && !vulnerabilites.domaines.some((d) => d.id === dom)) err(`vulnerabilites/${f} : domaine inconnu ${dom}`);
+    }
     if (dossier === "parcours") {
       const id = f.replace(/\.md$/, "");
       if (!/^ordre:/m.test(meta)) err(`parcours/${f} : ordre manquant`);
@@ -73,6 +79,26 @@ for (const p of pays) {
   if (!existsSync(join("src", "comparer", `${p.id}.md`))) err(`${n} : fiche src/comparer/${p.id}.md introuvable`);
   for (const id of p.sources || []) if (!sources[id]) err(`${n} : source inconnue ${id}`);
   if (p.capitaleHote) for (const c of ["ville", "protectionPenale", "posture"]) if (!p.capitaleHote[c]) err(`${n} : capitaleHote.${c} manquant`);
+}
+
+// 3 quater. Matrice de vulnérabilité (src/_data/vulnerabilites.json)
+const idsVuln = new Set();
+const note = (v) => Number.isInteger(v) && v >= 1 && v <= 5;
+for (const d of vulnerabilites.domaines || []) {
+  const n = `vulnérabilité « ${d.titre || d.id} »`;
+  for (const c of ["id", "titre", "url", "resume", "competences", "sources"]) if (!d[c] || (Array.isArray(d[c]) && !d[c].length)) err(`${n} : champ « ${c} » manquant`);
+  if (idsVuln.has(d.id)) err(`${n} : identifiant en double`);
+  idsVuln.add(d.id);
+  if (d.url !== `/vulnerabilites/${d.id}/`) err(`${n} : l'URL doit être /vulnerabilites/${d.id}/`);
+  if (!existsSync(join("src", "vulnerabilites", `${d.id}.md`))) err(`${n} : fiche src/vulnerabilites/${d.id}.md introuvable`);
+  for (const c of ["exposition", "fragilite", "capacite"]) if (!note(d[c])) err(`${n} : ${c} doit être un entier de 1 à 5`);
+  if (!["hausse", "stable", "baisse"].includes(d.tendance)) err(`${n} : tendance inconnue (${d.tendance})`);
+  if (!["elevee", "moderee", "faible"].includes(d.confiance)) err(`${n} : confiance inconnue (${d.confiance})`);
+  for (const id of d.sources || []) if (!sources[id]) err(`${n} : source inconnue ${id}`);
+}
+for (const g of vulnerabilites.corpus || []) {
+  if (!g.groupe || !g.sources?.length) err(`corpus « ${g.groupe} » : groupe ou sources manquants`);
+  for (const id of g.sources || []) if (!sources[id]) err(`corpus « ${g.groupe} » : source inconnue ${id}`);
 }
 
 // 3 bis. Quiz du parcours : réponses valides, sources existantes
@@ -123,4 +149,4 @@ if (erreurs.length) {
   console.error(`✗ ${erreurs.length} problème(s) :\n- ` + erreurs.join("\n- "));
   process.exit(1);
 }
-console.log(`✓ Validation réussie : ${Object.keys(sources).length} sources, ${chronologie.length} événements, ${lieux.length} lieux.`);
+console.log(`✓ Validation réussie : ${Object.keys(sources).length} sources, ${chronologie.length} événements, ${lieux.length} lieux, ${vulnerabilites.domaines.length} domaines de vulnérabilité.`);

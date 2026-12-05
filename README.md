@@ -9,9 +9,10 @@ Le site ne se contente pas de restituer : il **analyse**, à la manière d'un se
 | Rubrique | Contenu |
 |---|---|
 | Dossiers | 18 affaires : Justus Lipsius (2003), SWIFT, BND (2015), Belgacom, Assadi, enquêtes « chinoises » 2020, APT31, expulsions russes 2021-2025, Qatargate, Creyelman, Voice of Europe, Huawei, Huy, réseau hongrois, drones 2025, SHAPE 2026, BelGaN |
-| Analyses | Évaluation de fond « nid d'espions », évaluations comparées « le modèle belge au miroir » et « hors de l'État » (OSINT, privé, lobbys, proxys, ONG), surface d'attaque en chiffres, note sur les modes opératoires, note réflexive sur les angles morts, guide de vigilance |
+| Analyses | Évaluation nationale de vulnérabilité à l'ingérence et à la corruption (8 jugements clés, 13 recommandations), évaluation de fond « nid d'espions », évaluations comparées « le modèle belge au miroir » et « hors de l'État » (OSINT, privé, lobbys, proxys, ONG), surface d'attaque en chiffres, note sur les modes opératoires, note réflexive sur les angles morts, guide de vigilance |
 | Acteurs | VSSE, SGRS, Comité R, OCAM, EU INTCEN, OTAN |
 | Comparer | Grille comparative de 10 modèles nationaux (Belgique, France, Pays-Bas, Royaume-Uni, Allemagne, États-Unis, Autriche, Suisse, Luxembourg, Danemark) : organisation, contrôle, autorisation, registre d'influence, moyens, protection des capitales hôtes ; une fiche par pays |
+| Vulnérabilités | Matrice de 12 domaines notés (exposition, fragilité, capacité de réponse) : lobbying, intégrité des décideurs, élus et entourages, financement politique, justice, lanceurs d'alerte, ports et infrastructures, finance et sanctions, diasporas et cultes, universités, médias, marchés publics ; fiches transversales sur le fédéralisme et les évaluations internationales (GRECO, OCDE, GAFI, Commission européenne) ; corpus de référence |
 | Cadre légal | Lois de 1991, 1998, 2010, réforme pénale 2024, Convention de Vienne |
 | Méthode | Cycle du renseignement, cotation des sources, probabilités et confiance, biais, ACH |
 | Parcours | 6 modules guidés « analyste débutant » avec quiz corrigés et sourcés, simulation complète et fictive (fuite « Mont des Arts ») |
@@ -53,12 +54,14 @@ src/
     chronologie.json
     lieux.json      points de la carte
     pays.json       grille comparative (une entrée = un pays)
+    vulnerabilites.json  matrice de vulnérabilité (une entrée = un domaine) et corpus
     glossaire.json
     site.json       navigation, statuts, catégories
   _includes/layouts gabarits (base, fiche)
   dossiers/         une affaire = un fichier Markdown
   analyses/         produits d'analyse originaux
   comparer/         une fiche par modèle national
+  vulnerabilites/   une fiche par domaine de vulnérabilité
   acteurs/  methode/  cadre-legal/  ...
   assets/           CSS et JS
 scripts/valider.mjs contrôle qualité exécuté en CI

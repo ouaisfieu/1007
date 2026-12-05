@@ -14,6 +14,7 @@ enBref:
 voirAussi:
   - ["Affaire Creyelman (2023)", "/dossiers/creyelman-2023/"]
   - ["Glossaire : fausse bannière", "/glossaire/#fausse-banniere"]
+  - ["Vulnérabilité : sécurité du savoir", "/vulnerabilites/universites/"]
 ---
 
 {% encadre "attention", "Présomption d'innocence" %}

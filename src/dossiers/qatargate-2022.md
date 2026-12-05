@@ -15,6 +15,8 @@ voirAussi:
   - ["Voice of Europe (2024)", "/dossiers/voice-of-europe-2024/"]
   - ["Huawei (2025)", "/dossiers/huawei-2025/"]
   - ["Note : de l'espion à l'intermédiaire", "/analyses/du-diplomate-a-l-intermediaire/"]
+  - ["Vulnérabilité : lobbying et transparence", "/vulnerabilites/lobbying/"]
+  - ["Vulnérabilité : moyens d'enquête et de sanction", "/vulnerabilites/justice/"]
 ---
 
 {% encadre "attention", "Présomption d'innocence" %}
