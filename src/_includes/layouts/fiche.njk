@@ -12,6 +12,7 @@
       {% if acteurs %}<div><dt>Acteurs</dt><dd>{{ acteurs | join(", ") }}</dd></div>{% endif %}
       {% if statut %}<div><dt>Statut</dt><dd><span class="badge badge--statut-{{ statut }}" title="{{ site.statuts[statut].desc }}">{{ site.statuts[statut].label }}</span></dd></div>{% endif %}
       {% if confiance %}<div><dt>Confiance globale</dt><dd><a href="/a-propos/#confiance" class="badge badge--conf-{{ confiance }}">{{ confiance | confianceLabel }}</a></dd></div>{% endif %}
+      {% if duree %}<div><dt>Durée</dt><dd>{{ duree }}</dd></div>{% endif %}
       {% if maj %}<div><dt>Mise à jour</dt><dd>{{ maj | dateFr }}</dd></div>{% endif %}
     </dl>
   </header>
@@ -19,6 +20,12 @@
   <section class="enbref" aria-label="En bref">
     <h2>En bref</h2>
     <ul>{% for p in enBref %}<li>{{ p | safe }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% if objectifs %}
+  <section class="enbref enbref--objectifs" aria-label="Objectifs">
+    <h2>À la fin de ce module, vous saurez</h2>
+    <ul>{% for p in objectifs %}<li>{{ p | safe }}</li>{% endfor %}</ul>
   </section>
   {% endif %}
   <div class="fiche__corps prose">
@@ -38,9 +45,19 @@
     </ol>
   </section>
   {% endif %}
+  {% if type == "module" %}
+  {% set mods = collections.parcours %}
+  {% for m in mods %}{% if m.url == page.url %}{% set ix = loop.index0 %}
+  <nav class="pager" aria-label="Navigation du parcours">
+    {% if ix > 0 %}<a rel="prev" href="{{ mods[ix - 1].url }}">← Module {{ ix }} : {{ mods[ix - 1].data.title }}</a>{% else %}<a href="/parcours/">← Présentation du parcours</a>{% endif %}
+    {% if ix < mods.length - 1 %}<a rel="next" href="{{ mods[ix + 1].url }}">Module {{ ix + 2 }} : {{ mods[ix + 1].data.title }} →</a>{% else %}<a rel="next" href="/parcours/simulation/">Exercice final : la fuite « Mont des Arts » →</a>{% endif %}
+  </nav>
+  {% endif %}{% endfor %}
+  {% endif %}
   {% if voirAussi %}
   <section class="voiraussi"><h2>Voir aussi</h2><ul>{% for l in voirAussi %}<li><a href="{{ l[1] }}">{{ l[0] }}</a></li>{% endfor %}</ul></section>
   {% endif %}
   <p class="fiche__contribuer"><a href="{{ site.depot }}/edit/main/{{ page.inputPath | replace('./', '') }}">Proposer une correction</a> — une erreur, une source manquante ? Le contenu est ouvert aux contributions.</p>
 </article>
 {% endblock %}
+{% block scripts %}{% if type == "module" or type == "simulation" %}<script src="/assets/js/parcours.js" defer></script>{% endif %}{% endblock %}

@@ -6,6 +6,7 @@ const md = markdownIt({ html: true, typographer: false });
 
 const sources = JSON.parse(readFileSync("src/_data/sources.json", "utf8"));
 const glossaire = JSON.parse(readFileSync("src/_data/glossaire.json", "utf8"));
+const quiz = JSON.parse(readFileSync("src/_data/quiz.json", "utf8"));
 
 // Échelle de probabilité estimative (alignée sur les bandes de l'ICD 203 américaine)
 const PROBA = {
@@ -35,7 +36,7 @@ export default function (eleventyConfig) {
   // ---- Collections -------------------------------------------------------
   const byOrder = (a, b) => (a.data.ordre ?? 99) - (b.data.ordre ?? 99) || a.data.title.localeCompare(b.data.title, "fr");
   const parDateDesc = (a, b) => b.date - a.date;
-  for (const section of ["methode", "acteurs", "dossiers", "analyses"]) {
+  for (const section of ["methode", "acteurs", "dossiers", "analyses", "parcours"]) {
     eleventyConfig.addCollection(section, (api) =>
       api
         .getFilteredByGlob(`src/${section}/*.md`)
@@ -49,12 +50,13 @@ export default function (eleventyConfig) {
 
   // ---- Références aux sources -------------------------------------------
   // {% src "id" %} -> appel de note cliquable ; la liste est générée en bas de page.
-  eleventyConfig.addShortcode("src", (id, precision = "") => {
+  const appelSource = (id, precision = "") => {
     const s = sources[id];
     if (!s) throw new Error(`Source inconnue : ${id}`);
     const p = precision ? `, ${esc(precision)}` : "";
     return `<a class="ref" data-src="${id}" href="#src-${id}" title="${esc(s.titre)}">[${esc(s.court)}${p}]</a>`;
-  });
+  };
+  eleventyConfig.addShortcode("src", appelSource);
   eleventyConfig.addFilter("sourcesCitees", (html = "") => {
     const ids = [...new Set([...String(html).matchAll(/data-src="([^"]+)"/g)].map((m) => m[1]))];
     return ids.map((id) => ({ id, ...sources[id] }));
@@ -84,6 +86,23 @@ export default function (eleventyConfig) {
     return `<a class="terme" href="/glossaire/#${id}" data-def="${esc(g.definition)}">${esc(texte || g.terme)}</a>`;
   });
 
+  // ---- Quiz du parcours ---------------------------------------------------
+  // {% quiz "module" %} : questions tirées de src/_data/quiz.json. Les explications
+  // peuvent citer des sources (champ "sources"), ajoutées à la bibliographie de la page.
+  eleventyConfig.addShortcode("quiz", (id) => {
+    const q = quiz[id];
+    if (!q) throw new Error(`Quiz inconnu : ${id}`);
+    const questions = q.questions.map((x, i) => {
+      if (!(x.bonne >= 0 && x.bonne < x.choix.length)) throw new Error(`Quiz ${id}, question ${i + 1} : réponse invalide`);
+      const refs = (x.sources || []).map((s) => (Array.isArray(s) ? appelSource(...s) : appelSource(s))).join(" ");
+      const choix = x.choix
+        .map((c, j) => `<label><input type="radio" name="${id}-${i}" value="${j}"> ${md.renderInline(c)}</label>`)
+        .join("");
+      return `<fieldset class="quiz__q" data-bonne="${x.bonne}"><legend>${i + 1}. ${md.renderInline(x.q)}</legend>${choix}<div class="quiz__expl" hidden data-pagefind-ignore><p>${md.renderInline(x.explication)}${refs ? " " + refs : ""}</p></div></fieldset>`;
+    });
+    return `<form class="quiz outil" data-quiz="${id}" data-pagefind-ignore><p class="quiz__titre">Quiz : ${esc(q.titre)}</p>${questions.join("")}<p><button type="submit">Vérifier mes réponses</button> <button type="reset" class="secondaire">Recommencer</button></p><p class="quiz__score resultat" hidden aria-live="polite"></p></form>`;
+  });
+
   // ---- Filtres utilitaires ----------------------------------------------
   eleventyConfig.addFilter("dateFr", (d) => {
     if (!d) return "";
@@ -97,6 +116,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("confianceLabel", (c) => CONFIANCE[c] || c);
   eleventyConfig.addFilter("probaLabel", (p) => PROBA[p]?.label || p);
   eleventyConfig.addFilter("head", (arr = [], n) => arr.slice(0, n));
+  eleventyConfig.addFilter("nbQuestions", (q = {}) => Object.values(q).reduce((n, x) => n + x.questions.length, 0));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addFilter("sourceById", (id) => ({ id, ...sources[id] }));
   eleventyConfig.addFilter("where", (arr = [], key, val) => arr.filter((x) => x[key] === val));

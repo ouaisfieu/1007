@@ -139,3 +139,47 @@ h3 { font-size: 1.15rem; margin-top: 1.6rem; }
 
 .pagefind-ui { --pagefind-ui-primary: var(--accent); --pagefind-ui-text: var(--encre); --pagefind-ui-background: var(--papier); --pagefind-ui-border: var(--trait); --pagefind-ui-tag: var(--fond); --pagefind-ui-font: var(--sans); }
 @media print { .entete, .pied, .fiche__contribuer, .menu-btn { display: none; } .marquage { background: none; color: #000; border: 1px solid #000; } }
+
+/* Parcours pédagogique */
+.parcours { counter-reset: none; }
+.carte-item.fait { border-color: var(--ok); }
+.carte-item--final { border-style: dashed; border-color: var(--accent); }
+.progres { font: 700 .8rem var(--mono); color: var(--ok); }
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin: 2.5rem 0 1rem; padding: .8rem 1rem; background: var(--papier); border: 1px solid var(--trait); border-radius: var(--rayon); font-size: .92rem; }
+.pager a[rel="next"] { margin-left: auto; text-align: right; }
+.lien-bouton { font: inherit; background: none; border: 0; padding: 0; color: var(--accent-2); text-decoration: underline; cursor: pointer; }
+.quiz { max-width: 46rem; }
+.quiz__titre { font: 700 .8rem var(--mono); text-transform: uppercase; letter-spacing: .08em; margin: .2rem 0 .8rem; }
+.quiz__q { border: 0; border-top: 1px solid var(--trait); margin: 0; padding: .8rem 0; }
+.quiz__q legend { font-weight: 600; padding: 0; margin-bottom: .3rem; }
+.quiz__q label, .coches label, .verifs label { display: block; margin: .25rem 0; padding: .2rem .4rem; border-radius: 4px; cursor: pointer; }
+.quiz__expl { margin-top: .4rem; padding: .4rem .7rem; font-size: .92rem; border-left: 3px solid var(--accent-2); background: var(--fond); }
+.quiz__expl p { margin: 0; }
+label.juste { background: color-mix(in srgb, var(--ok) 18%, transparent); }
+label.faux, label.faux-si-coche:has(input:checked) { background: color-mix(in srgb, var(--faible) 18%, transparent); }
+.etape { background: var(--papier); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .4rem 1.2rem 1rem; margin: 1.4rem 0; max-width: 52rem; }
+.etape h2 { margin-top: .8rem; }
+.etape__num { display: block; font: 700 .75rem var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }
+.etape__rappel { font-size: .88rem; color: var(--doux); }
+.etape fieldset { border: 0; padding: 0; margin: .6rem 0; }
+.etape legend { font-weight: 600; margin-bottom: .3rem; }
+.etape button { font: inherit; padding: .4rem .9rem; border-radius: var(--rayon); border: 1px solid var(--encre); background: var(--encre); color: var(--fond); cursor: pointer; }
+.etape button.secondaire { background: none; color: var(--encre); }
+.etape button:disabled { opacity: .5; cursor: default; }
+.etape.verrouille { opacity: .55; }
+.etape.verrouille > :not(h2) { display: none; }
+.etape.verrouille h2::after { content: " (étape verrouillée)"; font: .8rem var(--mono); color: var(--doux); }
+.cot, .jug { padding: .6rem .8rem; margin: .6rem 0; border: 1px solid var(--trait); border-radius: var(--rayon); }
+.cot label, .jug label { display: inline-block; margin: 0 1rem .3rem 0; }
+.cot select, .jug select, .ach-simu select { font: inherit; font-size: .85rem; }
+.cot.proche, .jug.proche { border-color: var(--ok); }
+.cot.faux, .jug.faux { border-color: var(--faible); }
+.corrige { margin: .6rem 0; padding: .5rem .8rem; font-size: .93rem; background: var(--fond); border-left: 3px solid var(--ok); border-radius: 0 var(--rayon) var(--rayon) 0; }
+.corrige > :first-child { margin-top: 0; } .corrige > :last-child { margin-bottom: 0; }
+.corrige.tardif { border-left-color: var(--moyen); }
+.corrige.tardif::before { content: "Arrivé le lendemain"; display: block; font: 700 .72rem var(--mono); text-transform: uppercase; color: var(--moyen); }
+.badge--fictif { color: var(--accent); }
+.simu__mode { font-size: .9rem; color: var(--doux); }
+.ach-simu { border-collapse: collapse; font-size: .85rem; min-width: 40rem; }
+.ach-simu th, .ach-simu td { border: 1px solid var(--trait); padding: .35rem .5rem; }
+.ach-simu tfoot td { font-weight: 700; font-family: var(--mono); }
