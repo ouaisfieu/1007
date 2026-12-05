@@ -12,6 +12,7 @@
     { "titre": "Acteurs", "url": "/acteurs/" },
     { "titre": "Comparer", "url": "/comparer/" },
     { "titre": "Vulnérabilités", "url": "/vulnerabilites/" },
+    { "titre": "Prospective", "url": "/prospective/" },
     { "titre": "Cadre légal", "url": "/cadre-legal/" },
     { "titre": "Chronologie", "url": "/chronologie/" },
     { "titre": "Carte", "url": "/carte/" },

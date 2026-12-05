@@ -1,0 +1,11 @@
+{#- Inventaire des moteurs du changement (données : src/_data/prospective.json).
+    Sortie sans ligne vide pour pouvoir être incluse dans un fichier Markdown. -#}
+{%- set P = prospective -%}
+<div class="tableau-defilant"><table class="matrice moteurs">
+<caption>Impact sur l'environnement de Bruxelles et incertitude d'ici 2030, notés de 1 (faible) à 5 (fort) par la rédaction de 1007. État au {{ P.dateReference | dateFr }}.</caption>
+<thead><tr><th scope="col">Moteur</th><th scope="col">Statut</th><th scope="col">Impact</th><th scope="col">Incertitude</th><th scope="col">Où en est-on ?</th></tr></thead>
+<tbody>
+{%- for st in ["incertitude-critique", "incertitude", "levier", "tendance"] %}{% for m in P.moteurs %}{% if m.statut == st %}
+<tr id="moteur-{{ m.id }}"><th scope="row">{{ m.titre }}<small>{{ m.categorie }}</small></th><td><span class="badge badge--moteur-{{ m.statut }}" title="{{ P.statutsMoteurs[m.statut].desc }}">{{ P.statutsMoteurs[m.statut].label }}</span>{% if m.retenu %}<small>{{ m.retenu }}</small>{% endif %}</td><td class="matrice__note" style="--n:{{ m.impact }}">{{ m.impact }}</td><td class="matrice__note" style="--n:{{ m.incertitude }}">{{ m.incertitude }}</td><td class="moteurs__etat">{{ m.etat }}{% for s in m.sources %} {% src s %}{% endfor %}</td></tr>
+{%- endif %}{% endfor %}{% endfor %}
+</tbody></table></div>

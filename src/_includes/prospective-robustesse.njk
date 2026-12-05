@@ -1,0 +1,12 @@
+{#- Test de robustesse des mesures face aux quatre scénarios (données : src/_data/prospective.json).
+    Sortie sans ligne vide pour pouvoir être incluse dans un fichier Markdown.
+    Variable requise : mesures (prospective.robustesse ou prospective.pistes). -#}
+{%- set P = prospective -%}
+<div class="tableau-defilant"><table class="robustesse">
+<thead><tr><th scope="col">N°</th><th scope="col">Mesure</th>{% for s in P.scenarios %}<th scope="col" class="robustesse__sc"><a href="{{ s.url }}" title="{{ s.titre }}">{{ s.code }}</a><small>{{ s.titre }}</small></th>{% endfor %}<th scope="col">Bilan</th></tr></thead>
+<tbody>
+{%- for r in mesures %}{% set nd = r.notes | compterNotes("decisive") %}{% set nk = r.notes | compterNotes("faible", "adapter") %}
+<tr id="rob-{{ r.id }}"><th scope="row">{{ r.id }}</th><td><strong>{{ r.titre }}</strong>{% if r.texte %}<small>{{ r.texte }}</small>{% endif %}{% if r.commentaire %}<small>{{ r.commentaire }}</small>{% endif %}</td>{% for s in P.scenarios %}{% set n = r.notes[s.id] %}<td class="robustesse__note robustesse__note--{{ n }}" title="{{ s.titre }} : {{ P.notesRobustesse[n].desc }}"><span aria-hidden="true">{{ P.notesRobustesse[n].symbole }}</span><span class="vh">{{ s.titre }} : {{ P.notesRobustesse[n].label }}</span></td>{% endfor %}<td class="robustesse__bilan">{% if nk == 0 %}<span class="badge badge--robuste">Robuste</span>{% else %}<span class="badge badge--contingente">Selon le futur</span>{% endif %}<small>décisive dans {{ nd }} futur{{ "s" if nd > 1 }} sur {{ P.scenarios.length }}</small></td></tr>
+{%- endfor %}
+</tbody></table></div>
+<p class="robustesse__legende">{% for cle, n in P.notesRobustesse %}<span><span class="robustesse__note--{{ cle }}" aria-hidden="true">{{ n.symbole }}</span> {{ n.label }} : {{ n.desc | lower }}</span>{% endfor %}</p>

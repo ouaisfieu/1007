@@ -1,0 +1,12 @@
+{#- Domaines de la matrice de vulnérabilité sous tension dans un scénario.
+    Sortie sans ligne vide pour pouvoir être incluse dans un fichier Markdown.
+    Variable requise : scenario (identifiant, fourni par le front matter de la fiche). -#}
+{%- set sc = prospective.scenarios | where("id", scenario) | first -%}
+<div class="tableau-defilant"><table class="domaines-tension">
+<caption>Niveau actuel : score de la <a href="/vulnerabilites/#matrice">matrice de vulnérabilité</a> au {{ prospective.dateReference | dateFr }}. Pression : sens dans lequel ce futur pousserait le domaine.</caption>
+<thead><tr><th scope="col">Domaine</th><th scope="col">Niveau actuel</th><th scope="col">Pression dans ce futur</th><th scope="col">Pourquoi</th></tr></thead>
+<tbody>
+{%- for d in sc.domaines %}{% set vd = vulnerabilites.domaines | where("id", d.id) | first %}{% set vv = vd | vuln %}{% set pr = prospective.pressions[d.pression] %}
+<tr><th scope="row"><a href="{{ vd.url }}">{{ vd.titre }}</a></th><td><span class="badge badge--vuln-{{ vv.cle }}">{{ vv.label }} · {{ vv.score }}/15</span></td><td class="pression pression--{{ d.pression }}"><span aria-hidden="true">{{ pr.symbole }}</span> {{ pr.label }}</td><td>{{ d.pourquoi }}</td></tr>
+{%- endfor %}
+</tbody></table></div>

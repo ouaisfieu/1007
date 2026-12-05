@@ -51,6 +51,7 @@ Voir la [fiche méthode](/methode/probabilites/). Ces jugements sont ceux de la 
 - **Pas de personnes privées** : seules sont nommées des personnes publiques ou des personnes dont le nom a été largement rendu public dans le cadre d'une procédure ou d'une enquête de presse reconnue.
 - **Défensif, pas offensif** : les modes opératoires sont décrits pour aider à les **reconnaître**, jamais pour les reproduire.
 - **Fiction signalée** : les cas d'exercice sont fictifs et explicitement marqués comme tels.
+- **Projections signalées** : les scénarios de la rubrique [Prospective](/prospective/) décrivent des futurs possibles, pas des prévisions. Leurs récits sont encadrés comme des fictions, ne prêtent aucun acte à une personne réelle, et les pages portent un marquage « projection ».
 - **Corrections** : toute erreur signalée est corrigée, et la date de mise à jour est indiquée sur chaque fiche.
 
 ## Contribuer

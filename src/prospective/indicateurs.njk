@@ -1,0 +1,49 @@
+---
+title: "Tableau de bord : les indicateurs d'alerte"
+description: "Les indicateurs d'alerte des scénarios Bruxelles 2030 : ce qu'il faut surveiller, où le lire, à partir de quel seuil réviser l'analyse, et leur état en sources ouvertes à ce jour."
+reference: "1007/PROSP/2030-I"
+ordre: 8
+date: 2026-12-05
+maj: 2026-12-05
+chapo: "Un scénario ne sert que si l'on sait reconnaître qu'il se réalise. Chaque indicateur décrit un événement observable, la source où le lire et le seuil qui doit déclencher une révision. L'état de chacun est relu à chaque mise à jour du site."
+voirAussi:
+  - ["Les quatre futurs", "/prospective/"]
+  - ["Méthode : moteurs, incertitudes et axes", "/prospective/methode/"]
+  - ["Ruptures et jokers", "/prospective/jokers/"]
+---
+<p>{{ prospective.indicateurs.length }} indicateurs, répartis en quatre familles : les deux axes des scénarios, la pression exercée par les adversaires, et la capacité de réponse belge. Les deux premières familles disent <strong>quel futur</strong> se dessine ; les deux autres disent <strong>avec quelle intensité</strong> et <strong>si la Belgique s'y prépare</strong>. Méthode : les listes d'indicateurs sont relues régulièrement pour voir lesquels évoluent, et donc quel scénario devient le plus vraisemblable {% src "cia-2009-primer", "p. 12-13" %}.</p>
+
+<div class="filtres filtres--indicateurs" data-filtres-indicateurs hidden>
+  <span>Scénario :</span>
+  <button type="button" data-scenario="" aria-pressed="true">Tous</button>
+  {% for s in prospective.scenarios %}<button type="button" data-scenario="{{ s.id }}" aria-pressed="false">{{ s.code }} · {{ s.titre }}</button>{% endfor %}
+  <span>État :</span>
+  <select data-etat aria-label="Filtrer par état">
+    <option value="">Tous les états</option>
+    {% for cle, e in prospective.etats %}<option value="{{ cle }}">{{ e.label }}</option>{% endfor %}
+  </select>
+  <span class="filtres__compte" aria-live="polite"></span>
+</div>
+
+<p class="legende-etats">{% for cle, e in prospective.etats %}<span><span class="badge badge--etat-{{ cle }}">{{ e.label }}</span> {{ e.desc }}</span>{% endfor %}</p>
+
+{% set filtreScenario = false %}
+{% for f, libelle in prospective.familles %}
+<section class="famille-indicateurs" data-famille="{{ f }}">
+<h2 id="{{ f }}">{{ libelle }}</h2>
+{% if f == "alliance" %}<p>{{ prospective.axes.alliance.question }} Ces indicateurs signalent un parapluie qui {{ prospective.axes.alliance.poles["se-fissure"].label }}, vers <a href="/prospective/europe-seule/">L'Europe seule</a> et <a href="/prospective/ville-ouverte/">Ville ouverte</a>.</p>
+{% elif f == "union" %}<p>{{ prospective.axes.union.question }} Selon leur sens, ces indicateurs signalent une Union qui {{ prospective.axes.union.poles["se-protege"].label }} (<a href="/prospective/bastion/">Le bastion</a>, <a href="/prospective/europe-seule/">L'Europe seule</a>) ou qui {{ prospective.axes.union.poles["se-divise"].label }} (<a href="/prospective/cheval-de-troie/">Le cheval de Troie</a>, <a href="/prospective/ville-ouverte/">Ville ouverte</a>).</p>
+{% elif f == "menace" %}<p>Ces indicateurs ne départagent pas les axes : ils mesurent l'intensité de la pression adverse, plus forte dans les futurs où le parapluie se fissure.</p>
+{% else %}<p>Ces indicateurs ne départagent pas les scénarios : ils disent si la Belgique se prépare, quel que soit le futur. Plusieurs suivent une recommandation de l'<a href="/analyses/evaluation-nationale-vulnerabilite/#recommandations">évaluation nationale</a> et leur robustesse est discutée dans le <a href="/prospective/robustesse/">test de robustesse</a>.</p>{% endif %}
+{% set filtreFamille = f %}
+{% include "prospective-indicateurs.njk" %}
+</section>
+{% endfor %}
+{% set filtreFamille = false %}
+
+{% encadre "attention", "Lire un tableau de bord avec prudence" %}
+1. **Un indicateur n'est pas une preuve.** Un signal isolé peut être du bruit ; c'est la convergence de plusieurs indicateurs, et le franchissement d'un seuil, qui comptent.
+2. **L'absence de signal n'est pas l'absence de fait.** « Non observé » signifie : non documenté en sources ouvertes à la date de lecture.
+3. **Les seuils sont des conventions** de la rédaction de 1007, choisies pour être observables. Ils peuvent être discutés et révisés.
+{% endencadre %}
+<script src="/assets/js/prospective.js" defer></script>

@@ -1,0 +1,5 @@
+{#- Navigation entre les scénarios. Variable requise : scenario (identifiant). -#}
+{%- set liste = prospective.scenarios -%}
+{%- for s in liste %}{% if s.id == scenario %}{% set ix = loop.index0 %}
+<nav class="pager" aria-label="Navigation entre les scénarios">{% if ix > 0 %}<a rel="prev" href="{{ liste[ix - 1].url }}">← {{ liste[ix - 1].code }} : {{ liste[ix - 1].titre }}</a>{% else %}<a href="/prospective/">← Les quatre futurs</a>{% endif %}{% if ix < liste.length - 1 %}<a rel="next" href="{{ liste[ix + 1].url }}">{{ liste[ix + 1].code }} : {{ liste[ix + 1].titre }} →</a>{% else %}<a rel="next" href="/prospective/indicateurs/">Le tableau de bord des indicateurs →</a>{% endif %}</nav>
+{%- endif %}{% endfor %}
