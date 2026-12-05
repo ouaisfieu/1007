@@ -1,6 +1,7 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { readFileSync } from "node:fs";
 import markdownIt from "markdown-it";
+import { construireReseau } from "./lib/reseaux.js";
 
 const md = markdownIt({ html: true, typographer: false });
 
@@ -47,6 +48,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("fiches", (api) =>
     api.getAll().filter((p) => p.data.title && p.url && !p.data.excludeFromIndex)
   );
+  // Graphe des réseaux : données sourcées de src/_data/reseaux.json, mise en page calculée
+  // au build et contrôles qualité bloquants (voir lib/reseaux.js).
+  eleventyConfig.addCollection("reseau", (api) => construireReseau(api));
 
   // ---- Références aux sources -------------------------------------------
   // {% src "id" %} -> appel de note cliquable ; la liste est générée en bas de page.

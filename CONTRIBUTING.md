@@ -76,6 +76,30 @@ Le validateur vérifie la présence des champs, l'existence de la fiche et celle
 - `src/_data/chronologie.json` : garder l'ordre chronologique ; `categorie` et `statut` doivent exister dans `site.json`.
 - `src/_data/lieux.json` : coordonnées **indicatives**, champ `precision` obligatoire (bâtiment, quartier, commune…).
 
+## Ajouter un lien au graphe des réseaux
+
+Le graphe de la page `/reseaux/` est généré au build à partir de `src/_data/reseaux.json` (code : `lib/reseaux.js`). Trois listes :
+
+- `affaires` : l'identifiant d'un dossier (`src/dossiers/<id>.md`) et un libellé court (`court`). Titre, date, statut et URL sont repris du dossier. Une affaire sans dossier renvoie à un ou plusieurs événements de la chronologie (`"evenements": ["AAAA-MM-JJ"]`).
+- `entites` : États, services, institutions, entreprises, ONG (`type` : `etat`, `service`, `belgique`, `international`, `organisation`). **Jamais de personne physique.** Un identifiant identique à une fiche acteur (`vsse`) ou pays (`royaume-uni`) reprend automatiquement son lien et sa description.
+- `liens` : une phrase factuelle et sourcée par paire d'acteurs.
+
+```json
+{
+  "de": "russie",
+  "vers": "voice-of-europe-2024",
+  "relation": "mis-en-cause",
+  "statut": "instruction",
+  "texte": "Ce que disent les sources, sans conclure à la place de la justice.",
+  "sources": ["euronews-2024-04-voe", ["vsse-ir-2024", "p. 15"]],
+  "position": { "texte": "Ce que répondent les intéressés.", "sources": ["…"] }
+}
+```
+
+Relations : `mis-en-cause`, `vecteur`, `cible`, `implique`, `enquete`, `detecte`, `riposte`, `mediation`, `revele` (vers une affaire) ; `tutelle`, `controle`, `appui` (entre deux acteurs). Statuts admis : `etabli` et `juge` (lien établi, trait plein) ; `instruction`, `attribue-presse`, `allegation`, `classe` (lien présumé, tirets). Ajoutez la `position` des intéressés quand une source la rapporte.
+
+Le build échoue si une source est inconnue, si un lien établi ne repose sur aucune source cotée A ou B, si une mise en cause est plus affirmative que le statut du dossier, si une paire est en double ou si un acteur n'a aucun lien.
+
 ## Vérifier
 
 ```bash

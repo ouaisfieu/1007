@@ -55,6 +55,8 @@
   </nav>
   {% endif %}{% endfor %}
   {% endif %}
+  {% set noeudReseau = collections.reseau.parUrl[page.url] if collections.reseau else null %}
+  {% if noeudReseau %}<p class="fiche__reseau"><a href="/reseaux/#{{ noeudReseau }}">Voir les liens de cette fiche dans le graphe des réseaux →</a></p>{% endif %}
   {% if voirAussi %}
   <section class="voiraussi"><h2>Voir aussi</h2><ul>{% for l in voirAussi %}<li><a href="{{ l[1] }}">{{ l[0] }}</a></li>{% endfor %}</ul></section>
   {% endif %}

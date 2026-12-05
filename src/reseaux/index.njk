@@ -1,0 +1,137 @@
+---
+title: "Réseaux"
+layout: layouts/base.njk
+description: "Graphe interactif des acteurs et des affaires du renseignement à Bruxelles : qui est mis en cause, qui est visé, qui enquête. Chaque lien est sourcé ; les liens présumés sont distingués des liens établis."
+---
+{% set R = collections.reseau %}
+<link rel="stylesheet" href="/assets/css/reseaux.css">
+<header class="hero">
+  <p class="fiche__surtitre">Lecture par réseaux</p>
+  <h1>Qui est lié à quoi</h1>
+  <p class="chapo">{{ R.stats.affaires }} affaires, {{ R.stats.entites }} acteurs et {{ R.stats.liens }} liens, tirés des dossiers et de la chronologie du site et appuyés sur {{ R.stats.sources }} sources. Un <strong>trait plein</strong> signale un lien établi ({{ R.stats.etablis }}) ; des <strong>tirets</strong>, un lien présumé ({{ R.stats.presumes }}) : enquête en cours, attribution par la presse, allégation ou procédure classée.</p>
+</header>
+
+{% encadre "attention", "Un lien n'est pas une accusation" %}
+Le graphe ne représente **aucune personne physique** : seulement des États, des services, des institutions, des entreprises et des organisations. Un lien présumé signifie que rien n'est jugé : les personnes et entités concernées sont **présumées innocentes**, et leur position est indiquée quand nos sources la rapportent. Une mise en cause n'est jamais présentée comme plus certaine que le dossier qui la documente. Voir la [charte éditoriale](/a-propos/).
+{% endencadre %}
+
+<div class="reseau" id="reseau" data-pagefind-ignore>
+  <details class="reseau__controles" open hidden>
+    <summary>Filtres et recherche</summary>
+    <fieldset class="reseau__filtre">
+      <legend>Afficher</legend>
+      {% for cle, t in R.types %}
+      <label><input type="checkbox" data-type="{{ cle }}" checked> <svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true">{% if cle == "affaire" %}<rect x="-6" y="-6" width="12" height="12" rx="2" class="forme forme--{{ cle }}"/>{% elif cle == "service" %}<polygon points="0,-7 7,0 0,7 -7,0" class="forme forme--{{ cle }}"/>{% else %}<circle r="6" class="forme forme--{{ cle }}"/>{% endif %}</svg>{{ t.pluriel }}</label>
+      {% endfor %}
+    </fieldset>
+    <fieldset class="reseau__filtre">
+      <legend>Liens</legend>
+      {% for cle, f in R.familles %}
+      <label><input type="checkbox" data-famille="{{ cle }}" checked> {{ f }}</label>
+      {% endfor %}
+      <label class="reseau__presumes"><input type="checkbox" id="reseau-presumes" checked> Inclure les liens présumés <svg class="reseau__trait" viewBox="0 0 28 8" aria-hidden="true"><line x1="0" y1="4" x2="28" y2="4" class="trait trait--presume"/></svg></label>
+    </fieldset>
+    <div class="reseau__filtre reseau__filtre--ligne">
+      <label>Affaires jusqu'en <input type="range" id="reseau-annee" min="{{ R.annees.min }}" max="{{ R.annees.max }}" value="{{ R.annees.max }}" step="1"> <output for="reseau-annee" id="reseau-annee-valeur">{{ R.annees.max }}</output></label>
+      <label>Rechercher <input type="search" id="reseau-recherche" list="reseau-noms" placeholder="Russie, VSSE, Qatargate…" autocomplete="off"></label>
+      <datalist id="reseau-noms">{% for n in R.affaires %}<option value="{{ n.label }}"></option>{% endfor %}{% for n in R.entites %}<option value="{{ n.label }}"></option>{% endfor %}</datalist>
+      <button type="button" id="reseau-reinitialiser" class="secondaire">Tout réafficher</button>
+      <span id="reseau-compte" class="reseau__compte" aria-live="polite"></span>
+    </div>
+  </details>
+
+  <details class="reseau__mode-emploi">
+    <summary>Mode d'emploi</summary>
+    <ul>
+      <li><strong>Cliquez</strong> sur un acteur ou une affaire pour isoler ses liens et lire leurs sources ; cliquez sur un trait pour le détail d'un lien.</li>
+      <li>Un <strong>État</strong> sélectionné entraîne ses services : la Russie montre aussi le SVR, le GRU et le FSB.</li>
+      <li><strong>Filtrez</strong> par type, par famille de liens ou par date pour voir le réseau se construire.</li>
+      <li><kbd>Ctrl</kbd> + molette ou les boutons pour zoomer, glisser pour se déplacer, <kbd>Échap</kbd> pour tout réafficher. Au clavier, <kbd>Tab</kbd> parcourt les nœuds.</li>
+      <li>Sans JavaScript, le graphe reste lisible et la <a href="#liste">liste complète des liens</a> donne les mêmes informations.</li>
+    </ul>
+    <p>Acteurs les plus connectés : {% for n in R.entites | sort(true, false, "degre") | head(6) %}<a href="#{{ n.id }}" data-selection="{{ n.id }}">{{ n.label }}</a> ({{ n.degre }}){% if not loop.last %}, {% endif %}{% endfor %}.</p>
+  </details>
+
+  <div class="reseau__grille">
+    <figure class="reseau__figure">
+      <div class="reseau__cadre">
+        <svg class="reseau__svg" viewBox="0 0 {{ R.vue.w }} {{ R.vue.h }}" role="group" aria-label="Graphe des acteurs et des affaires. La liste complète des liens figure sous le graphe.">
+          <g class="reseau__liens">
+          {% for l in R.liens %}<g class="lien lien--{{ l.famille }} lien--{{ l.certitude }}" data-i="{{ loop.index0 }}"><line class="lien__trait" x1="{{ l.x1 }}" y1="{{ l.y1 }}" x2="{{ l.x2 }}" y2="{{ l.y2 }}"/><line class="lien__zone" x1="{{ l.x1 }}" y1="{{ l.y1 }}" x2="{{ l.x2 }}" y2="{{ l.y2 }}"/></g>
+          {% endfor %}</g>
+          <g class="reseau__noeuds">
+          {% for n in R.noeuds %}<g class="noeud noeud--{{ n.type }}" data-id="{{ n.id }}" transform="translate({{ n.x }} {{ n.y }})" aria-label="{{ n.label }} : {{ R.types[n.type].label | lower }}, {{ n.degre }} lien{% if n.degre > 1 %}s{% endif %}"><circle class="noeud__zone" r="{{ n.zone }}"/>{% if n.type == "affaire" %}<rect class="forme forme--affaire" x="-7" y="-7" width="14" height="14" rx="2"/>{% elif n.type == "service" %}{% set d = n.r + 1 %}<polygon class="forme forme--service" points="0,-{{ d }} {{ d }},0 0,{{ d }} -{{ d }},0"/>{% else %}<circle class="forme forme--{{ n.type }}" r="{{ n.r }}"/>{% endif %}<text x="{{ n.tx }}" y="{{ n.ty }}" text-anchor="{{ n.la }}">{{ n.label }}</text></g>
+          {% endfor %}</g>
+        </svg>
+        <div class="reseau__zoom" hidden>
+          <button type="button" data-zoom="1" aria-label="Zoomer">+</button>
+          <button type="button" data-zoom="-1" aria-label="Dézoomer">−</button>
+          <button type="button" data-zoom="0" aria-label="Vue d'ensemble">⤢</button>
+        </div>
+        <div class="reseau__bulle" role="tooltip" hidden></div>
+        <aside class="reseau__panneau" aria-live="polite" aria-label="Détail de la sélection" tabindex="-1" hidden></aside>
+      </div>
+      <figcaption class="reseau__legende">
+        {% for cle, t in R.types %}<span><svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true">{% if cle == "affaire" %}<rect x="-6" y="-6" width="12" height="12" rx="2" class="forme forme--{{ cle }}"/>{% elif cle == "service" %}<polygon points="0,-7 7,0 0,7 -7,0" class="forme forme--{{ cle }}"/>{% else %}<circle r="6" class="forme forme--{{ cle }}"/>{% endif %}</svg>{{ t.label }}</span>{% endfor %}
+        <span><svg class="reseau__trait" viewBox="0 0 28 8" aria-hidden="true"><line x1="0" y1="4" x2="28" y2="4" class="trait trait--etabli"/></svg>Lien établi</span>
+        <span><svg class="reseau__trait" viewBox="0 0 28 8" aria-hidden="true"><line x1="0" y1="4" x2="28" y2="4" class="trait trait--presume"/></svg>Lien présumé</span>
+        <span class="reseau__note">Trait épais : mise en cause. Taille des ronds : nombre de liens. Position calculée au build ; la distance entre deux points n'a pas de sens en soi.</span>
+      </figcaption>
+    </figure>
+
+  </div>
+</div>
+
+<p class="reseau__export"><a href="/reseaux/reseau.json" download>Télécharger les données du graphe (JSON)</a> · nœuds, liens, statuts et sources, sous licence CC BY-SA 4.0.</p>
+
+<h2>Comment ce graphe est construit</h2>
+<div class="prose">
+{% set nbDossiers = R.affaires | selectattr("dossier") | length %}<p>Les <strong>affaires</strong> sont les {{ nbDossiers }} <a href="/dossiers/">dossiers</a> du site et {{ R.stats.affaires - nbDossiers }} affaires documentées dans les <a href="/vulnerabilites/">fiches de vulnérabilité</a> et l'analyse <a href="/analyses/hors-de-l-etat/">« Hors de l'État »</a> à partir de la <a href="/chronologie/">chronologie</a>. Leur titre, leur date et leur statut sont repris tels quels. Les <strong>acteurs</strong> renvoient, quand elles existent, aux <a href="/acteurs/">fiches acteurs</a> et aux <a href="/comparer/">fiches pays</a>.</p>
+<p>Chaque <strong>lien</strong> est une phrase sourcée, rédigée à partir des dossiers, avec un statut emprunté à la <a href="/a-propos/">charte</a>. Les statuts « fait établi » et « jugé » donnent un <strong>lien établi</strong> ; « enquête en cours », « attribution par la presse », « allégation » et « classé » donnent un <strong>lien présumé</strong>. Le build vérifie automatiquement que :</p>
+<ul>
+  <li>chaque lien cite au moins une source de la <a href="/sources/">bibliographie</a> ;</li>
+  <li>chaque lien établi repose sur au moins une source cotée A ou B ;</li>
+  <li>aucune mise en cause n'est plus affirmative que le dossier dont elle est tirée ;</li>
+  <li>chaque acteur et chaque affaire a au moins un lien.</li>
+</ul>
+<p>Le graphe montre des <strong>liens documentés</strong>, pas des réseaux clandestins reconstitués : ce qui n'est pas public n'y figure pas, et les affaires les plus médiatisées y pèsent plus lourd. Une affaire sans auteur désigné (Justus Lipsius, drones de 2025) reste sans lien de mise en cause, même quand des hypothèses circulent. Voir la note sur les <a href="/analyses/angles-morts/">angles morts des sources ouvertes</a>.</p>
+</div>
+
+<h2 id="liste">Tous les liens, affaire par affaire</h2>
+<div class="reseau-liste">
+{% for a in R.affaires %}
+<section class="reseau-liste__item" id="{{ a.id }}">
+  <h3><a href="{{ a.url }}">{{ a.titre }}</a></h3>
+  <p class="reseau-liste__meta">{{ a.periode or (a.date | dateFr) }} · <span class="badge badge--statut-{{ a.statut }}" title="{{ site.statuts[a.statut].desc }}">{{ site.statuts[a.statut].label }}</span>{% if not a.dossier %} · <small>affaire sans dossier propre</small>{% endif %}</p>
+  <ul>
+  {%- for l in R.liens %}{% if l.vers == a.id %}{% set e = R.index[l.de] %}
+    <li class="reseau-liste__lien reseau-liste__lien--{{ l.certitude }}">
+      <a href="#{{ e.id }}"><strong>{{ e.label }}</strong></a> · {{ l.relationLabel }}
+      <span class="badge badge--certitude-{{ l.certitude }}" title="{{ R.certitudes[l.certitude].desc }}">{{ R.certitudes[l.certitude].label }}</span>
+      <span class="badge badge--statut-{{ l.statut }}" title="{{ site.statuts[l.statut].desc }}">{{ site.statuts[l.statut].label }}</span><br>
+      {{ l.texte }}{% if l.position %} <em>Position : {{ l.position.texte }}</em>{% endif %}
+      <span class="reseau-liste__sources">Sources : {% for s in l.sources %}<a href="{{ s.url }}" rel="noopener external" title="{{ s.titre }}">{{ s.court }}{% if s.precision %}, {{ s.precision }}{% endif %}</a> <span class="badge badge--fiab-{{ s.fiabilite }}">{{ s.fiabilite }}</span>{% if not loop.last %} · {% endif %}{% endfor %}{% for s in l.sourcesPosition %} · <a href="{{ s.url }}" rel="noopener external" title="{{ s.titre }}">{{ s.court }}</a> <span class="badge badge--fiab-{{ s.fiabilite }}">{{ s.fiabilite }}</span>{% endfor %}</span>
+    </li>
+  {%- endif %}{% endfor %}
+  </ul>
+</section>
+{% endfor %}
+</div>
+
+<h2 id="acteurs">Les acteurs et leurs liens</h2>
+<div class="reseau-liste reseau-liste--acteurs">
+{% for e in R.entites %}
+<section class="reseau-liste__item" id="{{ e.id }}">
+  <h3>{% if e.url %}<a href="{{ e.url }}">{{ e.label }}</a>{% else %}{{ e.label }}{% endif %} <small>{{ R.types[e.type].label }}</small></h3>
+  {% if e.description %}<p class="reseau-liste__meta">{{ e.description }}</p>{% endif %}
+  <ul>
+  {%- for l in R.liens %}{% if l.de == e.id or l.vers == e.id %}{% set autre = R.index[l.vers] if l.de == e.id else R.index[l.de] %}
+    <li class="reseau-liste__lien--{{ l.certitude }}">{% if l.de == e.id %}{{ l.relationLabel }} : <a href="#{{ autre.id }}">{{ autre.label }}</a>{% else %}<a href="#{{ autre.id }}">{{ autre.label }}</a> : {{ l.relationLabel | lower }} {{ e.label }}{% endif %} <span class="badge badge--certitude-{{ l.certitude }}">{{ R.certitudes[l.certitude].label }}</span>{% if l.famille == "structure" %} <small>{{ l.texte }}</small>{% endif %}</li>
+  {%- endif %}{% endfor %}
+  </ul>
+</section>
+{% endfor %}
+</div>
+
+<script id="reseau-data" type="application/json">{{ R.clientJson | safe }}</script>
+<script src="/assets/js/reseaux.js" defer></script>
