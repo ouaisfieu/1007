@@ -12,6 +12,7 @@ const sources = lire("src/_data/sources.json");
 const chronologie = lire("src/_data/chronologie.json");
 const lieux = lire("src/_data/lieux.json");
 const site = lire("src/_data/site.json");
+const quiz = lire("src/_data/quiz.json");
 
 // 1. Sources
 const TYPES = ["officiel", "juridique", "academique", "presse", "ong", "encyclopedie", "partie"];
@@ -38,7 +39,7 @@ if (dates.join() !== [...dates].sort().join()) err("chronologie : les événemen
 
 // 3. Fiches Markdown : front matter minimal et au moins une source pour les dossiers et analyses
 const fm = (txt) => (txt.match(/^---\n([\s\S]*?)\n---/) || [])[1] || "";
-for (const dossier of ["dossiers", "analyses", "acteurs", "methode"]) {
+for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours"]) {
   for (const f of readdirSync(join("src", dossier)).filter((f) => f.endsWith(".md"))) {
     const txt = readFileSync(join("src", dossier, f), "utf8");
     const meta = fm(txt);
@@ -48,9 +49,30 @@ for (const dossier of ["dossiers", "analyses", "acteurs", "methode"]) {
       const st = (meta.match(/^statut:\s*(\S+)/m) || [])[1];
       if (!site.statuts[st]) err(`${dossier}/${f} : statut absent ou inconnu`);
     }
-    if (["dossiers", "analyses", "acteurs"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
+    if (["dossiers", "analyses", "acteurs", "parcours"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
+    if (dossier === "parcours") {
+      const id = f.replace(/\.md$/, "");
+      if (!/^ordre:/m.test(meta)) err(`parcours/${f} : ordre manquant`);
+      if (!quiz[id]) err(`parcours/${f} : aucun quiz « ${id} » dans quiz.json`);
+      else if (!txt.includes(`{% quiz "${id}" %}`)) err(`parcours/${f} : le quiz « ${id} » n'est pas inséré`);
+    }
     for (const m of txt.matchAll(/\{% src "([^"]+)"/g)) if (!sources[m[1]]) err(`${dossier}/${f} : source inconnue ${m[1]}`);
   }
+}
+
+// 3 bis. Quiz du parcours : réponses valides, sources existantes
+for (const [id, q] of Object.entries(quiz)) {
+  if (!q.titre || !q.questions?.length) err(`quiz ${id} : titre ou questions manquants`);
+  (q.questions || []).forEach((x, i) => {
+    const n = `quiz ${id}, question ${i + 1}`;
+    if (!x.q || !x.explication) err(`${n} : énoncé ou explication manquant`);
+    if (!Array.isArray(x.choix) || x.choix.length < 2) err(`${n} : au moins deux choix requis`);
+    if (!Number.isInteger(x.bonne) || x.bonne < 0 || x.bonne >= (x.choix || []).length) err(`${n} : bonne réponse invalide`);
+    for (const s of x.sources || []) {
+      const sid = Array.isArray(s) ? s[0] : s;
+      if (!sources[sid]) err(`${n} : source inconnue ${sid}`);
+    }
+  });
 }
 
 // 4. Site généré : liens internes

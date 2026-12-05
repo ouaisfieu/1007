@@ -1,0 +1,37 @@
+---
+title: "Parcours analyste débutant"
+layout: layouts/base.njk
+description: "Six modules guidés, des quiz et une simulation complète pour apprendre à raisonner comme un analyste du renseignement, à partir des affaires bruxelloises."
+---
+<header class="hero">
+  <p class="fiche__surtitre">Parcours</p>
+  <h1>Analyste débutant</h1>
+  <p class="chapo">Six modules courts pour apprendre à raisonner comme un analyste : poser la bonne question, coter une source, qualifier un fait, dire l'incertitude, se méfier de soi-même, écrire pour un décideur. Chaque module s'appuie sur des affaires réelles et sourcées de ce site, et se termine par un quiz. Le parcours s'achève par une simulation complète, fictive.</p>
+</header>
+
+<div class="compteurs">
+  <div><strong>{{ collections.parcours.length }}</strong><span>modules guidés</span></div>
+  <div><strong>{{ quiz | nbQuestions }}</strong><span>questions de quiz</span></div>
+  <div><strong>1</strong><span>simulation complète</span></div>
+  <div><strong>4 h</strong><span>environ, à votre rythme</span></div>
+</div>
+
+<h2>Les modules</h2>
+<ol class="grille parcours">
+{% for p in collections.parcours %}
+  <li><a class="carte-item" href="{{ p.url }}" data-progres="{{ p.page.fileSlug }}"><span class="meta">Module {{ loop.index }} · {{ p.data.duree }}</span><h3>{{ p.data.title }}</h3><p>{{ p.data.description }}</p><span class="progres" hidden></span></a></li>
+{% endfor %}
+  <li><a class="carte-item carte-item--final" href="/parcours/simulation/" data-progres="simulation"><span class="meta">Exercice final · 60 à 90 min · fictif</span><h3>La fuite « Mont des Arts »</h3><p>Un document de négociation de la Commission apparaît en ligne. De l'alerte à la note de 17 heures, six étapes à franchir.</p><span class="progres" hidden></span></a></li>
+</ol>
+
+<div class="prose">
+<h2>Comment ça marche</h2>
+<ul>
+  <li><strong>Lire, comprendre, appliquer, vérifier</strong> : chaque module renvoie vers les fiches de <a href="/methode/">méthode</a> et les <a href="/dossiers/">dossiers</a>, puis propose un cas réel et un quiz corrigé.</li>
+  <li><strong>Les outils</strong> de l'<a href="/outils/">atelier</a> (calibration, cotation, matrice ACH) sont intégrés aux modules 2, 4 et 5.</li>
+  <li><strong>Les faits cités sont sourcés</strong> comme partout sur le site : chaque module se termine par sa bibliographie cotée. Les cas d'exercice (« Atomium », « Mont des Arts ») sont <strong>fictifs et signalés comme tels</strong>.</li>
+  <li><strong>Votre progression</strong> s'enregistre uniquement dans ce navigateur (stockage local) : rien n'est envoyé. <button type="button" class="lien-bouton" id="progres-effacer">Effacer ma progression</button></li>
+</ul>
+<p>Public : étudiants, journalistes, assistants parlementaires, fonctionnaires, curieux. Aucun prérequis.</p>
+</div>
+<script src="/assets/js/parcours.js" defer></script>

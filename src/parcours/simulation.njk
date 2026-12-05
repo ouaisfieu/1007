@@ -1,0 +1,219 @@
+---
+title: "Exercice final : la fuite « Mont des Arts »"
+description: "Simulation complète et fictive : un document confidentiel de la Commission apparaît en ligne. De l'alerte à la note finale, analysez pas à pas."
+type: simulation
+permalink: /parcours/simulation/
+reference: "1007/EXERCICE/MONT-DES-ARTS · FICTIF"
+duree: "60 à 90 min"
+elements:
+  - cote: 'F6'
+    texte: '<strong>I1.</strong> Le blog « Le Phare de Schuman », créé il y a cinq mois, sans auteur identifié, affirme que « des sources internes » ont fait fuiter le document « pour alerter les citoyens ».'
+    corrige: 'Blog anonyme et récent : fiabilité <strong>impossible à évaluer (F)</strong>. L''affirmation sur l''origine n''est étayée par rien et sert le récit du blog : <strong>6</strong>, voire 5. Retenez surtout que c''est une <em>affirmation</em>, pas un fait.'
+  - cote: 'B2'
+    texte: '<strong>I2.</strong> Le service de presse signale que plusieurs journalistes ont reçu dimanche à 23 h 45 un courriel anonyme contenant le même PDF, « rédigé dans un français approximatif ».'
+    corrige: 'Service interne habituellement fiable, qui rapporte ce qu''il a constaté : <strong>B</strong>, voire A. La réception des courriels est quasi certaine, mais « français approximatif » est une <strong>impression</strong>… et peut avoir été voulue pour orienter vers une piste étrangère (<a class="terme" href="/glossaire/#fausse-banniere">fausse bannière</a>) : <strong>2</strong>.'
+  - cote: 'D4'
+    texte: '<strong>I3.</strong> Un collègue vous rapporte qu''un diplomate d''un État membre lui a dit, à la machine à café : « tout le monde sait que c''est la Kardonie ».'
+    corrige: 'Ouï-dire de seconde main, sans élément à l''appui : source <strong>pas toujours fiable (D)</strong> au mieux, information <strong>douteuse (4)</strong>. « Tout le monde sait » est la formule typique de la rumeur : elle ne doit peser sur rien.'
+  - cote: 'A3'
+    texte: '<strong>I4.</strong> En examinant vous-même le PDF, vous remarquez en pied de page un filigrane nominatif grossièrement effacé. On distingue encore trois caractères, au format des copies remises aux représentations permanentes.'
+    corrige: 'Vous êtes ici la source : fiable pour ce que vous <strong>voyez (A)</strong>. Mais ce que le filigrane <strong>signifie</strong> n''est que <strong>peut-être vrai (3)</strong> : un filigrane peut être falsifié pour lancer les enquêteurs sur une fausse piste.'
+jugements:
+  - proba: 'tres-probable'
+    conf: 'moderee'
+    texte: 'J1. La diffusion résulte d''une <strong>opération organisée</strong> (accès au document, altération, diffusion coordonnée), et non d''une erreur ou d''un geste isolé.'
+    corrige: 'Trois éléments indépendants convergent (altération, comptes créés pour l''occasion, traductions prêtes) : <strong>très probable</strong>. Confiance <strong>modérée</strong> seulement : l''analyse a été faite en 24 heures, sans accès aux journaux techniques complets.'
+  - proba: 'chances-egales'
+    conf: 'faible'
+    texte: 'J2. L''accès au document a été obtenu par <strong>intrusion informatique</strong>.'
+    corrige: 'L''hameçonnage réussi rend la piste sérieuse, mais aucune exfiltration n''est démontrée, et 200 personnes avaient le document : <strong>chances à peu près égales</strong>, confiance <strong>faible</strong>. Ce jugement peut basculer avec l''enquête technique.'
+  - proba: 'aucun'
+    conf: ''
+    texte: 'J3. La <strong>Kardonie</strong> est l''auteur ou le commanditaire de l''opération.'
+    corrige: '<strong>On ne se prononce pas.</strong> Le seul élément qui la désigne est une rumeur cotée D4. Son intérêt est même ambigu : un texte laissant croire que l''UE brade ses normes peut durcir la position européenne, ce qui ne sert pas forcément son négociateur. D''autres acteurs ont la capacité et l''intérêt de faire échouer l''accord. Capacité et intérêt ne désignent pas un auteur : relisez le <a href="/dossiers/justus-lipsius-2003/">dossier Justus Lipsius</a>. Dire « éléments insuffisants » est un jugement, pas un aveu d''échec.'
+chapo: "Un dimanche soir, un document de négociation de la Commission apparaît sur une chaîne anonyme. Vous êtes analyste. Le directeur attend votre note à 17 heures. Six étapes, qui reprennent les six modules du parcours."
+---
+{% encadre "attention", "Scénario entièrement fictif" %}
+**Rien de ce qui suit n'a eu lieu.** La « République de Kardonie » n'existe pas. L'accord, le document, la chaîne de messagerie, le blog « Le Phare de Schuman », les personnes et les comptes sont **inventés** pour l'exercice. Le fonctionnement de la Commission est volontairement simplifié. Le scénario combine des **schémas** observés dans des affaires publiques documentées sur ce site, présentées à la fin avec leurs sources. Toute ressemblance avec des personnes, médias ou organisations réels serait fortuite.
+{% endencadre %}
+
+<p class="simu__mode">Tout se passe dans votre navigateur. Les étapes se débloquent l'une après l'autre ; chaque validation affiche une proposition de corrigé. <a href="/parcours/">Retour au parcours</a></p>
+
+<section class="etape" id="etape-0">
+<h2><span class="etape__num">Briefing</span> Lundi, 8 h 10</h2>
+<div class="prose">
+<p>Vous êtes analyste junior dans la cellule d'analyse de la direction de la sécurité de la Commission <span class="badge badge--fictif">FICTIF</span>. La Commission négocie avec la République de Kardonie un accord de partenariat sur les <strong>matières premières critiques</strong>. Jeudi dernier, la version 3 du projet de directives de négociation, marquée « SENSIBLE — usage limité », a été diffusée à environ 200 destinataires : l'unité de négociation, quelques services de la Commission et les 27 représentations permanentes des États membres.</p>
+<p><strong>Dimanche, 23 h 40</strong> : une chaîne anonyme baptisée « Transparence UE », sur une messagerie chiffrée, publie un PDF de 14 pages présenté comme ce document.<br>
+<strong>Lundi, 6 h 00</strong> : le blog « Le Phare de Schuman » le reprend sous le titre « La Commission prête à brader nos normes environnementales ».</p>
+<p>Votre cheffe d'unité : « Le directeur veut une première note à 17 heures. Il doit décider s'il alerte les États membres et le négociateur en chef. »</p>
+</div>
+</section>
+
+<section class="etape" id="etape-1" data-etape>
+<h2><span class="etape__num">Étape 1 · Orientation</span> Quelle question votre note doit-elle traiter ?</h2>
+<p class="etape__rappel">Rappel : <a href="/parcours/cycle/">module 1</a>. Une note répond à la question d'un décideur, pour une décision.</p>
+<form class="etape__form">
+<fieldset class="quiz__q" data-bonne="1"><legend>Choisissez la formulation la plus utile.</legend>
+<label><input type="radio" name="e1" value="0"> « Qui, à la Commission, a trahi ? »</label>
+<label><input type="radio" name="e1" value="1"> « Le document est-il authentique, comment est-il sorti, et quelles conséquences pour la négociation et la sécurité ? »</label>
+<label><input type="radio" name="e1" value="2"> « La Kardonie est-elle derrière la fuite ? »</label>
+<label><input type="radio" name="e1" value="3"> « Comment l'opinion publique réagit-elle à l'accord ? »</label>
+</fieldset>
+<p><button type="submit">Valider</button></p>
+</form>
+<div class="corrige" hidden>
+<p><strong>Proposition : la deuxième.</strong> Elle correspond à la décision du directeur (alerter, et qui ?) et laisse toutes les hypothèses ouvertes.</p>
+<ul>
+<li>« Qui a trahi ? » <strong>présuppose</strong> une fuite interne et vise une personne : ce n'est pas le rôle de l'analyste (<a href="/parcours/produit/">module 6</a>).</li>
+<li>« La Kardonie ? » fixe d'emblée un suspect : c'est la porte ouverte au <strong>biais de confirmation</strong> (<a href="/parcours/biais/">module 5</a>).</li>
+<li>L'opinion publique est une question légitime, mais pas celle que le directeur doit trancher ce soir.</li>
+</ul>
+</div>
+</section>
+
+<section class="etape" id="etape-2" data-etape>
+<h2><span class="etape__num">Étape 2 · Exploitation</span> Coter les premiers éléments</h2>
+<p class="etape__rappel">Rappel : <a href="/parcours/sources/">module 2</a> et le <a href="/methode/sources/">code de l'Amirauté</a>. Une lettre pour la source (A à F), un chiffre pour l'information (1 à 6).</p>
+<form class="etape__form">
+{% for e in elements %}
+<div class="cot" data-attendu="{{ e.cote }}">
+<p>{{ e.texte | safe }}</p>
+<label>Source <select class="cot__src"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></label>
+<label>Information <select class="cot__info"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<div class="corrige" hidden><p>Cotation proposée : <strong>{{ e.cote }}</strong>. {{ e.corrige | safe }}</p></div>
+</div>
+{% endfor %}
+<p><button type="submit">Valider mes cotations</button></p>
+</form>
+<div class="corrige" hidden><p>Une cotation est jugée proche si la lettre et le chiffre sont à un cran au plus de la proposition. Il n'y a pas de cotation « exacte » : l'important est de pouvoir justifier la sienne. Notez qu'aucun de ces quatre éléments ne permet encore de conclure.</p></div>
+</section>
+
+<section class="etape" id="etape-3" data-etape>
+<h2><span class="etape__num">Étape 3 · Hypothèses</span> Que peut-il s'être passé ?</h2>
+<p class="etape__rappel">Rappel : <a href="/parcours/biais/">module 5</a>. Première règle de l'<a href="/methode/ach/">ACH</a> : lister <em>toutes</em> les hypothèses plausibles, y compris celles qui paraissent improbables.</p>
+<form class="etape__form">
+<fieldset class="coches" data-attendu="11111"><legend>Cochez les hypothèses que vous gardez pour la suite.</legend>
+<label><input type="checkbox"> <strong>H1.</strong> Une personne ayant accès au document l'a divulgué par conviction (lanceur d'alerte, militant).</label>
+<label><input type="checkbox"> <strong>H2.</strong> Un acteur ayant accès (fonctionnaire, État membre) l'a divulgué pour peser sur la négociation.</label>
+<label><input type="checkbox"> <strong>H3.</strong> Un acteur étatique a obtenu le document par intrusion informatique, puis l'a divulgué.</label>
+<label><input type="checkbox"> <strong>H4.</strong> Le document est un faux, ou un vrai document altéré (désinformation).</label>
+<label><input type="checkbox"> <strong>H5.</strong> Il s'agit d'une erreur de diffusion (envoi accidentel, partage mal paramétré).</label>
+</fieldset>
+<p><button type="submit">Valider</button></p>
+</form>
+<div class="corrige" hidden>
+<p><strong>Proposition : garder les cinq.</strong> À ce stade, aucune n'est exclue par un élément solide. Écarter H4 ou H5 parce qu'elles « semblent » improbables, c'est risquer que la matrice désigne la moins fausse des hypothèses restantes.</p>
+<p>Remarquez aussi que ces hypothèses <strong>ne s'excluent pas toutes</strong> : un document peut être volé (H3), puis altéré (H4). Et l'hypothèse « c'est la Kardonie » n'est pas une hypothèse sur le <em>comment</em>, mais sur le <em>qui</em> : on y reviendra à l'étape 5.</p>
+</div>
+</section>
+
+<section class="etape" id="etape-4" data-etape>
+<h2><span class="etape__num">Étape 4 · Recueil complémentaire</span> Vous avez le temps de faire deux vérifications</h2>
+<p class="etape__rappel">Rappel : <a href="/parcours/cycle/">module 1</a>. L'analyste réoriente le recueil en fonction de ses hypothèses. Il est 10 h ; avant 17 h, seules deux demandes pourront aboutir.</p>
+<form class="etape__form">
+<fieldset class="verifs" data-max="2" data-utiles="V1,V3"><legend>Choisissez deux vérifications.</legend>
+<label><input type="checkbox" value="V1"> <strong>V1.</strong> Faire comparer le PDF diffusé avec la version officielle par le service juridique.</label>
+<label><input type="checkbox" value="V2"> <strong>V2.</strong> Demander à l'équipe de cybersécurité s'il y a eu des incidents récents visant l'unité de négociation.</label>
+<label><input type="checkbox" value="V3"> <strong>V3.</strong> Analyser en sources ouvertes la diffusion en ligne du document (chaîne, comptes, langues).</label>
+<label><input type="checkbox" value="V4"> <strong>V4.</strong> Obtenir la liste nominative des 200 destinataires pour identifier qui a pu faire fuiter.</label>
+</fieldset>
+<p><button type="submit">Lancer les vérifications</button></p>
+</form>
+<div class="verifs__res">
+<div class="corrige" data-v="V1" hidden><p><strong>V1 · Résultat.</strong> Treize pages sur quatorze sont identiques à la version 3 diffusée jeudi. <strong>La page 9 contient un paragraphe qui n'existe dans aucune version officielle</strong> : il évoque un « assouplissement des normes environnementales » en échange d'un accès prioritaire aux minerais.</p></div>
+<div class="corrige" data-v="V2" hidden><p><strong>V2 · Résultat.</strong> Il y a sept semaines, une campagne d'hameçonnage ciblée a visé six membres de l'unité de négociation. Un compte de messagerie a été compromis, puis réinitialisé. <strong>Aucune exfiltration de document n'a été démontrée.</strong></p></div>
+<div class="corrige" data-v="V3" hidden><p><strong>V3 · Résultat.</strong> La chaîne « Transparence UE » a été créée il y a trois semaines et n'avait rien publié avant dimanche. Dans l'heure qui suit, une quarantaine de comptes, tous créés la même semaine, relaient le document. <strong>Des versions commentées en quatre langues</strong> sont publiées simultanément.</p></div>
+<div class="corrige" data-v="V4" hidden><p><strong>V4 · Résultat.</strong> La liste confirme environ 200 destinataires. Le format du filigrane correspond aux copies des représentations permanentes, mais les trois caractères lisibles sont compatibles avec <strong>deux</strong> États membres. Surtout, enquêter sur des personnes nommément n'est <strong>pas votre rôle</strong> : la direction de la sécurité vous demande de lui transmettre vos éléments.</p></div>
+</div>
+<div class="corrige" hidden>
+<p><strong>Mardi matin, les deux autres résultats arrivent</strong> : ils sont désormais tous affichés ci-dessus.</p>
+<p><strong>Proposition : V1 et V3.</strong> V1 est la vérification la plus <strong>discriminante</strong> : un ajout de texte est difficilement compatible avec une erreur d'envoi (H5) ou un lanceur d'alerte qui veut révéler le vrai texte (H1). V3 renseigne sur l'<strong>organisation</strong> de la diffusion. V2 est utile mais ne prouve pas que le document a été volé. V4 est la moins utile : peu discriminante, et elle sort de votre rôle (<a href="/parcours/produit/">module 6</a>).</p>
+</div>
+</section>
+
+<section class="etape" id="etape-5" data-etape>
+<h2><span class="etape__num">Étape 5 · Analyse</span> Matrice des hypothèses, puis jugements</h2>
+<p class="etape__rappel">Rappel : <a href="/parcours/biais/">module 5</a> et <a href="/parcours/incertitude/">module 4</a>. Pour chaque élément : <strong>C</strong>ohérent, <strong>I</strong>ncohérent ou <strong>N</strong>eutre avec chaque hypothèse.</p>
+<form class="etape__form">
+<div class="ach"><table class="ach-simu" data-hyp="H1 conviction|H2 peser|H3 intrusion|H4 faux / altéré|H5 erreur">
+<thead><tr><th>Élément</th><th>H1<br><small>conviction</small></th><th>H2<br><small>peser</small></th><th>H3<br><small>intrusion</small></th><th>H4<br><small>faux / altéré</small></th><th>H5<br><small>erreur</small></th></tr></thead>
+<tbody>
+<tr data-corrige="CCCCI"><td>Courriel anonyme envoyé aux journalistes à 23 h 45 (I2)</td></tr>
+<tr data-corrige="IICCI"><td>Paragraphe ajouté page 9, absent de toute version officielle (V1)</td></tr>
+<tr data-corrige="NNCNN"><td>Hameçonnage ciblé de l'unité sept semaines plus tôt, un compte compromis (V2)</td></tr>
+<tr data-corrige="INCCI"><td>Diffusion coordonnée : chaîne récente, comptes créés la même semaine, traductions prêtes (V3)</td></tr>
+<tr data-corrige="CCCCC"><td>Document diffusé à environ 200 destinataires (contexte)</td></tr>
+<tr data-corrige="CCNCN"><td>Filigrane partiellement effacé, format des représentations permanentes (I4)</td></tr>
+<tr data-corrige="NNNNN"><td>Rumeur « c'est la Kardonie » (I3)</td></tr>
+</tbody>
+<tfoot><tr><td>Incohérences</td><td></td><td></td><td></td><td></td><td></td></tr></tfoot>
+</table></div>
+<p><button type="submit">Comparer avec le corrigé</button></p>
+</form>
+<div class="corrige" hidden>
+<p><strong>Incohérences selon le corrigé :</strong> H1 = 2 · H2 = 1 · H3 = 0 · H4 = 0 · H5 = 3. <span class="ach-accord"></span></p>
+<ul>
+<li><strong>H3 et H4 sont les moins contredites, et se combinent</strong> : un document obtenu (peut-être par intrusion), altéré, puis diffusé de façon organisée. Un faux « pur » (H4 seule) est peu crédible, puisque treize pages sont authentiques : il a fallu un accès au vrai document.</li>
+<li><strong>Éléments non discriminants</strong> : les 200 destinataires (cohérent avec tout) et la rumeur (neutre partout, et cotée D4). Ils ne doivent pas peser.</li>
+<li><strong>Test de sensibilité</strong> : H3 repose sur un seul élément propre, l'hameçonnage, sans exfiltration démontrée. Si l'accès venait d'un destinataire, H2 + H4 deviendrait plausible. Le filigrane, lui, peut être une fausse piste.</li>
+</ul>
+</div>
+
+<h3>Formuler vos jugements</h3>
+<form class="etape__form etape__form--jug">
+{% for j in jugements %}
+<div class="jug" data-attendu="{{ j.proba }}" data-conf="{{ j.conf }}">
+<p>{{ j.texte | safe }}</p>
+<label>Probabilité <select class="jug__proba"><option value="">—</option>{% for cle, p in probaEchelle %}<option value="{{ cle }}">{{ p.label }} ({{ p.range }})</option>{% endfor %}<option value="aucun">Je ne me prononce pas : éléments insuffisants</option></select></label>
+<label>Confiance <select class="jug__conf"><option value="">—</option>{% for cle, c in confianceEchelle %}<option value="{{ cle }}">{{ c }}</option>{% endfor %}</select></label>
+<div class="corrige" hidden><p>Proposition : <strong>{% if j.proba == "aucun" %}ne pas se prononcer{% else %}{{ j.proba | probaLabel }}, {{ j.conf | confianceLabel | lower }}{% endif %}</strong>. {{ j.corrige | safe }}</p></div>
+</div>
+{% endfor %}
+<p><button type="submit">Valider mes jugements</button></p>
+</form>
+<div class="corrige" hidden><p>Un jugement est jugé proche s'il est à un cran au plus de la proposition sur l'<a href="/methode/probabilites/">échelle</a>. Le plus important n'est pas le cran exact, mais d'avoir donné <strong>à chaque jugement sa propre probabilité et sa propre confiance</strong>.</p></div>
+</section>
+
+<section class="etape" id="etape-6" data-etape>
+<h2><span class="etape__num">Étape 6 · Diffusion</span> La note de 17 heures</h2>
+<p class="etape__rappel">Rappel : <a href="/parcours/produit/">module 6</a>. La conclusion d'abord ; le {% terme "need-to-know" %} pour les destinataires.</p>
+<form class="etape__form">
+<fieldset class="quiz__q" data-bonne="2"><legend>Quel paragraphe d'ouverture (jugement clé) retenez-vous ?</legend>
+<label><input type="radio" name="e6" value="0"> « La Kardonie a piraté la Commission et diffusé un faux pour saboter nos négociations. Des mesures de rétorsion s'imposent. »</label>
+<label><input type="radio" name="e6" value="1"> « Il n'est pas exclu qu'une fuite ait eu lieu, dont l'origine pourrait être interne ou externe. La situation appelle la plus grande vigilance. »</label>
+<label><input type="radio" name="e6" value="2"> « Le document diffusé dimanche est un document authentique <strong>altéré</strong> : 13 pages sur 14 correspondent à la version de jeudi, un paragraphe a été ajouté page 9. Il est très probable (confiance modérée) qu'il s'agisse d'une opération organisée visant la négociation. L'auteur n'est pas identifié ; une intrusion informatique est une piste sérieuse mais non démontrée. Recommandation : signaler l'altération aux États membres et au négociateur, et saisir la sécurité pour l'enquête sur l'accès. »</label>
+</fieldset>
+<fieldset class="coches" data-attendu="11100"><legend>À qui la note doit-elle être diffusée ?</legend>
+<label><input type="checkbox"> Le directeur, qui a posé la question</label>
+<label><input type="checkbox"> Le négociateur en chef</label>
+<label><input type="checkbox"> L'officier de sécurité chargé de l'enquête sur l'accès au document</label>
+<label><input type="checkbox"> Le porte-parole, avec la note complète, pour qu'il réponde au blog</label>
+<label><input type="checkbox"> Tous les destinataires de la version 3, pour les prévenir</label>
+</fieldset>
+<p><button type="submit">Valider ma note</button></p>
+</form>
+<div class="corrige" hidden>
+<p><strong>Paragraphe proposé : le troisième.</strong> Le premier transforme une rumeur en accusation et recommande une décision politique qui ne relève pas de l'analyste. Le deuxième ne peut jamais être démenti, donc n'aide personne à décider. Le troisième sépare ce qui est <strong>établi</strong> (l'altération), ce qui est <strong>jugé</strong> (opération organisée) et ce qui est <strong>inconnu</strong> (l'auteur).</p>
+<p><strong>Destinataires proposés : les trois premiers.</strong> Le directeur décidera de ce qui est communiqué aux États membres et au public : le porte-parole peut recevoir une version adaptée (l'altération de la page 9 est un élément utile pour répondre), pas la note complète, qui mentionne une piste d'enquête. Prévenir 200 personnes, parmi lesquelles se trouve peut-être l'origine de la fuite, compromettrait l'enquête.</p>
+</div>
+</section>
+
+<section class="etape" id="debrief" data-etape>
+<h2><span class="etape__num">Débriefing</span> Ce que ce cas emprunte au réel</h2>
+<p class="simu__score resultat" aria-live="polite" hidden></p>
+<div class="prose">
+<p>« Mont des Arts » est fictif, mais chacun de ses ressorts s'inspire d'affaires publiques documentées sur ce site.</p>
+<table>
+<thead><tr><th>Dans l'exercice</th><th>Dans le réel</th></tr></thead>
+<tbody>
+<tr><td>Une fuite dont l'origine est intéressée</td><td>Dans l'affaire <a href="/dossiers/creyelman-2023/">Creyelman</a>, les messages publiés venaient d'une « source de sécurité occidentale » {% src "rtbf-2023-creyelman" %}.</td></tr>
+<tr><td>L'hameçonnage ciblé de personnes ayant accès</td><td>Des élus belges ont été visés en 2021 par des campagnes de cyberespionnage, dont une attribuée au groupe APT31 ({% src "belga-2024-apt31" %}, <a href="/dossiers/apt31-parlementaires-2024/">dossier</a>). Dans l'affaire <a href="/dossiers/belgacom-2013/">Belgacom</a>, les ordinateurs d'ingénieurs ont été piégés {% src "intercept-2018-belgacom" %}.</td></tr>
+<tr><td>Un État membre parmi les suspects possibles</td><td>Le <a href="/dossiers/hongrie-2025/">réseau hongrois</a> visait des fonctionnaires de la Commission pour obtenir des documents non publics {% src "direkt36-2025-hongrie" %}.</td></tr>
+<tr><td>Capacité et intérêt ne désignent pas l'auteur</td><td>Les écoutes du <a href="/dossiers/justus-lipsius-2003/">Justus Lipsius</a> n'ont jamais été attribuées {% src "statewatch-2003-bugs" %}.</td></tr>
+<tr><td>Signaler plutôt qu'enquêter soi-même</td><td>Dans l'affaire hongroise, ce sont des signalements de fonctionnaires approchés qui ont contribué à démasquer le chef de poste {% src "direkt36-2025-hongrie" %}. Voir le <a href="/analyses/guide-vigilance/">guide de vigilance</a>.</td></tr>
+</tbody>
+</table>
+<p>Pour prolonger : refaites l'<a href="/outils/#ach">exercice ACH « Atomium »</a>, puis choisissez un <a href="/dossiers/">dossier réel</a> et appliquez-lui les six étapes. Vous verrez vite que les sources ouvertes laissent beaucoup de questions sans réponse : c'est un résultat en soi.</p>
+</div>
+<p><button type="button" class="secondaire simu__reset">Recommencer l'exercice</button></p>
+</section>

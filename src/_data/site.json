@@ -14,6 +14,7 @@
     { "titre": "Chronologie", "url": "/chronologie/" },
     { "titre": "Carte", "url": "/carte/" },
     { "titre": "Méthode", "url": "/methode/" },
+    { "titre": "Parcours", "url": "/parcours/" },
     { "titre": "Outils", "url": "/outils/" },
     { "titre": "Sources", "url": "/sources/" }
   ],

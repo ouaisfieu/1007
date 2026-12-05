@@ -13,6 +13,7 @@ Le site ne se contente pas de restituer : il **analyse**, à la manière d'un se
 | Acteurs | VSSE, SGRS, Comité R, OCAM, EU INTCEN, OTAN |
 | Cadre légal | Lois de 1991, 1998, 2010, réforme pénale 2024, Convention de Vienne |
 | Méthode | Cycle du renseignement, cotation des sources, probabilités et confiance, biais, ACH |
+| Parcours | 6 modules guidés « analyste débutant » avec quiz corrigés et sourcés, simulation complète et fictive (fuite « Mont des Arts ») |
 | Interactif | Chronologie filtrable, carte Leaflet, recherche Pagefind, outils (calibration, cotation, matrice ACH sur cas fictif) |
 
 ## Stack

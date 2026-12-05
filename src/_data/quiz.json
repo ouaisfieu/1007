@@ -1,0 +1,415 @@
+{
+ "cycle": {
+  "titre": "le métier et le cycle",
+  "questions": [
+   {
+    "q": "Dans le cycle du renseignement, quelle étape vient en premier ?",
+    "choix": [
+     "Le recueil",
+     "L'orientation",
+     "L'analyse",
+     "La diffusion"
+    ],
+    "bonne": 1,
+    "explication": "Tout commence par les **besoins des décideurs** : sans question, le recueil n'a pas de sens. En Belgique, le Conseil national de sécurité fixe ces orientations. Voir la [fiche cycle](/methode/cycle/)."
+   },
+   {
+    "q": "Un analyste reçoit un article de presse, le traduit et vérifie s'il est recoupé. À quelle étape est-il ?",
+    "choix": [
+     "Orientation",
+     "Recueil",
+     "Exploitation",
+     "Retour"
+    ],
+    "bonne": 2,
+    "explication": "Traduire, mettre en forme, recouper et coter, c'est l'**exploitation**. Dans la pratique les étapes se chevauchent, mais le modèle aide à situer une tâche."
+   },
+   {
+    "q": "Quel organe contrôle la VSSE et le SGRS ?",
+    "choix": [
+     "Le Conseil national de sécurité",
+     "L'OCAM",
+     "Le Comité R",
+     "Le parquet fédéral"
+    ],
+    "bonne": 2,
+    "explication": "Le **Comité permanent R**, rattaché à la Chambre, contrôle les services et joue le rôle de juridiction a posteriori pour les méthodes de recueil spécifiques et exceptionnelles.",
+    "sources": [
+     "comiter-legislation",
+     "loi-mrd-2010"
+    ]
+   },
+   {
+    "q": "Dans le Qatargate, qu'a indiqué le porte-parole du ministre de la Justice en décembre 2022 ?",
+    "choix": [
+     "Que la VSSE avait découvert l'affaire la veille",
+     "Que la Sûreté de l'État travaillait sur le dossier depuis plus d'un an, avec des services étrangers",
+     "Que l'enquête avait été ouverte par le Parlement européen",
+     "Que la VSSE n'était pas impliquée"
+    ],
+    "bonne": 1,
+    "explication": "Le dossier était suivi depuis plus d'un an par le renseignement avant d'être transmis à la justice : c'est le passage de la **diffusion** vers le parquet.",
+    "sources": [
+     "reuters-2022-qatar"
+    ]
+   },
+   {
+    "q": "Pourquoi dit-on que le cycle est un modèle « pédagogique » ?",
+    "choix": [
+     "Parce qu'il est interdit de l'utiliser dans les services",
+     "Parce que dans la réalité les étapes se chevauchent et l'analyste réoriente le recueil en permanence",
+     "Parce qu'il ne s'applique qu'au renseignement militaire",
+     "Parce qu'il a été abandonné après 2001"
+    ],
+    "bonne": 1,
+    "explication": "Le cycle reste un bon outil pour poser la question « à quelle étape se situe le problème ? », mais ce n'est pas une description fidèle du travail réel."
+   }
+  ]
+ },
+ "sources": {
+  "titre": "évaluer une source",
+  "questions": [
+   {
+    "q": "Que signifie la cotation **B2** ?",
+    "choix": [
+     "Source totalement fiable, information confirmée",
+     "Source habituellement fiable, information probablement vraie",
+     "Source peu fiable, information douteuse",
+     "Deuxième source d'un média de catégorie B"
+    ],
+    "bonne": 1,
+    "explication": "La lettre qualifie la **source** (B : habituellement fiable), le chiffre qualifie l'**information** (2 : probablement vraie)."
+   },
+   {
+    "q": "Dix médias publient la même information, tous en citant la même dépêche d'agence. Combien de sources indépendantes avez-vous ?",
+    "choix": [
+     "Dix",
+     "Cinq",
+     "Une",
+     "Aucune"
+    ],
+    "bonne": 2,
+    "explication": "C'est le piège de la **circularité** : dix reprises d'une même origine ne valent qu'une source. Remontez toujours à l'origine."
+   },
+   {
+    "q": "Un compte anonyme affirme sans preuve qu'un responsable européen est « un agent bien connu ». Quelle cotation est la plus défendable ?",
+    "choix": [
+     "A1",
+     "B3",
+     "F5 ou F6",
+     "D2"
+    ],
+    "bonne": 2,
+    "explication": "La fiabilité d'un compte anonyme est **impossible à évaluer** (F) et l'affirmation n'est pas étayée (5 ou 6). F6 n'est pas une mauvaise note : c'est l'aveu qu'on ne sait pas."
+   },
+   {
+    "q": "Dans l'affaire Creyelman, d'où venaient les messages publiés par la presse ?",
+    "choix": [
+     "D'une décision de justice belge",
+     "D'une « source de sécurité occidentale »",
+     "D'un communiqué de la VSSE",
+     "De l'intéressé lui-même"
+    ],
+    "bonne": 1,
+    "explication": "Les messages ont été transmis aux médias par une source anonyme qui avait **un intérêt** à leur publication. L'information peut être authentique sans être complète ni neutre.",
+    "sources": [
+     "rtbf-2023-creyelman"
+    ]
+   },
+   {
+    "q": "Sur ce site, quelle lettre reçoit le communiqué d'une entreprise mise en cause dans une affaire ?",
+    "choix": [
+     "A, parce que c'est une source primaire",
+     "B",
+     "C",
+     "D, partie intéressée : utile pour connaître sa position, insuffisante seule"
+    ],
+    "bonne": 3,
+    "explication": "Une partie intéressée est notée **D** dans la [grille du site](/a-propos/#fiabilite). On la cite pour donner sa position, jamais comme seule base d'un fait."
+   }
+  ]
+ },
+ "faits": {
+  "titre": "faits, allégations et présomption d'innocence",
+  "questions": [
+   {
+    "q": "Le piratage de Belgacom est techniquement établi et attribué au GCHQ par des documents publiés dans la presse, sans poursuite. Quel statut lui donne ce site ?",
+    "choix": [
+     "Jugé",
+     "Attribution par la presse",
+     "Allégation",
+     "Non attribué"
+    ],
+    "bonne": 1,
+    "explication": "L'attribution repose sur des enquêtes et des documents publiés, sans confirmation judiciaire : c'est une **attribution par la presse**. Les sources citées n'attendent ni sanction ni poursuite.",
+    "sources": [
+     "intercept-2018-belgacom"
+    ]
+   },
+   {
+    "q": "Que signifie le statut « Non attribué », utilisé pour les écoutes du Justus Lipsius ?",
+    "choix": [
+     "Les faits sont douteux",
+     "Les faits sont établis mais aucun auteur n'a été désigné publiquement",
+     "L'affaire a été jugée à huis clos",
+     "L'enquête est en cours"
+    ],
+    "bonne": 1,
+    "explication": "La présence des dispositifs est établie par une communication officielle du Conseil ; l'auteur reste **inconnu**.",
+    "sources": [
+     "statewatch-2003-bugs"
+    ]
+   },
+   {
+    "q": "La procédure visant une personne a été classée sans suite. Que peut-on en conclure ?",
+    "choix": [
+     "Qu'elle est innocente",
+     "Qu'elle était coupable mais protégée",
+     "Qu'il n'y a pas eu de jugement ; on rapporte le classement et sa position, sans suggérer de culpabilité",
+     "Qu'il ne faut plus jamais en parler"
+    ],
+    "bonne": 2,
+    "explication": "Un classement ne prouve ni l'innocence ni la culpabilité. La charte impose de présenter l'issue de la procédure et la position de la personne. Voir le [dossier 2020](/dossiers/affaires-chinoises-2020/).",
+    "sources": [
+     "ansa-2020-sabathil"
+    ]
+   },
+   {
+    "q": "Comment présenter une personne inculpée dans une enquête en cours ?",
+    "choix": [
+     "Comme coupable, puisqu'elle est inculpée",
+     "En taisant son nom pour toujours",
+     "Comme présumée innocente, avec la procédure en cours et sa position si elle est connue",
+     "Uniquement par ses initiales, sans contexte"
+    ],
+    "bonne": 2,
+    "explication": "C'est la règle de **présomption d'innocence** de la [charte](/a-propos/). Dans le Qatargate, par exemple, la défense de l'ancienne vice-présidente du Parlement conteste les méthodes de l'enquête.",
+    "sources": [
+     "euronews-2025-kaili"
+    ]
+   },
+   {
+    "q": "Pourquoi les classements sans suite sont-ils importants pour l'analyste ?",
+    "choix": [
+     "Ils ne le sont pas",
+     "Parce qu'ils corrigent le biais de disponibilité : les perquisitions marquent les esprits, les classements beaucoup moins",
+     "Parce qu'ils prouvent l'existence d'un complot",
+     "Parce qu'ils sont toujours publiés au Moniteur belge"
+    ],
+    "bonne": 1,
+    "explication": "Ne retenir que les révélations spectaculaires conduit à surestimer la proportion de soupçons fondés. Voir la [note sur les angles morts](/analyses/angles-morts/)."
+   }
+  ]
+ },
+ "incertitude": {
+  "titre": "dire l'incertitude",
+  "questions": [
+   {
+    "q": "Sur l'échelle utilisée par ce site, à quelle fourchette correspond « probable » ?",
+    "choix": [
+     "45–55 %",
+     "55–80 %",
+     "80–95 %",
+     "95–99 %"
+    ],
+    "bonne": 1,
+    "explication": "« Probable » = **55 à 80 %**. « Très probable » = 80 à 95 %, « chances à peu près égales » = 45 à 55 %.",
+    "sources": [
+     "icd-203"
+    ]
+   },
+   {
+    "q": "Qu'a constaté Sherman Kent en 1964 ?",
+    "choix": [
+     "Que les analystes surestiment toujours les menaces",
+     "Que des mots comme « probable » étaient compris de façon très différente selon les lecteurs",
+     "Que les chiffres sont inutiles en analyse",
+     "Que la confiance et la probabilité sont la même chose"
+    ],
+    "bonne": 1,
+    "explication": "D'où sa proposition d'associer chaque terme à une **fourchette chiffrée**.",
+    "sources": [
+     "kent-1964"
+    ]
+   },
+   {
+    "q": "Vous jugez un événement « probable », mais vous ne disposez que d'une seule source, cohérente. Quel niveau de confiance ?",
+    "choix": [
+     "Élevée",
+     "Modérée",
+     "Faible",
+     "On ne peut pas juger « probable » avec une seule source"
+    ],
+    "bonne": 2,
+    "explication": "La **probabilité** dit si c'est vraisemblable ; la **confiance** dit sur quelle base. Une source unique = confiance faible : le jugement peut basculer à la prochaine information."
+   },
+   {
+    "q": "Pourquoi éviter la formule « il n'est pas exclu que » ?",
+    "choix": [
+     "Parce qu'elle est trop longue",
+     "Parce qu'elle ne peut jamais être démentie et n'apprend donc rien au lecteur",
+     "Parce qu'elle est réservée aux documents classifiés",
+     "Parce qu'elle signifie « presque certain »"
+    ],
+    "bonne": 1,
+    "explication": "Un jugement utile est **réfutable** : il engage son auteur et peut se révéler faux."
+   },
+   {
+    "q": "Le jugement J1 du dossier Justus Lipsius est « probable, confiance faible ». Pourquoi une confiance faible ?",
+    "choix": [
+     "Parce que les faits ne sont pas établis",
+     "Parce qu'il repose sur la description des appareils et une hypothèse rapportées par une seule source publique de l'époque",
+     "Parce que l'affaire est trop ancienne",
+     "Parce que le Conseil a démenti"
+    ],
+    "bonne": 1,
+    "explication": "La présence des dispositifs est établie, mais le jugement sur leur origine étatique repose sur une **source unique**. Voir le [dossier](/dossiers/justus-lipsius-2003/).",
+    "sources": [
+     "statewatch-2003-bugs"
+    ]
+   }
+  ]
+ },
+ "biais": {
+  "titre": "biais et hypothèses concurrentes",
+  "questions": [
+   {
+    "q": "Attribuer d'emblée toute affaire d'espionnage à la Russie ou à la Chine illustre surtout quel biais ?",
+    "choix": [
+     "L'ancrage",
+     "Le biais de confirmation",
+     "L'image miroir",
+     "Aucun : c'est statistiquement justifié"
+    ],
+    "bonne": 1,
+    "explication": "On retient ce qui confirme ce qu'on croit déjà. Or des services alliés (Belgacom) et un État membre (Hongrie) apparaissent aussi dans les dossiers.",
+    "sources": [
+     "intercept-2018-belgacom",
+     "direkt36-2025-hongrie"
+    ]
+   },
+   {
+    "q": "Un chiffre de « 250 espions » est repris partout sans que sa méthode soit connue, et conditionne toutes les estimations suivantes. Quel biais ?",
+    "choix": [
+     "L'ancrage",
+     "La disponibilité",
+     "La préférence pour la cohérence",
+     "L'image miroir"
+    ],
+    "bonne": 0,
+    "explication": "Un premier chiffre sert d'**ancre**. Voir l'[évaluation « nid d'espions »](/analyses/nid-d-espions/) sur le chiffre de 2019.",
+    "sources": [
+     "rferl-2019-spies"
+    ]
+   },
+   {
+    "q": "En ACH, quelle hypothèse retient-on en priorité ?",
+    "choix": [
+     "Celle qui a le plus d'éléments cohérents",
+     "Celle qui a le moins d'éléments incohérents",
+     "Celle que l'équipe trouvait la plus probable au départ",
+     "Celle qui est la plus simple"
+    ],
+    "bonne": 1,
+    "explication": "L'ACH cherche à **réfuter** : l'hypothèse la plus vraisemblable est celle qui accumule le moins d'incohérences.",
+    "sources": [
+     [
+      "heuer-1999",
+      "chap. 8"
+     ]
+    ]
+   },
+   {
+    "q": "Un élément est cohérent avec toutes les hypothèses de la matrice. Que faire ?",
+    "choix": [
+     "Lui donner plus de poids",
+     "Le considérer comme non discriminant : il n'aide pas à choisir",
+     "Supprimer une hypothèse",
+     "Recommencer la matrice"
+    ],
+    "bonne": 1,
+    "explication": "Dans le cas « Atomium », l'interlocuteur « très bien informé » est cohérent avec tout : il ne permet pas de trancher. Voir l'[exercice ACH](/outils/#ach)."
+   },
+   {
+    "q": "Pour les écoutes du Justus Lipsius, pourquoi ne peut-on pas désigner un auteur ?",
+    "choix": [
+     "Parce que les dispositifs n'ont jamais existé",
+     "Parce que savoir qui avait la capacité et l'intérêt ne dit pas qui l'a fait",
+     "Parce que l'affaire est couverte par le secret défense européen",
+     "Parce que le Conseil a désigné un auteur différent"
+    ],
+    "bonne": 1,
+    "explication": "Capacité et intérêt sont compatibles avec de nombreux services, extérieurs à l'UE ou d'États membres. Toute attribution sans élément nouveau relève de la spéculation.",
+    "sources": [
+     "statewatch-2003-bugs"
+    ]
+   }
+  ]
+ },
+ "produit": {
+  "titre": "rédiger et diffuser",
+  "questions": [
+   {
+    "q": "Par quoi commence un bon produit d'analyse ?",
+    "choix": [
+     "Par l'historique détaillé de l'affaire",
+     "Par la liste des sources",
+     "Par le ou les jugements clés, qui répondent à la question posée",
+     "Par les hypothèses écartées"
+    ],
+    "bonne": 2,
+    "explication": "Le lecteur est pressé : la **conclusion d'abord**, avec probabilité et confiance, puis les éléments qui la fondent."
+   },
+   {
+    "q": "Lequel de ces jugements est correctement formulé ?",
+    "choix": [
+     "« Il se pourrait que la Russie soit derrière tout cela. »",
+     "« Il est probable (55-80 %, confiance modérée) que la fuite résulte d'une intrusion informatique plutôt que d'une erreur de diffusion. »",
+     "« Nous sommes certains à 100 % de l'identité de l'auteur. »",
+     "« La situation est préoccupante et mérite attention. »"
+    ],
+    "bonne": 1,
+    "explication": "Il répond à une question précise, compare des hypothèses, et donne **probabilité et confiance**. Les autres sont vagues, excessifs ou irréfutables."
+   },
+   {
+    "q": "Qu'est-ce que le « besoin d'en connaître » ?",
+    "choix": [
+     "Le droit de chaque citoyen d'accéder aux archives",
+     "Le principe selon lequel une habilitation ne suffit pas : l'accès doit être nécessaire à la mission",
+     "L'obligation de publier tout rapport",
+     "La curiosité professionnelle de l'analyste"
+    ],
+    "bonne": 1,
+    "explication": "Il limite la diffusion aux personnes qui en ont besoin. Mais les personnes visées par une menace peuvent avoir besoin d'être averties, comme le montre le [dossier APT31](/dossiers/apt31-parlementaires-2024/).",
+    "sources": [
+     "belga-2024-apt31"
+    ]
+   },
+   {
+    "q": "Identifier le groupe APT31 comme auteur d'une campagne, puis désigner officiellement un État : de quoi s'agit-il ?",
+    "choix": [
+     "De la même chose",
+     "D'une attribution technique, puis d'une attribution politique, décision du gouvernement",
+     "De deux décisions de justice",
+     "D'une attribution par la presse"
+    ],
+    "bonne": 1,
+    "explication": "Les élus visés réclamaient précisément une **attribution formelle** par le gouvernement belge, comme celle faite en 2022 pour des attaques contre des SPF.",
+    "sources": [
+     "belga-2024-apt31"
+    ]
+   },
+   {
+    "q": "Votre analyse désigne un fonctionnaire comme suspect probable d'une fuite. Que faites-vous ?",
+    "choix": [
+     "Vous publiez son nom pour alerter",
+     "Vous l'interrogez vous-même",
+     "Vous transmettez vos éléments à l'officier de sécurité ou au service compétent, qui décide des suites",
+     "Vous ne dites rien"
+    ],
+    "bonne": 2,
+    "explication": "L'analyste **informe**, il n'enquête pas sur des personnes et n'accuse pas. Les suites relèvent de la sécurité, du service compétent ou de la justice."
+   }
+  ]
+ }
+}
