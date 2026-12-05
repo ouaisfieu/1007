@@ -9,6 +9,7 @@ Le site ne se contente pas de restituer : il **analyse**, à la manière d'un se
 | Rubrique | Contenu |
 |---|---|
 | Dossiers | 18 affaires : Justus Lipsius (2003), SWIFT, BND (2015), Belgacom, Assadi, enquêtes « chinoises » 2020, APT31, expulsions russes 2021-2025, Qatargate, Creyelman, Voice of Europe, Huawei, Huy, réseau hongrois, drones 2025, SHAPE 2026, BelGaN |
+| Thèmes | 9 dossiers thématiques transversaux, par commanditaire (Chine, Russie, alliés, partenaires du Golfe et du Maroc), par mode opératoire (cyber, désinformation, répression transnationale) et par cible (institutions européennes, économie et technologie). Chacun : synthèse, jugements qualifiés, hypothèse alternative, lacunes, indicateurs, puis un panorama généré au build (solidité de la base, affaires, sous-graphe des réseaux, failles exploitées, croisements, repères chronologiques) ; tableau des croisements affaires × thèmes et liste des thèmes écartés |
 | Analyses | Évaluation nationale de vulnérabilité à l'ingérence et à la corruption (8 jugements clés, 13 recommandations), évaluation de fond « nid d'espions », évaluations comparées « le modèle belge au miroir » et « hors de l'État » (OSINT, privé, lobbys, proxys, ONG), surface d'attaque en chiffres, note sur les modes opératoires, note réflexive sur les angles morts, guide de vigilance |
 | Acteurs | VSSE, SGRS, Comité R, OCAM, EU INTCEN, OTAN |
 | Comparer | Grille comparative de 10 modèles nationaux (Belgique, France, Pays-Bas, Royaume-Uni, Allemagne, États-Unis, Autriche, Suisse, Luxembourg, Danemark) : organisation, contrôle, autorisation, registre d'influence, moyens, protection des capitales hôtes ; une fiche par pays |
@@ -61,6 +62,7 @@ src/
     site.json       navigation, statuts, catégories
   _includes/layouts gabarits (base, fiche)
   dossiers/         une affaire = un fichier Markdown
+  themes/           un dossier thématique = un fichier Markdown (structure dans _data/thematiques.json)
   analyses/         produits d'analyse originaux
   comparer/         une fiche par modèle national
   vulnerabilites/   une fiche par domaine de vulnérabilité

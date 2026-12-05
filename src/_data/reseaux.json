@@ -51,6 +51,13 @@
       "evenements": ["2021-07-21"]
     },
     {
+      "id": "cyberattaques-spf-2022",
+      "court": "Cyberattaques SPF 2022",
+      "titre": "La Belgique attribue des cyberattaques à des groupes chinois (2022)",
+      "periode": "Déclaration du 18 juillet 2022",
+      "evenements": ["2022-07-18"]
+    },
+    {
       "id": "doppelganger",
       "court": "Doppelganger 2022",
       "titre": "« Doppelganger » : des clones de médias européens (2022-2024)",
@@ -226,6 +233,9 @@
     { "de": "maroc", "vers": "pegasus-2021", "relation": "mis-en-cause", "statut": "allegation", "texte": "Aurait probablement sélectionné le numéro du Premier ministre belge de l'époque comme cible potentielle, selon le consortium Pegasus Project. La présence sur la liste ne prouve pas une infection.", "sources": ["bt-2021-pegasus"], "position": { "texte": "Le Maroc dément.", "sources": ["bt-2021-pegasus"] } },
     { "de": "nso", "vers": "pegasus-2021", "relation": "vecteur", "statut": "allegation", "texte": "Éditeur du logiciel espion Pegasus ; la liste de cibles potentielles est attribuée à des États clients.", "sources": ["bt-2021-pegasus"] },
     { "de": "gouvernement-federal", "vers": "pegasus-2021", "relation": "cible", "statut": "allegation", "texte": "Le numéro du Premier ministre de l'époque figure sur une liste de cibles potentielles.", "sources": ["bt-2021-pegasus"] },
+
+    { "de": "apt31", "vers": "cyberattaques-spf-2022", "relation": "mis-en-cause", "statut": "etabli", "texte": "Le gouvernement belge attribue l'intrusion visant le SPF Intérieur à trois groupes APT chinois, APT27, APT30 et APT31, et celle visant la Défense à un quatrième groupe (UNC2814, dit aussi Gallium ou Softcell). Il demande aux autorités chinoises de ne pas laisser leur territoire servir à ces activités, sans désigner l'État chinois lui-même comme auteur.", "sources": ["be-2022-cyber-chine"] },
+    { "de": "gouvernement-federal", "vers": "cyberattaques-spf-2022", "relation": "riposte", "statut": "etabli", "texte": "Deux de ses administrations, le SPF Intérieur et la Défense, sont visées. Le 18 juillet 2022, le ministre des Affaires étrangères attribue publiquement les intrusions au nom du gouvernement et les juge contraires aux normes de comportement responsable des États.", "sources": ["be-2022-cyber-chine"] },
 
     { "de": "russie", "vers": "doppelganger", "relation": "mis-en-cause", "statut": "etabli", "texte": "Opération attribuée à deux sociétés russes par Meta, confirmée par l'agence française VIGINUM, puis sanctionnée par l'UE et les États-Unis.", "sources": ["disinfolab-doppelganger"] },
     { "de": "eu-disinfolab", "vers": "doppelganger", "relation": "revele", "statut": "etabli", "texte": "Expose en septembre 2022 le clonage de sites de grands médias européens.", "sources": ["disinfolab-doppelganger"] },

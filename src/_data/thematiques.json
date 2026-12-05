@@ -1,0 +1,112 @@
+{
+  "familles": {
+    "acteurs": { "titre": "Qui agit ?", "description": "Quatre lectures par commanditaire : les deux adversaires déclarés, puis ceux que l'on soupçonne moins, alliés et partenaires." },
+    "modes": { "titre": "Comment ?", "description": "Trois modes opératoires qui traversent les affaires, quel que soit l'État en cause." },
+    "cibles": { "titre": "Quelle cible ?", "description": "Deux cibles qui expliquent pourquoi Bruxelles attire autant : les institutions européennes, et le savoir, les données et les capitaux." }
+  },
+  "themes": [
+    {
+      "id": "chine",
+      "court": "Chine",
+      "famille": "acteurs",
+      "affaires": ["affaires-chinoises-2020", "confucius-vub", "apt31-parlementaires-2024", "creyelman-2023", "huy-2025", "huawei-2025", "shape-2026", "belgan-2026"],
+      "acteurs": ["chine", "mss", "apt31"],
+      "exclure": [],
+      "vulnerabilites": ["elus", "universites", "ports-infrastructures", "lobbying", "diasporas-cultes"]
+    },
+    {
+      "id": "russie",
+      "court": "Russie",
+      "famille": "acteurs",
+      "affaires": ["expulsions-russes-2022", "ambassade-russe-2025", "voice-of-europe-2024", "doppelganger", "drones-2025"],
+      "acteurs": ["russie", "svr", "gru", "fsb"],
+      "exclure": [],
+      "vulnerabilites": ["medias", "elus", "finance-sanctions", "ports-infrastructures"]
+    },
+    {
+      "id": "entre-allies",
+      "court": "Alliés",
+      "famille": "acteurs",
+      "affaires": ["justus-lipsius-2003", "swift-2006", "belgacom-2013", "bnd-2015", "hongrie-2025"],
+      "acteurs": ["etats-unis", "royaume-uni", "allemagne", "hongrie"],
+      "exclure": [],
+      "vulnerabilites": ["finance-sanctions", "ports-infrastructures", "lanceurs-d-alerte", "justice"]
+    },
+    {
+      "id": "partenaires",
+      "court": "Partenaires",
+      "famille": "acteurs",
+      "affaires": ["qatargate-2022", "grande-mosquee", "pegasus-2021", "indian-chronicles", "kazakhgate"],
+      "acteurs": ["qatar", "maroc", "arabie-saoudite", "inde"],
+      "exclure": [],
+      "vulnerabilites": ["lobbying", "integrite", "elus", "diasporas-cultes", "financement-politique"]
+    },
+    {
+      "id": "cyber",
+      "court": "Cyber",
+      "famille": "modes",
+      "affaires": ["belgacom-2013", "bnd-2015", "pegasus-2021", "cyberattaques-spf-2022", "apt31-parlementaires-2024", "logiciels-espions-pe"],
+      "acteurs": ["gchq", "nsa", "apt31", "nso"],
+      "exclure": [],
+      "vulnerabilites": ["elus", "ports-infrastructures", "lanceurs-d-alerte"]
+    },
+    {
+      "id": "desinformation",
+      "court": "Désinformation",
+      "famille": "modes",
+      "affaires": ["indian-chronicles", "doppelganger", "creyelman-2023", "voice-of-europe-2024"],
+      "acteurs": ["russie", "inde", "eu-disinfolab"],
+      "exclure": [],
+      "vulnerabilites": ["medias", "elus", "lobbying"]
+    },
+    {
+      "id": "repression-transnationale",
+      "court": "Répression",
+      "famille": "modes",
+      "affaires": ["assadi-2018-2023", "grande-mosquee", "apt31-parlementaires-2024", "ambassade-russe-2025", "huy-2025"],
+      "acteurs": ["iran", "chine", "maroc", "fsb"],
+      "exclure": ["svr", "gru", "otan", "umicore"],
+      "vulnerabilites": ["diasporas-cultes", "elus", "justice"]
+    },
+    {
+      "id": "institutions-europeennes",
+      "court": "Institutions UE",
+      "famille": "cibles",
+      "affaires": ["justus-lipsius-2003", "indian-chronicles", "qatargate-2022", "creyelman-2023", "logiciels-espions-pe", "voice-of-europe-2024", "huawei-2025", "hongrie-2025"],
+      "acteurs": ["parlement-europeen", "commission", "conseil-ue"],
+      "exclure": ["france", "allemagne", "royaume-uni", "espagne", "italie", "autriche"],
+      "vulnerabilites": ["elus", "lobbying", "integrite"]
+    },
+    {
+      "id": "economie-technologie",
+      "court": "Économie, technologie",
+      "famille": "cibles",
+      "affaires": ["swift-2006", "confucius-vub", "ambassade-russe-2025", "huawei-2025", "belgan-2026"],
+      "acteurs": ["umicore", "huawei", "vub", "chine"],
+      "exclure": ["svr", "gru", "fsb", "otan"],
+      "vulnerabilites": ["universites", "ports-infrastructures", "finance-sanctions", "marches-publics"]
+    }
+  ],
+  "ecartes": [
+    {
+      "titre": "Terrorisme et renseignement après 2016",
+      "raison": "Sujet majeur pour les services belges, mais d'une autre nature que l'espionnage et l'ingérence étudiés ici, et pour lequel le corpus de 1007 ne compte encore ni dossier ni source dédiée. Il touche le site par la bande : la commission d'enquête sur les attentats est à l'origine de la reprise de la Grande Mosquée, et l'affaire Assadi est un projet d'attentat d'État.",
+      "liens": [["OCAM", "/acteurs/ocam/"], ["L'affaire Assadi", "/dossiers/assadi-2018-2023/"]]
+    },
+    {
+      "titre": "Espace et satellites",
+      "raison": "Aucune affaire publique liée à Bruxelles n'est documentée dans le corpus. Un thème construit sans affaire reposerait sur des hypothèses : c'est précisément ce que la charte exclut.",
+      "liens": []
+    },
+    {
+      "titre": "Turquie, Israël, Rwanda : un thème par pays",
+      "raison": "Trop peu d'éléments sourcés pour une synthèse propre : les imams du réseau Diyanet pour la Turquie, l'éditeur NSO pour Israël, aucun fait documenté pour le Rwanda. Ces pays apparaissent dans les thèmes « répression transnationale », « cyber » et « partenaires ».",
+      "liens": [["Diasporas, cultes et répression transnationale", "/vulnerabilites/diasporas-cultes/"]]
+    },
+    {
+      "titre": "Énergie et ports",
+      "raison": "Couvert par la fiche de vulnérabilité sur les ports et infrastructures critiques, et en partie par le thème « économie et technologie ». Le volet le plus documenté, la corruption au port d'Anvers, relève du crime organisé plus que du renseignement étranger.",
+      "liens": [["Ports, logistique et infrastructures critiques", "/vulnerabilites/ports-infrastructures/"]]
+    }
+  ]
+}

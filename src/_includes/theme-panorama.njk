@@ -1,0 +1,81 @@
+{#- Panorama d'un dossier thématique : solidité de la base, affaires, sous-graphe, failles,
+    croisements et repères. Données : collections.reseau.themes[theme] (calculé par
+    lib/reseaux.js) et src/_data/thematiques.json. Inclus par layouts/fiche.njk. -#}
+{% set T = collections.reseau.themes[theme] %}
+{% set td = thematiques.themes | where("id", theme) | first %}
+{% set R = collections.reseau %}
+<section class="panorama" aria-labelledby="panorama-titre" data-pagefind-ignore>
+  <h2 id="panorama-titre">Le thème dans 1007</h2>
+
+  <p class="panorama__solidite">Ce thème s'appuie sur <strong>{{ T.affaires.length }} affaires</strong> du site.
+    <span class="badge badge--statut-etabli" title="Statut « fait établi » ou « jugé »">{{ T.stats.etabli }} établie{% if T.stats.etabli > 1 %}s{% endif %} ou jugée{% if T.stats.etabli > 1 %}s{% endif %}</span>
+    <span class="badge badge--statut-instruction" title="Enquête en cours, attribution par la presse, allégation ou procédure classée">{{ T.stats.presume }} présumée{% if T.stats.presume > 1 %}s{% endif %}</span>
+    {% if T.stats.nonAttribue %}<span class="badge badge--statut-non-attribue" title="Faits établis, auteur non désigné">{{ T.stats.nonAttribue }} sans auteur désigné</span>{% endif %}
+    <br><small>Plus la part d'affaires présumées est forte, plus les jugements de cette page reposent sur des enquêtes, des attributions de presse ou des allégations : c'est une mesure de la solidité de la base, pas de la gravité de la menace.</small></p>
+
+  <h3>Les affaires</h3>
+  <ul class="grille grille--serree">
+  {% for a in T.affaires %}
+    <li><a class="carte-item" href="{{ a.url }}">
+      <span class="meta">{{ a.periode or (a.date | dateFr) }}</span>
+      <h4>{{ a.titre }}</h4>
+      <span><span class="badge badge--statut-{{ a.statut }}" title="{{ site.statuts[a.statut].desc }}">{{ site.statuts[a.statut].label }}</span>{% if not a.dossier %} <small>affaire sans dossier propre</small>{% endif %}</span>
+    </a></li>
+  {% endfor %}
+  </ul>
+
+  <h3 id="sous-graphe">Le sous-graphe</h3>
+  <figure class="mini-reseau">
+    <div class="mini-reseau__cadre">
+      <svg class="mini-reseau__svg" viewBox="0 0 {{ T.vue.w }} {{ T.vue.h }}" role="group" aria-label="Sous-graphe du thème : {{ T.noeuds.length }} acteurs et affaires, {{ T.liens.length }} liens. La liste des liens suit le graphe.">
+        <g>
+        {% for l in T.liens %}{% set a = R.index[l.de] %}{% set b = R.index[l.vers] %}<g class="lien lien--{{ l.famille }} lien--{{ l.certitude }}"><title>{{ a.label }} · {{ l.relationLabel | lower }} · {{ b.label }} ({{ R.certitudes[l.certitude].label | lower }})</title><line class="lien__trait" x1="{{ l.x1 }}" y1="{{ l.y1 }}" x2="{{ l.x2 }}" y2="{{ l.y2 }}"/></g>
+        {% endfor %}</g>
+        <g>
+        {% for n in T.noeuds %}<a href="/reseaux/#{{ n.id }}" class="noeud noeud--{{ n.type }}" transform="translate({{ n.x }} {{ n.y }})"><title>{{ n.titre }} — ouvrir dans le graphe complet</title>{% if n.type == "affaire" %}<rect class="forme forme--affaire" x="-7" y="-7" width="14" height="14" rx="2"/>{% elif n.type == "service" %}{% set d = n.r + 1 %}<polygon class="forme forme--service" points="0,-{{ d }} {{ d }},0 0,{{ d }} -{{ d }},0"/>{% else %}<circle class="forme forme--{{ n.type }}" r="{{ n.r }}"/>{% endif %}<text x="{{ n.tx }}" y="{{ n.ty }}" text-anchor="{{ n.la }}">{{ n.label }}</text></a>
+        {% endfor %}</g>
+      </svg>
+    </div>
+    <figcaption class="reseau__legende">
+      {% for cle, t in R.types %}<span><svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true">{% if cle == "affaire" %}<rect x="-6" y="-6" width="12" height="12" rx="2" class="forme forme--{{ cle }}"/>{% elif cle == "service" %}<polygon points="0,-7 7,0 0,7 -7,0" class="forme forme--{{ cle }}"/>{% else %}<circle r="6" class="forme forme--{{ cle }}"/>{% endif %}</svg>{{ t.label }}</span>{% endfor %}
+      <span><svg class="reseau__trait" viewBox="0 0 28 8" aria-hidden="true"><line x1="0" y1="4" x2="28" y2="4" class="trait trait--etabli"/></svg>Lien établi</span>
+      <span><svg class="reseau__trait" viewBox="0 0 28 8" aria-hidden="true"><line x1="0" y1="4" x2="28" y2="4" class="trait trait--presume"/></svg>Lien présumé</span>
+      <span class="reseau__note">Les affaires du thème, les acteurs qui leur sont liés et les liens qui les relient entre eux, tirés du <a href="/reseaux/">graphe complet</a>. Un clic sur un nœud l'ouvre dans le graphe complet, avec ses sources. Un lien n'est pas une accusation : les liens présumés (tirets) ne sont pas jugés.</span>
+    </figcaption>
+    <details class="mini-reseau__liste">
+      <summary>Lire les {{ T.liens.length }} liens</summary>
+      <ul>
+      {% for l in T.liens %}{% set a = R.index[l.de] %}{% set b = R.index[l.vers] %}
+        <li class="reseau-liste__lien--{{ l.certitude }}"><a href="/reseaux/#{{ a.id }}">{{ a.label }}</a> · {{ l.relationLabel | lower }} · <a href="/reseaux/#{{ b.id }}">{{ b.label }}</a> <span class="badge badge--certitude-{{ l.certitude }}">{{ R.certitudes[l.certitude].label }}</span> <span class="badge badge--statut-{{ l.statut }}">{{ site.statuts[l.statut].label }}</span></li>
+      {% endfor %}
+      </ul>
+    </details>
+  </figure>
+
+  <h3>Les failles qu'il exploite</h3>
+  <ul class="panorama__failles">
+  {% for id in td.vulnerabilites %}{% set vd = vulnerabilites.domaines | where("id", id) | first %}{% set vv = vd | vuln %}
+    <li><a href="{{ vd.url }}">{{ vd.titre }}</a> <a href="/vulnerabilites/#matrice" class="badge badge--vuln-{{ vv.cle }}" title="Score de vulnérabilité sur 15">{{ vv.label }} · {{ vv.score }}/15</a> <small>{{ vv.tendance }}</small></li>
+  {% endfor %}
+  </ul>
+
+  {% set croisements = thematiques.themes | croisements(theme) %}
+  {% if croisements.length %}
+  <h3>Croisements</h3>
+  <ul class="panorama__croisements">
+  {% for c in croisements %}{% set cp = collections.themes | where("fileSlug", c.id) | first %}
+    <li><a href="/themes/{{ c.id }}/">{{ cp.data.title if cp else c.court }}</a> : {{ c.communes.length }} affaire{% if c.communes.length > 1 %}s{% endif %} en commun ({% for id in c.communes %}{{ R.index[id].label }}{% if not loop.last %}, {% endif %}{% endfor %})</li>
+  {% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if T.reperes.length %}
+  <h3>Repères</h3>
+  <ol class="reperes">
+  {% for e in T.reperes %}
+    <li><span class="reperes__date">{{ e.date | dateFr }}</span> <a href="{{ e.lien }}">{{ e.titre }}</a> <span class="badge badge--statut-{{ e.statut }}">{{ site.statuts[e.statut].label }}</span></li>
+  {% endfor %}
+  </ol>
+  <p><a href="/chronologie/">Toute la chronologie →</a></p>
+  {% endif %}
+</section>

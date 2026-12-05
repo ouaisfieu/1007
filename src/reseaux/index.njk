@@ -82,11 +82,11 @@ Le graphe ne représente **aucune personne physique** : seulement des États, de
   </div>
 </div>
 
-<p class="reseau__export"><a href="/reseaux/reseau.json" download>Télécharger les données du graphe (JSON)</a> · nœuds, liens, statuts et sources, sous licence CC BY-SA 4.0.</p>
+<p class="reseau__export">Lectures guidées : chaque <a href="/themes/">dossier thématique</a> extrait et commente un sous-graphe (Chine, Russie, alliés, cyber, désinformation…).<br><a href="/reseaux/reseau.json" download>Télécharger les données du graphe (JSON)</a> · nœuds, liens, statuts et sources, sous licence CC BY-SA 4.0.</p>
 
 <h2>Comment ce graphe est construit</h2>
 <div class="prose">
-{% set nbDossiers = R.affaires | selectattr("dossier") | length %}<p>Les <strong>affaires</strong> sont les {{ nbDossiers }} <a href="/dossiers/">dossiers</a> du site et {{ R.stats.affaires - nbDossiers }} affaires documentées dans les <a href="/vulnerabilites/">fiches de vulnérabilité</a> et l'analyse <a href="/analyses/hors-de-l-etat/">« Hors de l'État »</a> à partir de la <a href="/chronologie/">chronologie</a>. Leur titre, leur date et leur statut sont repris tels quels. Les <strong>acteurs</strong> renvoient, quand elles existent, aux <a href="/acteurs/">fiches acteurs</a> et aux <a href="/comparer/">fiches pays</a>.</p>
+{% set nbDossiers = R.affaires | selectattr("dossier") | length %}<p>Les <strong>affaires</strong> sont les {{ nbDossiers }} <a href="/dossiers/">dossiers</a> du site et {{ R.stats.affaires - nbDossiers }} affaires documentées dans les <a href="/vulnerabilites/">fiches de vulnérabilité</a>, l'analyse <a href="/analyses/hors-de-l-etat/">« Hors de l'État »</a> et les <a href="/themes/">dossiers thématiques</a> à partir de la <a href="/chronologie/">chronologie</a>. Leur titre, leur date et leur statut sont repris tels quels. Les <strong>acteurs</strong> renvoient, quand elles existent, aux <a href="/acteurs/">fiches acteurs</a> et aux <a href="/comparer/">fiches pays</a>.</p>
 <p>Chaque <strong>lien</strong> est une phrase sourcée, rédigée à partir des dossiers, avec un statut emprunté à la <a href="/a-propos/">charte</a>. Les statuts « fait établi » et « jugé » donnent un <strong>lien établi</strong> ; « enquête en cours », « attribution par la presse », « allégation » et « classé » donnent un <strong>lien présumé</strong>. Le build vérifie automatiquement que :</p>
 <ul>
   <li>chaque lien cite au moins une source de la <a href="/sources/">bibliographie</a> ;</li>

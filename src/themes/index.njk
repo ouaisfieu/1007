@@ -1,0 +1,63 @@
+---
+title: "Thèmes"
+layout: layouts/base.njk
+description: "Neuf dossiers thématiques qui relisent les affaires du site par commanditaire, par mode opératoire et par cible : Chine, Russie, alliés, partenaires du Golfe et du Maghreb, cyber, désinformation, répression transnationale, institutions européennes, économie et technologie."
+---
+{% set R = collections.reseau %}
+<header class="hero">
+  <p class="fiche__ref">1007/THEMES · mis à jour le 5 décembre 2026</p>
+  <p class="fiche__surtitre">Dossiers thématiques</p>
+  <h1>Lire par thème</h1>
+  <p class="chapo">Un <a href="/dossiers/">dossier</a> raconte une affaire. Une <a href="/vulnerabilites/">fiche de vulnérabilité</a> décrit une faille belge. Un dossier thématique relit plusieurs affaires sous un même angle, pour faire apparaître ce qu'aucune ne montre seule : une stratégie, un mode opératoire, une cible qui revient. Chacun propose une synthèse, des jugements qualifiés, ce qui manque pour conclure et les signaux à surveiller, puis un panorama tiré des données du site : affaires, sous-graphe des réseaux, failles exploitées et repères chronologiques.</p>
+</header>
+
+<div class="prose">
+{% encadre "attention", "Un thème n'est pas une accusation" %}
+Regrouper des affaires sous un même titre crée une impression de cohérence que les faits ne justifient pas toujours. Chaque thème affiche donc la **solidité de sa base** : combien de ses affaires sont établies ou jugées, combien restent présumées (enquête en cours, attribution par la presse, allégation, classement). Les personnes et entités mises en cause dans une procédure non jugée sont **présumées innocentes**, et un thème ne leur prête rien de plus que le dossier qui les concerne.
+{% endencadre %}
+</div>
+
+{% for cle, f in thematiques.familles %}
+<h2 id="{{ cle }}">{{ f.titre }}</h2>
+<div class="prose"><p>{{ f.description }}</p></div>
+<ul class="grille">
+{% for p in collections.themes %}{% set td = thematiques.themes | where("id", p.data.theme) | first %}{% if td.famille == cle %}{% set T = R.themes[p.data.theme] %}
+  <li><a class="carte-item" href="{{ p.url }}">
+    <span class="meta">{{ T.affaires.length }} affaires · {{ T.stats.etabli }} établie{% if T.stats.etabli > 1 %}s{% endif %} ou jugée{% if T.stats.etabli > 1 %}s{% endif %}</span>
+    <h3>{{ p.data.title }}</h3>
+    <p>{{ p.data.description }}</p>
+    {% if p.data.confiance %}<span><span class="badge badge--conf-{{ p.data.confiance }}">{{ p.data.confiance | confianceLabel }}</span></span>{% endif %}
+  </a></li>
+{% endif %}{% endfor %}
+</ul>
+{% endfor %}
+
+<h2 id="croisements">Une affaire, plusieurs lectures</h2>
+<div class="prose">
+<p>Le tableau croise les {{ R.affaires.length }} affaires du <a href="/reseaux/">graphe des réseaux</a> et les {{ thematiques.themes.length }} thèmes. Il se lit dans les deux sens : une ligne chargée signale une affaire qui éclaire plusieurs questions à la fois, une colonne chargée un thème bien documenté. Une ligne vide signale une affaire qu'aucun thème ne reprend encore.</p>
+</div>
+<div class="tableau-defilant"><table class="matrice-themes">
+<caption>● : l'affaire est analysée dans le thème. Affaires classées par date ; statut tel qu'il figure dans le dossier ou la chronologie.</caption>
+<thead><tr><th scope="col">Affaire</th><th scope="col">Statut</th>{% for t in thematiques.themes %}<th scope="col"><a href="/themes/{{ t.id }}/">{{ t.court }}</a></th>{% endfor %}<th scope="col">Thèmes</th></tr></thead>
+<tbody>
+{%- for a in R.affaires %}{% set nb = thematiques.themes | nbThemes(a.id) %}
+<tr><th scope="row"><a href="{{ a.url }}">{{ a.label }}</a></th><td><span class="badge badge--statut-{{ a.statut }}">{{ site.statuts[a.statut].label }}</span></td>{% for t in thematiques.themes %}<td class="matrice-themes__case">{% if a.id in t.affaires %}<span title="{{ a.label }} : thème « {{ t.court }} »">●</span>{% endif %}</td>{% endfor %}<td class="matrice-themes__nb">{{ nb if nb else "—" }}</td></tr>
+{%- endfor %}
+</tbody>
+</table></div>
+
+<h2 id="ecartes">Les thèmes écartés, et pourquoi</h2>
+<div class="prose">
+<p>D'autres angles étaient possibles. Ceux-ci n'ont pas été retenus, ou pas encore, faute d'affaires documentées ou parce qu'une autre rubrique les traite déjà.</p>
+<ul>
+{% for e in thematiques.ecartes %}
+  <li><strong>{{ e.titre }}.</strong> {{ e.raison }}{% if e.liens.length %} Voir : {% for l in e.liens %}<a href="{{ l[1] }}">{{ l[0] }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.{% endif %}</li>
+{% endfor %}
+</ul>
+
+{% encadre "reflexion", "Ce que les thèmes disent de nos sources" %}
+Les thèmes les mieux fournis, Chine et institutions européennes, sont aussi ceux où la presse d'investigation et les services ont le plus publié. Le thème des alliés repose pour l'essentiel sur des fuites et des enquêtes de presse, celui des partenaires sur des enquêtes judiciaires non jugées et des allégations. Une colonne pleine dans le tableau ci-dessus mesure donc d'abord la **visibilité** d'une menace, pas son ampleur. C'est le [biais de sélection](/analyses/angles-morts/) que ce site s'efforce de rendre visible plutôt que de le corriger en silence.
+{% endencadre %}
+
+<p>Un thème manque ? Le site est ouvert aux contributions : voir <a href="{{ site.depot }}/blob/main/CONTRIBUTING.md">comment ajouter un thème</a>.</p>
+</div>

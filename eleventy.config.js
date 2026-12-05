@@ -37,7 +37,7 @@ export default function (eleventyConfig) {
   // ---- Collections -------------------------------------------------------
   const byOrder = (a, b) => (a.data.ordre ?? 99) - (b.data.ordre ?? 99) || a.data.title.localeCompare(b.data.title, "fr");
   const parDateDesc = (a, b) => b.date - a.date;
-  for (const section of ["methode", "acteurs", "dossiers", "analyses", "parcours", "comparer", "vulnerabilites"]) {
+  for (const section of ["methode", "acteurs", "dossiers", "analyses", "parcours", "comparer", "vulnerabilites", "themes"]) {
     eleventyConfig.addCollection(section, (api) =>
       api
         .getFilteredByGlob(`src/${section}/*.md`)
@@ -124,6 +124,22 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addFilter("sourceById", (id) => ({ id, ...sources[id] }));
   eleventyConfig.addFilter("where", (arr = [], key, val) => arr.filter((x) => x[key] === val));
+  // Dossiers thématiques qui reprennent une fiche : un dossier (par son identifiant) ou une
+  // fiche de vulnérabilité (par son domaine). Données : src/_data/thematiques.json.
+  eleventyConfig.addFilter("themesPour", (themes = [], type, slug, domaine) =>
+    themes.filter((t) => (type === "dossier" && t.affaires.includes(slug)) || (type === "vulnerabilite" && domaine && t.vulnerabilites.includes(domaine)))
+  );
+  eleventyConfig.addFilter("nbThemes", (themes = [], affaire) => themes.filter((t) => t.affaires.includes(affaire)).length);
+  // Autres thèmes qui partagent des affaires avec un thème donné, du plus proche au plus lointain.
+  eleventyConfig.addFilter("croisements", (themes = [], id) => {
+    const t = themes.find((x) => x.id === id);
+    if (!t) return [];
+    return themes
+      .filter((x) => x.id !== id)
+      .map((x) => ({ id: x.id, court: x.court, communes: x.affaires.filter((a) => t.affaires.includes(a)) }))
+      .filter((x) => x.communes.length)
+      .sort((a, b) => b.communes.length - a.communes.length || a.court.localeCompare(b.court, "fr"));
+  });
   eleventyConfig.addFilter("sortBy", (arr = [], key) => [...arr].sort((a, b) => String(a[key]).localeCompare(String(b[key]), "fr")));
 
   // ---- Prospective --------------------------------------------------------

@@ -1,12 +1,12 @@
 /* 1007 — graphe des réseaux (page /reseaux/). Chargée par la seule page qui l'utilise.
    Couleurs des nœuds : trois teintes catégorielles validées (daltonisme, contraste) pour
    un usage « toutes paires », plus deux neutres ; la forme double toujours la couleur. */
-.reseau {
+.reseau, .mini-reseau {
   --rs-etranger: #f47230; --rs-belgique: #257de0; --rs-international: #00b894;
   --rs-organisation: #8b9099; --rs-affaire: var(--encre); --rs-trait: #7c828c;
 }
 @media (prefers-color-scheme: dark) {
-  .reseau { --rs-etranger: #e76624; --rs-belgique: #338ced; --rs-international: #00a888; --rs-organisation: #8d939c; --rs-trait: #8d939c; }
+  .reseau, .mini-reseau { --rs-etranger: #e76624; --rs-belgique: #338ced; --rs-international: #00a888; --rs-organisation: #8d939c; --rs-trait: #8d939c; }
 }
 
 /* ---- Contrôles ------------------------------------------------------------ */
@@ -126,3 +126,16 @@
   .forme { stroke: CanvasText; }
   .lien__trait { stroke: CanvasText; }
 }
+
+/* ---- Sous-graphe d'un dossier thématique (statique, sans JavaScript) ---------- */
+.mini-reseau { margin: .6rem 0 0; }
+.mini-reseau__cadre { background: var(--papier); border: 1px solid var(--trait); border-radius: var(--rayon); overflow: hidden; }
+.mini-reseau__svg { display: block; width: 100%; height: auto; max-height: 70vh; }
+.mini-reseau a.noeud { cursor: pointer; }
+.mini-reseau a.noeud:hover .forme, .mini-reseau a.noeud:focus-visible .forme { stroke: var(--accent); stroke-width: 3; }
+.mini-reseau a.noeud:hover text { fill: var(--accent); }
+.mini-reseau a.noeud:focus { outline: none; }
+.mini-reseau__liste { font-size: .85rem; margin-top: .5rem; }
+.mini-reseau__liste summary { cursor: pointer; font: 600 .75rem var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--doux); }
+.mini-reseau__liste ul { padding-left: 1.1rem; }
+.mini-reseau .reseau__note { display: block; }

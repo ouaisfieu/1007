@@ -1,4 +1,5 @@
 {% extends "layouts/base.njk" %}
+{% block head %}{% if type == "theme" %}<link rel="stylesheet" href="/assets/css/reseaux.css">{% endif %}{% endblock %}
 {% block contenu %}
 {% set refs = content | sourcesCitees %}
 <article class="fiche fiche--{{ type or 'page' }}">
@@ -39,6 +40,7 @@
   <div class="fiche__corps prose">
     {{ content | safe }}
   </div>
+  {% if type == "theme" %}{% include "theme-panorama.njk" %}{% endif %}
   {% if refs.length %}
   <section class="biblio" id="sources">
     <h2>Sources citées</h2>
@@ -64,6 +66,8 @@
   {% endif %}
   {% set noeudReseau = collections.reseau.parUrl[page.url] if collections.reseau else null %}
   {% if noeudReseau %}<p class="fiche__reseau"><a href="/reseaux/#{{ noeudReseau }}">Voir les liens de cette fiche dans le graphe des réseaux →</a></p>{% endif %}
+  {% set themesLies = thematiques.themes | themesPour(type, page.fileSlug, domaine) %}
+  {% if themesLies.length %}<p class="fiche__themes">{% if type == "dossier" %}Ce dossier est repris dans{% else %}Cette faille est exploitée dans{% endif %} {% if themesLies.length > 1 %}les dossiers thématiques{% else %}le dossier thématique{% endif %} : {% for t in themesLies %}{% set tp = collections.themes | where("fileSlug", t.id) | first %}<a href="/themes/{{ t.id }}/"{% if tp %} title="{{ tp.data.title }}"{% endif %}>{{ t.court }}</a>{% if not loop.last %} · {% endif %}{% endfor %}.</p>{% endif %}
   {% if voirAussi %}
   <section class="voiraussi"><h2>Voir aussi</h2><ul>{% for l in voirAussi %}<li><a href="{{ l[1] }}">{{ l[0] }}</a></li>{% endfor %}</ul></section>
   {% endif %}
