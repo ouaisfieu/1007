@@ -9,7 +9,7 @@ chapo: "Ce qu'un service belge a le droit de faire, qui le contrôle, et ce que 
 enBref:
   - "Deux services (VSSE civile, SGRS militaire) encadrés par la loi organique du 30 novembre 1998."
   - "Les méthodes intrusives sont graduées et contrôlées depuis la loi du 4 février 2010."
-  - "Depuis 2024, l'espionnage et l'ingérence étrangère sont punissables en tout temps, plus seulement en temps de guerre."
+  - "Depuis 2024, l'espionnage et l'ingérence étrangère sont punissables en tout temps, plus seulement en temps de guerre ; le nouveau Code pénal est en vigueur depuis le 1er septembre 2026."
   - "Un diplomate espion ne peut pas être jugé dans le pays hôte : il est expulsé."
 voirAussi:
   - ["Comité R", "/acteurs/comite-r/"]
@@ -38,6 +38,8 @@ La loi de 2010 classe les {% terme "mrd", "méthodes de recueil" %} selon leur c
 
 Le Comité R exerce un contrôle juridictionnel *a posteriori* sur les méthodes spécifiques et exceptionnelles. La loi a été contestée devant la Cour constitutionnelle, qui s'est prononcée en 2011 {% src "cc-2011-145" %}.
 
+Pour mesurer l'usage réel de ces méthodes : en 2025, le Comité R a contrôlé **3 135 méthodes particulières** (2 067 spécifiques et 1 068 exceptionnelles) {% src "comiter-retro-2025" %}.
+
 {% encadre "reflexion", "Le principe de proportionnalité" %}
 Plus une méthode porte atteinte à la vie privée, plus la menace doit être grave et les autres moyens insuffisants. Ce principe de **subsidiarité** et de **proportionnalité** est la clé de lecture de tout le droit du renseignement en Europe.
 {% endencadre %}
@@ -49,6 +51,11 @@ Jusqu'à récemment, le droit pénal belge visait essentiellement l'espionnage d
 - Le 31 janvier 2024, la commission Justice de la Chambre adopte une mise à jour de la législation pénale sur l'espionnage et l'ingérence étrangère, détachée de la réforme globale du Code pénal pour entrer en vigueur plus vite : **jusqu'à 10 ans** de prison pour l'espionnage, **jusqu'à 5 ans** pour l'ingérence, davantage en cas de circonstances aggravantes {% src "rtbf-2024-01-espionnage" %}.
 - Selon la VSSE, depuis **avril 2024**, l'espionnage et l'ingérence sont punissables en vertu du Code pénal, alors qu'ils ne l'étaient auparavant que dans un contexte militaire ou de guerre ; ces dispositions protègent aussi les institutions internationales établies en Belgique {% src "vsse-ir-2024", "p. 16-17" %}.
 - Le 22 février 2024, la Chambre adopte la réforme globale du Code pénal {% src "lalibre-2024-02-code-penal" %} {% src "justice-reforme-cp" %}.
+- Initialement prévue le 8 avril 2026, l'entrée en vigueur du **nouveau Code pénal**, qui remplace celui de 1867, est reportée au **1er septembre 2026** {% src "justice-cp-2026" %}.
+
+{% encadre "reflexion", "Un effet pervers anticipé par la VSSE" %}
+Dans son rapport 2025, la VSSE estime que l'actualisation du Code pénal pourrait rendre la **couverture diplomatique** à nouveau plus attrayante pour certains services étrangers {% src "vsse-ir-2025", "p. 14" %}. Logique : si un agent non diplomate risque désormais la prison, l'immunité redevient un atout. Une loi qui ferme une porte peut en rouvrir une autre.
+{% endencadre %}
 
 {% jugement "tres-probable", "moderee", "J1" %}
 La nouvelle incrimination d'ingérence change la **nature du contre-espionnage** en Belgique : elle permet de transformer en poursuites pénales des activités qui ne relevaient jusque-là que de la surveillance et de l'expulsion, en particulier les opérations d'influence menées par des intermédiaires non diplomates. Sa portée réelle dépendra de la jurisprudence, encore inexistante sur le sujet.

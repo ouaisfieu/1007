@@ -8,8 +8,8 @@ Le site ne se contente pas de restituer : il **analyse**, à la manière d'un se
 
 | Rubrique | Contenu |
 |---|---|
-| Dossiers | 12 affaires : Justus Lipsius (2003), SWIFT, Belgacom, Assadi, enquêtes « chinoises » 2020, expulsions russes 2022, Qatargate, Creyelman, Voice of Europe, Huawei, réseau hongrois, SHAPE 2026 |
-| Analyses | Évaluation de fond « nid d'espions », note sur les modes opératoires, note réflexive sur les angles morts, guide de vigilance |
+| Dossiers | 18 affaires : Justus Lipsius (2003), SWIFT, BND (2015), Belgacom, Assadi, enquêtes « chinoises » 2020, APT31, expulsions russes 2021-2025, Qatargate, Creyelman, Voice of Europe, Huawei, Huy, réseau hongrois, drones 2025, SHAPE 2026, BelGaN |
+| Analyses | Évaluation de fond « nid d'espions », surface d'attaque en chiffres, note sur les modes opératoires, note réflexive sur les angles morts, guide de vigilance |
 | Acteurs | VSSE, SGRS, Comité R, OCAM, EU INTCEN, OTAN |
 | Cadre légal | Lois de 1991, 1998, 2010, réforme pénale 2024, Convention de Vienne |
 | Méthode | Cycle du renseignement, cotation des sources, probabilités et confiance, biais, ACH |

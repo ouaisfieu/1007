@@ -9,6 +9,7 @@ chapo: "Question posée : dans quelle mesure Bruxelles est-elle un « nid d'espi
 voirAussi:
   - ["Note : de l'espion à l'intermédiaire", "/analyses/du-diplomate-a-l-intermediaire/"]
   - ["Note : angles morts des sources ouvertes", "/analyses/angles-morts/"]
+  - ["Note : la surface d'attaque en chiffres", "/analyses/surface-d-attaque/"]
   - ["Chronologie", "/chronologie/"]
 ---
 
@@ -42,6 +43,8 @@ Le raisonnement est d'abord structurel. Pour un service étranger, Bruxelles ré
 - un écosystème de **représentants d'intérêts, consultants, think tanks et journalistes** dont l'activité normale consiste à recueillir et échanger de l'information politique ;
 - des **infrastructures critiques** à portée mondiale : SWIFT à La Hulpe ([dossier](/dossiers/swift-2006/)), opérateur de transit international ([Belgacom/BICS](/dossiers/belgacom-2013/)).
 
+Les statistiques régionales donnent un ordre de grandeur : plus de 37 000 personnes employées par les institutions de l'UE, quelque 7 700 personnels diplomatiques, des milliers de représentants d'intérêts et environ 8 000 stagiaires par an {% src "ceio-2020" %}. Voir la [note sur la surface d'attaque](/analyses/surface-d-attaque/).
+
 La VSSE elle-même se définit comme service de sécurité du « pays hôte » des institutions de l'UE et de l'OTAN {% src "vsse-ir-2024", "p. 15-16" %}.
 
 ### 2. Un chiffre à manier avec précaution
@@ -73,4 +76,4 @@ Une lecture critique est possible : l'image du « nid d'espions » sert plusieur
 
 ## Lacunes
 
-Cette évaluation ne couvre pas l'espionnage économique et scientifique (universités, entreprises technologiques), l'espionnage des diasporas, ni le cyberespionnage contre les institutions au-delà des cas cités. Ce sont les prochains chantiers du site.
+Cette évaluation couvre encore partiellement l'espionnage économique et technologique (voir [BelGaN](/dossiers/belgan-2026/)), la répression transnationale contre les diasporas, que la VSSE dit avoir constatée à plusieurs reprises en 2025 {% src "vsse-ir-2025", "p. 16" %}, et le cyberespionnage (voir [APT31](/dossiers/apt31-parlementaires-2024/)). Ce sont les prochains chantiers du site.

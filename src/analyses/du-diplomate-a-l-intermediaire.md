@@ -1,6 +1,6 @@
 ---
 title: "De l'espion à l'intermédiaire : comment opère-t-on à Bruxelles ?"
-description: "Note transversale : comparaison des modes opératoires et des modes de détection dans douze affaires publiques."
+description: "Note transversale : comparaison des modes opératoires et des modes de détection dans les affaires publiques documentées par ce site."
 reference: "1007/NOTE/2026-02"
 date: 2026-12-04
 confiance: moderee
@@ -25,9 +25,15 @@ Le tableau ci-dessous est une **construction originale** de ce site à partir de
 | [Qatargate 2022](/dossiers/qatargate-2022/) | Élus, assistants, ONG | Influence | VSSE avec services étrangers | Plus d'un an d'enquête |
 | [Creyelman 2023](/dossiers/creyelman-2023/) | Ex-élu | Influence et collecte | Fuite d'une « source de sécurité occidentale » vers la presse | ~1 an |
 | [Voice of Europe 2024](/dossiers/voice-of-europe-2024/) | Média écran, élus | Influence | Service tchèque | Mois |
+| [BND 2015](/dossiers/bnd-2015/) | SIGINT via un partenaire | Collecte télécoms | Déclarations d'un élu, documents non publiés | ~7 à 11 ans |
+| [APT31 2021](/dossiers/apt31-parlementaires-2024/) | Cyber (hameçonnage) | Surveillance d'élus critiques | Service étranger (FBI) | ~1 an pour le FBI, 3 ans pour les élus |
+| [Ambassade russe 2023](/dossiers/ambassade-russe-2025/) | Officiers sous couverture | Collecte, surveillance de la diaspora | VSSE (expulsions), révélées par la presse | ~2 ans pour la révélation |
+| [Huy 2020](/dossiers/huy-2025/) | Élu local | Renseignement sur un député | VSSE (avertissements), révélé par la presse | ~5 ans |
 | [Huawei 2025](/dossiers/huawei-2025/) | Lobbying, assistants | Influence | Enquête judiciaire (origine non publique) | ~4 ans |
 | [Hongrie 2025](/dossiers/hongrie-2025/) | Officiers sous couverture diplomatique | Collecte | Signalements internes, puis presse | 7 à 13 ans |
 | [SHAPE 2026](/dossiers/shape-2026/) | Stagiaire | Collecte (présumée) | Sécurité interne de l'organisation | ~1 an |
+| [BelGaN 2026](/dossiers/belgan-2026/) | Chercheur interne, investissement | Transfert de technologie (présumé) | Enquête judiciaire (origine non publique) | Plusieurs années |
+| [Drones 2025](/dossiers/drones-2025/) | Vecteurs aériens, auteur inconnu | Perturbation, repérage (hypothèses) | Signalements du public et des sites | Non attribué |
 
 ## Observations
 
