@@ -1,0 +1,258 @@
+{
+  "affaires": [
+    { "id": "justus-lipsius-2003", "court": "Justus Lipsius 2003" },
+    { "id": "swift-2006", "court": "SWIFT 2006" },
+    { "id": "belgacom-2013", "court": "Belgacom 2013" },
+    { "id": "bnd-2015", "court": "Câbles et BND 2015" },
+    { "id": "assadi-2018-2023", "court": "Assadi 2018" },
+    { "id": "affaires-chinoises-2020", "court": "Enquêtes chinoises 2020" },
+    { "id": "expulsions-russes-2022", "court": "Expulsions russes 2022" },
+    { "id": "ambassade-russe-2025", "court": "Ambassade de Russie" },
+    { "id": "qatargate-2022", "court": "Qatargate 2022" },
+    { "id": "creyelman-2023", "court": "Creyelman 2023" },
+    { "id": "apt31-parlementaires-2024", "court": "Élus ciblés 2024" },
+    { "id": "voice-of-europe-2024", "court": "Voice of Europe 2024" },
+    { "id": "huawei-2025", "court": "Affaire Huawei 2025" },
+    { "id": "huy-2025", "court": "Huy 2025" },
+    { "id": "hongrie-2025", "court": "Réseau hongrois" },
+    { "id": "drones-2025", "court": "Drones 2025" },
+    { "id": "shape-2026", "court": "Stagiaire du SHAPE" },
+    { "id": "belgan-2026", "court": "BelGaN 2026" },
+    {
+      "id": "grande-mosquee",
+      "court": "Grande Mosquée 2018-20",
+      "titre": "La Grande Mosquée de Bruxelles : d'une influence à l'autre (2018-2022)",
+      "periode": "Mars 2018 — septembre 2022",
+      "evenements": ["2018-03-16", "2020-12-04"],
+      "description": "L'État reprend la mosquée du Cinquantenaire, confiée depuis 1967 à une organisation financée par l'Arabie saoudite ; deux ans plus tard, la presse rapporte des soupçons d'influence marocaine, que la justice juge insuffisamment étayés."
+    },
+    {
+      "id": "kazakhgate",
+      "court": "Kazakhgate 2018",
+      "titre": "Le Kazakhgate devant la Chambre (2018)",
+      "evenements": ["2018-04-26"]
+    },
+    {
+      "id": "confucius-vub",
+      "court": "Institut Confucius 2019",
+      "titre": "La VUB ferme son Institut Confucius (2019)",
+      "evenements": ["2019-12-11"]
+    },
+    {
+      "id": "indian-chronicles",
+      "court": "Indian Chronicles 2020",
+      "titre": "« Indian Chronicles » (2020)",
+      "evenements": ["2020-12-09"]
+    },
+    {
+      "id": "pegasus-2021",
+      "court": "Pegasus 2021",
+      "titre": "Pegasus : un Premier ministre belge sur une liste de cibles (2021)",
+      "evenements": ["2021-07-21"]
+    },
+    {
+      "id": "doppelganger",
+      "court": "Doppelganger 2022",
+      "titre": "« Doppelganger » : des clones de médias européens (2022-2024)",
+      "evenements": ["2022-09"]
+    },
+    {
+      "id": "logiciels-espions-pe",
+      "court": "Logiciels espions PE 2024",
+      "titre": "Logiciels espions sur les téléphones de deux eurodéputés (2024)",
+      "evenements": ["2024-02-21"]
+    }
+  ],
+
+  "entites": [
+    { "id": "russie", "nom": "Russie", "type": "etat" },
+    { "id": "svr", "nom": "SVR", "type": "service", "description": "Service de renseignement extérieur de la Fédération de Russie." },
+    { "id": "gru", "nom": "GRU", "type": "service", "description": "Renseignement militaire russe." },
+    { "id": "fsb", "nom": "FSB", "type": "service", "description": "Service fédéral de sécurité de la Fédération de Russie." },
+    { "id": "chine", "nom": "Chine", "type": "etat" },
+    { "id": "mss", "nom": "MSS", "type": "service", "description": "Ministère de la Sécurité d'État de la République populaire de Chine, chargé du renseignement civil." },
+    { "id": "apt31", "nom": "APT31", "type": "service", "description": "Groupe de cyberespionnage que plusieurs gouvernements et médias présentent comme lié au MSS chinois." },
+    { "id": "iran", "nom": "Iran", "type": "etat" },
+    { "id": "qatar", "nom": "Qatar", "type": "etat" },
+    { "id": "maroc", "nom": "Maroc", "type": "etat" },
+    { "id": "arabie-saoudite", "nom": "Arabie saoudite", "type": "etat" },
+    { "id": "hongrie", "nom": "Hongrie", "type": "etat" },
+    { "id": "ih", "nom": "IH", "type": "service", "description": "Office d'information (Információs Hivatal), service de renseignement extérieur hongrois." },
+    { "id": "inde", "nom": "Inde", "type": "etat" },
+    { "id": "etats-unis", "nom": "États-Unis", "type": "etat" },
+    { "id": "nsa", "nom": "NSA", "type": "service", "description": "Agence nationale de sécurité des États-Unis, chargée du renseignement d'origine électromagnétique." },
+    { "id": "fbi", "nom": "FBI", "type": "service", "description": "Police fédérale américaine, également chargée du contre-espionnage." },
+    { "id": "tresor-us", "nom": "Trésor américain", "type": "service", "description": "Département du Trésor des États-Unis : traque du financement du terrorisme, sanctions économiques." },
+    { "id": "royaume-uni", "nom": "Royaume-Uni", "type": "etat" },
+    { "id": "gchq", "nom": "GCHQ", "type": "service", "description": "Service britannique de renseignement d'origine électromagnétique." },
+    { "id": "allemagne", "nom": "Allemagne", "type": "etat" },
+    { "id": "bnd", "nom": "BND", "type": "service", "description": "Service fédéral de renseignement extérieur allemand." },
+    { "id": "france", "nom": "France", "type": "etat" },
+    { "id": "espagne", "nom": "Espagne", "type": "etat" },
+    { "id": "italie", "nom": "Italie", "type": "etat" },
+    { "id": "autriche", "nom": "Autriche", "type": "etat" },
+    { "id": "tchequie", "nom": "Tchéquie", "type": "etat" },
+    { "id": "oman", "nom": "Oman", "type": "etat" },
+
+    { "id": "vsse", "nom": "VSSE", "type": "belgique" },
+    { "id": "sgrs", "nom": "SGRS", "type": "belgique" },
+    { "id": "comite-r", "nom": "Comité R", "type": "belgique" },
+    { "id": "ocam", "nom": "OCAM", "type": "belgique" },
+    { "id": "parquet-federal", "nom": "Parquet fédéral", "type": "belgique", "description": "Parquet compétent sur tout le territoire belge, notamment pour l'espionnage, l'ingérence, le terrorisme et la criminalité organisée." },
+    { "id": "justice-belge", "nom": "Justice belge", "type": "belgique", "description": "Parquets (hors parquet fédéral) et cours et tribunaux belges." },
+    { "id": "gouvernement-federal", "nom": "Gouvernement fédéral", "type": "belgique", "description": "Exécutif fédéral belge : Premier ministre, Affaires étrangères, Justice." },
+    { "id": "chambre", "nom": "Chambre", "type": "belgique", "description": "Chambre des représentants, assemblée fédérale belge." },
+
+    { "id": "parlement-europeen", "nom": "Parlement européen", "type": "international", "description": "Assemblée de l'Union européenne, siégeant notamment à Bruxelles." },
+    { "id": "commission", "nom": "Commission européenne", "type": "international", "description": "Exécutif de l'Union européenne, établi à Bruxelles." },
+    { "id": "conseil-ue", "nom": "Conseil de l'UE", "type": "international", "description": "Institution réunissant les gouvernements des États membres, établie à Bruxelles." },
+    { "id": "apd-europeennes", "nom": "Autorités de protection des données", "type": "international", "description": "Les autorités nationales de protection des données réunies au niveau de l'Union (groupe dit « de l'article 29 » en 2006)." },
+    { "id": "otan", "nom": "OTAN", "type": "international" },
+    { "id": "shape", "nom": "SHAPE", "type": "international", "description": "Grand quartier général des puissances alliées en Europe, commandement militaire stratégique de l'OTAN à Casteau (Mons)." },
+
+    { "id": "belgacom", "nom": "Belgacom / Proximus", "type": "organisation", "description": "Opérateur historique belge de télécommunications, devenu Proximus." },
+    { "id": "huawei", "nom": "Huawei", "type": "organisation", "description": "Groupe chinois de télécommunications, qui dispose d'un siège à Bruxelles." },
+    { "id": "umicore", "nom": "Umicore", "type": "organisation", "description": "Groupe belge producteur de matériaux pour l'industrie de haute technologie." },
+    { "id": "nso", "nom": "NSO Group", "type": "organisation", "description": "Éditeur israélien du logiciel espion Pegasus, vendu à des États." },
+    { "id": "eu-disinfolab", "nom": "EU DisinfoLab", "type": "organisation", "description": "ONG bruxelloise spécialisée dans la détection des opérations de désinformation." },
+    { "id": "vub", "nom": "VUB", "type": "organisation", "description": "Vrije Universiteit Brussel, université néerlandophone de Bruxelles." }
+  ],
+
+  "liens": [
+    { "de": "conseil-ue", "vers": "justus-lipsius-2003", "relation": "cible", "statut": "etabli", "texte": "Des dispositifs d'écoute sont découverts sur des lignes de son siège en février 2003 ; le Conseil autorise une plainte contre X.", "sources": ["statewatch-2003-bugs", "irishtimes-2003-bugs"] },
+    { "de": "france", "vers": "justus-lipsius-2003", "relation": "cible", "statut": "etabli", "texte": "Sa délégation fait partie des six dont les lignes étaient sur écoute.", "sources": ["statewatch-2003-bugs", "irishtimes-2003-bugs"] },
+    { "de": "allemagne", "vers": "justus-lipsius-2003", "relation": "cible", "statut": "etabli", "texte": "Sa délégation fait partie des six dont les lignes étaient sur écoute.", "sources": ["statewatch-2003-bugs", "irishtimes-2003-bugs"] },
+    { "de": "royaume-uni", "vers": "justus-lipsius-2003", "relation": "cible", "statut": "etabli", "texte": "Sa délégation fait partie des six dont les lignes étaient sur écoute.", "sources": ["statewatch-2003-bugs", "irishtimes-2003-bugs"] },
+    { "de": "espagne", "vers": "justus-lipsius-2003", "relation": "cible", "statut": "etabli", "texte": "Sa délégation fait partie des six dont les lignes étaient sur écoute.", "sources": ["statewatch-2003-bugs", "irishtimes-2003-bugs"] },
+    { "de": "italie", "vers": "justus-lipsius-2003", "relation": "cible", "statut": "etabli", "texte": "Sa délégation fait partie des six dont les lignes étaient sur écoute.", "sources": ["statewatch-2003-bugs", "irishtimes-2003-bugs"] },
+    { "de": "autriche", "vers": "justus-lipsius-2003", "relation": "cible", "statut": "etabli", "texte": "Sa délégation fait partie des six dont les lignes étaient sur écoute.", "sources": ["statewatch-2003-bugs", "irishtimes-2003-bugs"] },
+    { "de": "justice-belge", "vers": "justus-lipsius-2003", "relation": "enquete", "statut": "etabli", "texte": "Plainte contre X déposée auprès du procureur général près la cour d'appel de Bruxelles (écoute illégale, article 314bis du Code pénal). Aucun auteur n'a été publiquement désigné.", "sources": ["statewatch-2003-bugs"] },
+
+    { "de": "tresor-us", "vers": "swift-2006", "relation": "mis-en-cause", "statut": "etabli", "texte": "Accède depuis l'après-11 septembre, par injonctions administratives, à une partie des messages financiers de SWIFT dans le cadre de son programme de traque du financement du terrorisme (TFTP). SWIFT insiste sur le caractère encadré et limité de ces transferts.", "sources": ["pi-swift", "swift-press-2006", "jurist-2006-swift"] },
+    { "de": "apd-europeennes", "vers": "swift-2006", "relation": "enquete", "statut": "etabli", "texte": "Concluent en novembre 2006 que SWIFT a enfreint la législation européenne de protection des données.", "sources": ["jurist-2006-swift"] },
+
+    { "de": "gchq", "vers": "belgacom-2013", "relation": "mis-en-cause", "statut": "attribue-presse", "texte": "Les documents Snowden publiés en septembre 2013 attribuent l'intrusion (« Operation Socialist ») au service britannique. Aucune poursuite ni attribution officielle n'a suivi.", "sources": ["lalibre-2013-belgacom", "intercept-2018-belgacom", "wiki-op-socialist"] },
+    { "de": "belgacom", "vers": "belgacom-2013", "relation": "cible", "statut": "etabli", "texte": "L'opérateur découvre en juin 2013 que ses réseaux ont été piratés et porte plainte en juillet ; il remplace des milliers d'ordinateurs.", "sources": ["intercept-2018-belgacom"] },
+    { "de": "parquet-federal", "vers": "belgacom-2013", "relation": "enquete", "statut": "etabli", "texte": "Enquête ouverte après la plainte de Belgacom en juillet 2013.", "sources": ["intercept-2018-belgacom"] },
+
+    { "de": "bnd", "vers": "bnd-2015", "relation": "mis-en-cause", "statut": "allegation", "texte": "Un élu autrichien affirme en 2015, sur la base de documents non publiés, que le service allemand a intercepté quinze câbles optiques entrant et sortant de Belgique. Aucune conclusion publique n'a été rapportée.", "sources": ["dh-2015-bnd"] },
+    { "de": "nsa", "vers": "bnd-2015", "relation": "mis-en-cause", "statut": "allegation", "texte": "Désignée comme bénéficiaire des interceptions alléguées, transmises à une station d'écoute américaine en Bavière.", "sources": ["dh-2015-bnd"] },
+    { "de": "belgacom", "vers": "bnd-2015", "relation": "cible", "statut": "allegation", "texte": "Les câbles visés seraient notamment exploités par Belgacom. Proximus déclare n'avoir connaissance d'aucun indice d'espionnage.", "sources": ["dh-2015-bnd"] },
+    { "de": "parquet-federal", "vers": "bnd-2015", "relation": "enquete", "statut": "etabli", "texte": "Confirme début juin 2015 avoir ouvert une enquête sur les pratiques du BND.", "sources": ["bt-2015-bnd"] },
+
+    { "de": "iran", "vers": "assadi-2018-2023", "relation": "mis-en-cause", "statut": "juge", "texte": "Un diplomate iranien en poste à Vienne est condamné à vingt ans de prison pour le projet d'attentat contre un rassemblement d'opposants iraniens, une première pour un diplomate en exercice dans l'UE.", "sources": ["aljazeera-2021-assadi"] },
+    { "de": "justice-belge", "vers": "assadi-2018-2023", "relation": "enquete", "statut": "juge", "texte": "Le tribunal d'Anvers prononce la condamnation le 4 février 2021.", "sources": ["aljazeera-2021-assadi"] },
+    { "de": "gouvernement-federal", "vers": "assadi-2018-2023", "relation": "implique", "statut": "etabli", "texte": "Les autorités belges déjouent le projet en 2018 ; en mai 2023, la Belgique libère le diplomate condamné en échange d'un humanitaire belge détenu en Iran.", "sources": ["aljazeera-2021-assadi", "ap-2023-swap"] },
+    { "de": "france", "vers": "assadi-2018-2023", "relation": "detecte", "statut": "etabli", "texte": "Le projet visait un rassemblement à Villepinte ; les autorités françaises participent à le déjouer.", "sources": ["aljazeera-2021-assadi"] },
+    { "de": "allemagne", "vers": "assadi-2018-2023", "relation": "detecte", "statut": "etabli", "texte": "Le diplomate est arrêté en Allemagne, hors du pays où il bénéficiait de l'immunité.", "sources": ["aljazeera-2021-assadi"] },
+    { "de": "oman", "vers": "assadi-2018-2023", "relation": "mediation", "statut": "etabli", "texte": "Médiation de l'échange de prisonniers de mai 2023.", "sources": ["ap-2023-swap"] },
+
+    { "de": "chine", "vers": "affaires-chinoises-2020", "relation": "mis-en-cause", "statut": "classe", "texte": "Deux enquêtes de 2020 pour renseignement présumé au profit de la Chine : l'une, allemande, visant un ancien haut fonctionnaire européen, est classée ; l'autre, rapportée par la presse, vise un directeur de think tank. Aucune condamnation.", "sources": ["euobs-2020-sabathil", "ansa-2020-sabathil", "bt-2020-cameron"], "position": { "texte": "Le directeur de think tank qualifie les allégations de « sans fondement ».", "sources": ["bt-2020-cameron"] } },
+    { "de": "allemagne", "vers": "affaires-chinoises-2020", "relation": "enquete", "statut": "etabli", "texte": "Le parquet fédéral allemand mène l'enquête visant l'ancien fonctionnaire européen, puis y met fin le 24 novembre 2020.", "sources": ["euobs-2020-sabathil", "ansa-2020-sabathil"] },
+
+    { "de": "russie", "vers": "expulsions-russes-2022", "relation": "mis-en-cause", "statut": "etabli", "texte": "Vingt et un diplomates russes déclarés persona non grata pour espionnage et menace pour la sécurité, en même temps que d'autres expulsions en Europe.", "sources": ["belga-2022-expulsions", "lalibre-2022-expulsions"] },
+    { "de": "gouvernement-federal", "vers": "expulsions-russes-2022", "relation": "riposte", "statut": "etabli", "texte": "Décide les expulsions du 29 mars 2022, en concertation avec des partenaires européens.", "sources": ["belga-2022-expulsions", "lalibre-2022-expulsions"] },
+    { "de": "vsse", "vers": "expulsions-russes-2022", "relation": "detecte", "statut": "etabli", "texte": "Indique que des officiers russes sous couverture diplomatique ont dû quitter l'ambassade, la mission auprès de l'UE et le consulat d'Anvers.", "sources": [["vsse-ir-2024", "p. 8"]] },
+
+    { "de": "russie", "vers": "ambassade-russe-2025", "relation": "mis-en-cause", "statut": "attribue-presse", "texte": "L'OTAN présente en 2021 huit membres de la mission russe comme des officiers de renseignement non déclarés ; un consortium de presse décrit en 2025 l'ambassade comme un poste de renseignement et révèle vingt expulsions confidentielles en 2023.", "sources": ["euronews-2021-otan", "bt-2025-russes", "ei-2025-ambassade"], "position": { "texte": "Un responsable parlementaire russe qualifie les accusations de l'OTAN d'infondées.", "sources": ["euronews-2021-otan"] } },
+    { "de": "svr", "vers": "ambassade-russe-2025", "relation": "mis-en-cause", "statut": "attribue-presse", "texte": "Onze des vingt Russes expulsés en 2023 y seraient rattachés, selon le consortium de presse qui dit avoir fait confirmer la liste par trois sources de services occidentaux.", "sources": ["bt-2025-russes"] },
+    { "de": "gru", "vers": "ambassade-russe-2025", "relation": "mis-en-cause", "statut": "attribue-presse", "texte": "Sept des vingt Russes expulsés en 2023 y seraient rattachés, selon le consortium de presse.", "sources": ["bt-2025-russes"] },
+    { "de": "fsb", "vers": "ambassade-russe-2025", "relation": "mis-en-cause", "statut": "attribue-presse", "texte": "Deux des vingt Russes expulsés en 2023 y seraient rattachés ; des officiers du FSB auraient surveillé la diaspora russe en Belgique.", "sources": ["bt-2025-russes", "ei-2025-ambassade"] },
+    { "de": "otan", "vers": "ambassade-russe-2025", "relation": "riposte", "statut": "etabli", "texte": "Retire en octobre 2021 l'accréditation de huit membres de la mission russe et réduit de 20 à 10 les postes accrédités.", "sources": ["euronews-2021-otan"] },
+    { "de": "gouvernement-federal", "vers": "ambassade-russe-2025", "relation": "riposte", "statut": "attribue-presse", "texte": "Aurait expulsé vingt Russes en 2023 sans annonce publique, selon un consortium de presse ; la VSSE n'a pas commenté.", "sources": ["bt-2025-russes"] },
+    { "de": "vsse", "vers": "ambassade-russe-2025", "relation": "detecte", "statut": "etabli", "texte": "Estime que l'expulsion de dizaines d'officiers sous couverture « a permis de réduire sensiblement la menace d'espionnage russe » depuis 2022.", "sources": [["vsse-ir-2025", "p. 10"]] },
+    { "de": "umicore", "vers": "ambassade-russe-2025", "relation": "cible", "statut": "attribue-presse", "texte": "Des employés du groupe auraient été ciblés, selon l'enquête de presse.", "sources": ["ei-2025-ambassade"] },
+
+    { "de": "qatar", "vers": "qatargate-2022", "relation": "mis-en-cause", "statut": "instruction", "texte": "Des membres et anciens membres du Parlement européen et des assistants sont soupçonnés d'avoir été rémunérés pour influencer ses décisions en faveur du Qatar. Pas de procès à ce jour.", "sources": ["reuters-2022-qatar", "lalibre-2022-qatar-cash", "rtbf-2023-qatargate-un-an"], "position": { "texte": "Le Qatar conteste toute implication.", "sources": ["reuters-2022-qatar", "euronews-2025-kaili"] } },
+    { "de": "maroc", "vers": "qatargate-2022", "relation": "mis-en-cause", "statut": "instruction", "texte": "La piste marocaine apparaît dans les jours suivant les perquisitions ; selon la presse, le rapport de la Sûreté qui a déclenché l'enquête évoque un réseau travaillant pour le compte du Maroc et du Qatar.", "sources": ["rtbf-2023-qatargate-un-an", "euronews-2025-kaili"], "position": { "texte": "Le Maroc conteste toute implication.", "sources": ["rtbf-2023-qatargate-un-an", "euronews-2025-kaili"] } },
+    { "de": "parlement-europeen", "vers": "qatargate-2022", "relation": "cible", "statut": "instruction", "texte": "Institution dont les décisions auraient été visées ; perquisitions et arrestations à partir du 9 décembre 2022, 1,5 million d'euros en liquide saisis.", "sources": ["lalibre-2022-qatar-cash", "reuters-2022-qatar"] },
+    { "de": "vsse", "vers": "qatargate-2022", "relation": "detecte", "statut": "etabli", "texte": "Selon le ministère de la Justice, la Sûreté de l'État travaillait sur le dossier depuis plus d'un an avec des services étrangers.", "sources": ["reuters-2022-qatar", "rtbf-2023-qatargate-un-an"] },
+    { "de": "parquet-federal", "vers": "qatargate-2022", "relation": "enquete", "statut": "etabli", "texte": "Enquête pour corruption, blanchiment et organisation criminelle ; la défense conteste la régularité des méthodes.", "sources": ["lalibre-2022-qatar-cash", "euronews-2025-kaili"] },
+
+    { "de": "mss", "vers": "creyelman-2023", "relation": "mis-en-cause", "statut": "attribue-presse", "texte": "Un ancien parlementaire flamand aurait agi de 2019 à 2022 comme informateur et relais d'influence d'un officier présenté comme appartenant au ministère chinois de la Sécurité d'État, selon une enquête de presse fondée sur des messages transmis par une source de sécurité occidentale.", "sources": ["rtbf-2023-creyelman", "vrt-2023-creyelman"], "position": { "texte": "L'ancien élu n'a pas répondu aux médias ; la Sûreté de l'État n'a pas commenté.", "sources": ["rtbf-2023-creyelman"] } },
+    { "de": "parlement-europeen", "vers": "creyelman-2023", "relation": "cible", "statut": "attribue-presse", "texte": "Les tâches rapportées incluent des pressions pour amener des eurodéputés à reprendre certains messages.", "sources": ["rtbf-2023-creyelman"] },
+
+    { "de": "apt31", "vers": "apt31-parlementaires-2024", "relation": "mis-en-cause", "statut": "attribue-presse", "texte": "Deux députés fédéraux belges sont ciblés en 2021 par ce groupe. La Belgique n'a pas formellement attribué l'attaque ; les élus le demandent.", "sources": ["belga-2024-apt31", "dh-2024-apt31"] },
+    { "de": "chambre", "vers": "apt31-parlementaires-2024", "relation": "cible", "statut": "attribue-presse", "texte": "Deux députés fédéraux, membres de l'Alliance interparlementaire sur la Chine, apprennent en 2024 qu'ils ont été ciblés en 2021.", "sources": ["belga-2024-apt31", "dh-2024-apt31"] },
+    { "de": "parlement-europeen", "vers": "apt31-parlementaires-2024", "relation": "cible", "statut": "attribue-presse", "texte": "Deux eurodéputés belges figurent parmi les élus visés par une vaste campagne d'hameçonnage.", "sources": ["belga-2024-apt31", "dh-2024-apt31"] },
+    { "de": "fbi", "vers": "apt31-parlementaires-2024", "relation": "detecte", "statut": "etabli", "texte": "Son enquête de 2022 met au jour le ciblage et est transmise aux autorités belges.", "sources": ["belga-2024-apt31"] },
+
+    { "de": "russie", "vers": "voice-of-europe-2024", "relation": "mis-en-cause", "statut": "instruction", "texte": "Les autorités tchèques exposent une opération d'influence russe ; le Premier ministre belge déclare que le renseignement belge a confirmé un « réseau d'ingérence pro-russe ». L'enquête belge est en cours.", "sources": ["euronews-2024-03-voe", "euronews-2024-04-voe", ["vsse-ir-2024", "p. 15"]] },
+    { "de": "tchequie", "vers": "voice-of-europe-2024", "relation": "riposte", "statut": "etabli", "texte": "Rend publique l'opération fin mars 2024 et sanctionne le média et deux personnes.", "sources": ["euronews-2024-03-voe", "euronews-2024-04-voe"] },
+    { "de": "parlement-europeen", "vers": "voice-of-europe-2024", "relation": "cible", "statut": "instruction", "texte": "Des eurodéputés auraient été rémunérés par l'intermédiaire du site ; un élu associé au média affirme qu'aucune allégation précise ne dit qu'il a été payé.", "sources": ["euronews-2024-03-voe", ["vsse-ir-2024", "p. 15"]] },
+    { "de": "vsse", "vers": "voice-of-europe-2024", "relation": "detecte", "statut": "etabli", "texte": "Mentionne dans son rapport public une enquête sur un réseau pro-russe actif autour du Parlement européen.", "sources": [["vsse-ir-2024", "p. 15"], "euronews-2024-04-voe"] },
+    { "de": "parquet-federal", "vers": "voice-of-europe-2024", "relation": "enquete", "statut": "etabli", "texte": "Ouvre une enquête le 12 avril 2024 sur la base de la nouvelle incrimination d'ingérence.", "sources": ["euronews-2024-04-voe"] },
+    { "de": "gouvernement-federal", "vers": "voice-of-europe-2024", "relation": "riposte", "statut": "etabli", "texte": "Le Premier ministre déclare que l'ingérence a eu lieu en Belgique et demande une réunion urgente d'Eurojust.", "sources": ["euronews-2024-04-voe"] },
+
+    { "de": "huawei", "vers": "huawei-2025", "relation": "mis-en-cause", "statut": "instruction", "texte": "Corruption présumée au Parlement européen depuis 2021 au profit de l'entreprise ; quatre personnes inculpées de corruption active et d'organisation criminelle, une cinquième de blanchiment. Personne n'a été jugé.", "sources": ["euronews-2025-03-huawei", "euronews-2025-03-huawei-charges"], "position": { "texte": "Huawei dit prendre les allégations au sérieux et vouloir communiquer « en urgence » avec les enquêteurs.", "sources": ["euronews-2025-03-huawei-charges"] } },
+    { "de": "parlement-europeen", "vers": "huawei-2025", "relation": "cible", "statut": "instruction", "texte": "Deux bureaux perquisitionnés en mars 2025 ; le Parlement interdit l'accès à ses locaux aux représentants de Huawei et, en juin 2026, ne lève l'immunité que d'un des élus visés par les demandes de la justice belge.", "sources": ["euronews-2025-03-huawei", "tnw-2026-huawei", "eunews-2026-huawei"] },
+    { "de": "parquet-federal", "vers": "huawei-2025", "relation": "enquete", "statut": "etabli", "texte": "Perquisitions à 21 adresses le 13 mars 2025, inculpations le 18 mars, demandes de levée d'immunité.", "sources": ["euronews-2025-03-huawei", "euronews-2025-03-huawei-charges", "tnw-2026-huawei"] },
+
+    { "de": "chine", "vers": "huy-2025", "relation": "mis-en-cause", "statut": "allegation", "texte": "Un ancien bourgmestre faisant fonction aurait accepté de transmettre à un contact chinois des informations sur un député fédéral, selon l'enquête « China Targets ». Aucune poursuite.", "sources": ["lavenir-2025-huy", "bt-2025-huy"], "position": { "texte": "L'ancien élu affirme n'avoir « jamais eu de rapports compromettants avec la Chine ».", "sources": ["lavenir-2025-huy"] } },
+    { "de": "chambre", "vers": "huy-2025", "relation": "cible", "statut": "allegation", "texte": "Un député fédéral engagé pour la cause ouïghoure aurait été la cible de cette collecte d'informations.", "sources": ["lavenir-2025-huy"] },
+    { "de": "vsse", "vers": "huy-2025", "relation": "detecte", "statut": "attribue-presse", "texte": "Aurait averti l'élu à deux reprises et prévenu le président de son parti et le député visé ; faute d'infraction établie, rien n'a été transmis au parquet.", "sources": ["lavenir-2025-huy"] },
+
+    { "de": "ih", "vers": "hongrie-2025", "relation": "mis-en-cause", "statut": "attribue-presse", "texte": "Des agents se faisant passer pour des diplomates de la représentation permanente hongroise auraient tenté, de 2012 à 2018, de recruter des Hongrois travaillant à la Commission, selon un consortium de médias.", "sources": ["direkt36-2025-hongrie", "euronews-2025-10-hongrie"] },
+    { "de": "commission", "vers": "hongrie-2025", "relation": "cible", "statut": "attribue-presse", "texte": "Des fonctionnaires de la Commission auraient été approchés ; elle crée un groupe interne pour examiner les allégations.", "sources": ["euronews-2025-10-hongrie", "direkt36-2025-hongrie"] },
+
+    { "de": "sgrs", "vers": "drones-2025", "relation": "detecte", "statut": "etabli", "texte": "Décrit des opérations planifiées et coordonnées, mais « aucun élément matériel » ne confirme l'hypothèse russe. Aucun auteur n'est désigné.", "sources": [["sgrs-ra-2025", "p. 8-9"]] },
+    { "de": "vsse", "vers": "drones-2025", "relation": "detecte", "statut": "etabli", "texte": "Relève une forte hausse des signalements, dont beaucoup de faux positifs ; ses investigations se poursuivent.", "sources": [["vsse-ir-2025", "p. 9"]] },
+
+    { "de": "shape", "vers": "shape-2026", "relation": "detecte", "statut": "etabli", "texte": "Sa sécurité signale au SGRS une stagiaire de son service informatique, soupçonnée d'espionnage. L'OTAN ne constate aucun impact opérationnel.", "sources": ["lalibre-2026-shape"] },
+    { "de": "sgrs", "vers": "shape-2026", "relation": "enquete", "statut": "etabli", "texte": "Reçoit le signalement du SHAPE avant la saisine du parquet fédéral.", "sources": ["lalibre-2026-shape"] },
+    { "de": "parquet-federal", "vers": "shape-2026", "relation": "enquete", "statut": "etabli", "texte": "Annonce le 25 juillet 2026 un mandat d'arrêt pour « espionnage au profit d'un pays tiers » ; la personne est présumée innocente.", "sources": ["lalibre-2026-shape"] },
+    { "de": "chine", "vers": "shape-2026", "relation": "mis-en-cause", "statut": "allegation", "texte": "Deux sources anonymes citées par Reuters évoquent la Chine ; le parquet fédéral ne le confirme pas.", "sources": ["lalibre-2026-shape"] },
+
+    { "de": "chine", "vers": "belgan-2026", "relation": "mis-en-cause", "statut": "instruction", "texte": "Enquête décrite par la presse comme « liée à la Chine » : le suspect administrait aussi une entreprise chinoise concurrente, financée par un fonds chinois, et a été arrêté en partance pour Pékin. Aucun organe de l'État chinois n'est désigné.", "sources": ["euronews-2026-belgan"], "position": { "texte": "Le suspect conteste les faits ; un second suspect est recherché.", "sources": ["euronews-2026-belgan"] } },
+    { "de": "parquet-federal", "vers": "belgan-2026", "relation": "enquete", "statut": "etabli", "texte": "Enquête pour espionnage, organisation criminelle, abus de biens sociaux et divulgation de secrets d'affaires ; évoque un possible « transfert illicite à l'étranger de propriété intellectuelle ».", "sources": ["euronews-2026-belgan"] },
+
+    { "de": "arabie-saoudite", "vers": "grande-mosquee", "relation": "mis-en-cause", "statut": "etabli", "texte": "La mosquée était confiée à la Ligue islamique mondiale, financée par l'Arabie saoudite ; la commission d'enquête sur les attentats voulait mettre fin à l'ingérence d'États étrangers dans l'islam prêché en Belgique.", "sources": ["rtbf-2018-grande-mosquee"] },
+    { "de": "maroc", "vers": "grande-mosquee", "relation": "mis-en-cause", "statut": "allegation", "texte": "Selon la presse, des éléments de la Sûreté indiquent que l'influence marocaine aurait remplacé l'influence saoudienne. Allégations non confirmées publiquement.", "sources": ["vrt-2020-grande-mosquee"], "position": { "texte": "Les intéressés contestent ; le président évincé de l'Exécutif des musulmans a nié toute collaboration avec un service étranger.", "sources": ["vrt-2020-grande-mosquee", "lalibre-2022-emb"] } },
+    { "de": "gouvernement-federal", "vers": "grande-mosquee", "relation": "riposte", "statut": "etabli", "texte": "Rompt en mars 2018 la convention de 1967 ; en 2020, le ministre de la Justice rend un avis négatif sur la reconnaissance de la mosquée.", "sources": ["rtbf-2018-grande-mosquee", "vrt-2020-grande-mosquee"] },
+    { "de": "vsse", "vers": "grande-mosquee", "relation": "detecte", "statut": "attribue-presse", "texte": "Ses notes fondent, selon la presse, les décisions de 2018 et de 2020.", "sources": ["rtbf-2018-grande-mosquee", "vrt-2020-grande-mosquee"] },
+    { "de": "justice-belge", "vers": "grande-mosquee", "relation": "enquete", "statut": "juge", "texte": "En 2022, le tribunal de première instance juge l'éviction du président de l'Exécutif des musulmans disproportionnée, la note de la Sûreté n'étant pas assez détaillée pour établir les faits ; l'État fait appel.", "sources": ["lalibre-2022-emb"] },
+
+    { "de": "france", "vers": "kazakhgate", "relation": "mis-en-cause", "statut": "etabli", "texte": "La commission d'enquête de la Chambre critique une intervention française dans des procédures judiciaires belges visant un homme d'affaires proche du pouvoir kazakh.", "sources": ["bt-2018-kazakhgate"] },
+    { "de": "chambre", "vers": "kazakhgate", "relation": "enquete", "statut": "etabli", "texte": "Adopte en avril 2018 les conclusions de sa commission d'enquête, qui relève aussi des manquements déontologiques.", "sources": ["bt-2018-kazakhgate"] },
+
+    { "de": "chine", "vers": "confucius-vub", "relation": "implique", "statut": "etabli", "texte": "Finance l'institut installé sur le campus depuis 2006 ; selon la Sûreté, son directeur aurait mis son réseau au service du renseignement chinois.", "sources": ["bt-2019-vub-confucius"] },
+    { "de": "vsse", "vers": "confucius-vub", "relation": "riposte", "statut": "etabli", "texte": "Interdit d'entrée sur le territoire le directeur de l'institut en octobre 2019 ; ses avertissements antérieurs auraient été ignorés par l'université.", "sources": ["bt-2019-vub-confucius"] },
+    { "de": "vub", "vers": "confucius-vub", "relation": "riposte", "statut": "etabli", "texte": "Annonce en décembre 2019 la fin de la coopération à l'échéance du contrat, en juin 2020.", "sources": ["bt-2019-vub-confucius"] },
+
+    { "de": "inde", "vers": "indian-chronicles", "relation": "mis-en-cause", "statut": "allegation", "texte": "Une opération de quinze ans au service d'intérêts indiens, selon EU DisinfoLab : ONG disparues ressuscitées, faux médias, usurpation de noms.", "sources": ["disinfolab-2020-indian"], "position": { "texte": "Le rapport publie le droit de réponse des organisations mises en cause.", "sources": ["disinfolab-2020-indian"] } },
+    { "de": "eu-disinfolab", "vers": "indian-chronicles", "relation": "revele", "statut": "etabli", "texte": "Publie l'enquête en décembre 2020.", "sources": ["disinfolab-2020-indian"] },
+    { "de": "parlement-europeen", "vers": "indian-chronicles", "relation": "cible", "statut": "allegation", "texte": "Onze eurodéputés auraient signé des tribunes dans un média fictif ; le nom d'un ancien président du Parlement aurait été usurpé.", "sources": ["disinfolab-2020-indian"] },
+
+    { "de": "maroc", "vers": "pegasus-2021", "relation": "mis-en-cause", "statut": "allegation", "texte": "Aurait probablement sélectionné le numéro du Premier ministre belge de l'époque comme cible potentielle, selon le consortium Pegasus Project. La présence sur la liste ne prouve pas une infection.", "sources": ["bt-2021-pegasus"], "position": { "texte": "Le Maroc dément.", "sources": ["bt-2021-pegasus"] } },
+    { "de": "nso", "vers": "pegasus-2021", "relation": "vecteur", "statut": "allegation", "texte": "Éditeur du logiciel espion Pegasus ; la liste de cibles potentielles est attribuée à des États clients.", "sources": ["bt-2021-pegasus"] },
+    { "de": "gouvernement-federal", "vers": "pegasus-2021", "relation": "cible", "statut": "allegation", "texte": "Le numéro du Premier ministre de l'époque figure sur une liste de cibles potentielles.", "sources": ["bt-2021-pegasus"] },
+
+    { "de": "russie", "vers": "doppelganger", "relation": "mis-en-cause", "statut": "etabli", "texte": "Opération attribuée à deux sociétés russes par Meta, confirmée par l'agence française VIGINUM, puis sanctionnée par l'UE et les États-Unis.", "sources": ["disinfolab-doppelganger"] },
+    { "de": "eu-disinfolab", "vers": "doppelganger", "relation": "revele", "statut": "etabli", "texte": "Expose en septembre 2022 le clonage de sites de grands médias européens.", "sources": ["disinfolab-doppelganger"] },
+    { "de": "france", "vers": "doppelganger", "relation": "detecte", "statut": "etabli", "texte": "L'agence VIGINUM confirme l'opération en juin 2023.", "sources": ["disinfolab-doppelganger"] },
+    { "de": "conseil-ue", "vers": "doppelganger", "relation": "riposte", "statut": "etabli", "texte": "Sanctions de l'Union européenne en juillet 2023.", "sources": ["disinfolab-doppelganger"] },
+    { "de": "tresor-us", "vers": "doppelganger", "relation": "riposte", "statut": "etabli", "texte": "Sanctions du Trésor américain en mars 2024.", "sources": ["disinfolab-doppelganger"] },
+
+    { "de": "parlement-europeen", "vers": "logiciels-espions-pe", "relation": "cible", "statut": "etabli", "texte": "Des logiciels espions sont trouvés sur les téléphones de deux membres de sa sous-commission sécurité et défense. Auteur non identifié.", "sources": ["bt-2024-sede"] },
+
+    { "de": "svr", "vers": "russie", "relation": "tutelle", "statut": "etabli", "texte": "Service de renseignement extérieur russe.", "sources": ["bt-2025-russes"] },
+    { "de": "gru", "vers": "russie", "relation": "tutelle", "statut": "etabli", "texte": "Renseignement militaire russe.", "sources": ["bt-2025-russes"] },
+    { "de": "fsb", "vers": "russie", "relation": "tutelle", "statut": "etabli", "texte": "Service de sécurité russe.", "sources": ["bt-2025-russes"] },
+    { "de": "mss", "vers": "chine", "relation": "tutelle", "statut": "etabli", "texte": "Ministère chinois de la Sécurité d'État.", "sources": ["rtbf-2023-creyelman"] },
+    { "de": "apt31", "vers": "mss", "relation": "tutelle", "statut": "attribue-presse", "texte": "Groupe présenté comme lié au ministère chinois de la Sécurité d'État ; les États-Unis et le Royaume-Uni l'ont formellement attribué, pas la Belgique.", "sources": ["belga-2024-apt31"] },
+    { "de": "ih", "vers": "hongrie", "relation": "tutelle", "statut": "etabli", "texte": "Service de renseignement extérieur hongrois.", "sources": ["direkt36-2025-hongrie", "euronews-2025-10-hongrie"] },
+    { "de": "gchq", "vers": "royaume-uni", "relation": "tutelle", "statut": "etabli", "texte": "Service britannique de renseignement technique.", "sources": ["lalibre-2013-belgacom"] },
+    { "de": "bnd", "vers": "allemagne", "relation": "tutelle", "statut": "etabli", "texte": "Service de renseignement extérieur allemand.", "sources": ["dh-2015-bnd"] },
+    { "de": "nsa", "vers": "etats-unis", "relation": "tutelle", "statut": "etabli", "texte": "Agence de renseignement technique américaine.", "sources": ["dh-2015-bnd"] },
+    { "de": "fbi", "vers": "etats-unis", "relation": "tutelle", "statut": "etabli", "texte": "Police fédérale américaine.", "sources": ["belga-2024-apt31"] },
+    { "de": "tresor-us", "vers": "etats-unis", "relation": "tutelle", "statut": "etabli", "texte": "Département du Trésor des États-Unis.", "sources": ["jurist-2006-swift", "pi-swift"] },
+    { "de": "shape", "vers": "otan", "relation": "tutelle", "statut": "etabli", "texte": "Quartier général militaire de l'OTAN à Casteau.", "sources": ["lalibre-2026-shape"] },
+    { "de": "comite-r", "vers": "chambre", "relation": "tutelle", "statut": "etabli", "texte": "Organe de contrôle externe rattaché à la Chambre, créé par la loi du 18 juillet 1991.", "sources": ["comiter-legislation"] },
+    { "de": "comite-r", "vers": "vsse", "relation": "controle", "statut": "etabli", "texte": "Contrôle l'efficacité, la légalité et la coordination du service, et a posteriori les méthodes de recueil les plus intrusives.", "sources": ["comiter-legislation", "loi-mrd-2010"] },
+    { "de": "comite-r", "vers": "sgrs", "relation": "controle", "statut": "etabli", "texte": "Contrôle l'efficacité, la légalité et la coordination du service, et a posteriori les méthodes de recueil les plus intrusives.", "sources": ["comiter-legislation", "loi-mrd-2010"] },
+    { "de": "comite-r", "vers": "ocam", "relation": "controle", "statut": "etabli", "texte": "Contrôle l'organe de coordination pour l'analyse de la menace.", "sources": ["comiter-legislation"] },
+    { "de": "vsse", "vers": "ocam", "relation": "appui", "statut": "etabli", "texte": "Service d'appui : transmet ses informations à l'OCAM pour l'évaluation de la menace.", "sources": ["comiter-ocam"] },
+    { "de": "sgrs", "vers": "ocam", "relation": "appui", "statut": "etabli", "texte": "Service d'appui : transmet ses informations à l'OCAM pour l'évaluation de la menace.", "sources": ["comiter-ocam"] },
+    { "de": "vsse", "vers": "sgrs", "relation": "appui", "statut": "etabli", "texte": "Depuis le printemps 2024, les deux services partagent leur renseignement au sein de « Houses » thématiques.", "sources": [["vsse-ir-2024", "p. 17"]] }
+  ]
+}
