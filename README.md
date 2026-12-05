@@ -36,8 +36,8 @@ La recherche n'est disponible qu'après `npm run build` (l'index Pagefind est g�
 
 ## Publier sur GitHub Pages
 
-1. Dans les réglages du dépôt : **Settings → Pages → Source : GitHub Actions**.
-2. Chaque push sur `main` construit, valide et publie le site (workflow `.github/workflows/deploy.yml`).
+1. Dans les réglages du dépôt : **Settings → Pages → Source : « Deploy from a branch »**, branche `gh-pages`, dossier `/ (root)`.
+2. Chaque push sur `main` construit, valide et publie le site sur la branche `gh-pages` (workflow `.github/workflows/deploy.yml`).
 3. Chaque pull request est construite et validée sans être publiée.
 
 Le préfixe d'URL (`/1007/`) est géré automatiquement via la variable `PATH_PREFIX`.
