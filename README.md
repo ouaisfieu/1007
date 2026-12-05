@@ -13,6 +13,7 @@ Le site ne se contente pas de restituer : il **analyse**, à la manière d'un se
 | Acteurs | VSSE, SGRS, Comité R, OCAM, EU INTCEN, OTAN |
 | Comparer | Grille comparative de 10 modèles nationaux (Belgique, France, Pays-Bas, Royaume-Uni, Allemagne, États-Unis, Autriche, Suisse, Luxembourg, Danemark) : organisation, contrôle, autorisation, registre d'influence, moyens, protection des capitales hôtes ; une fiche par pays |
 | Vulnérabilités | Matrice de 12 domaines notés (exposition, fragilité, capacité de réponse) : lobbying, intégrité des décideurs, élus et entourages, financement politique, justice, lanceurs d'alerte, ports et infrastructures, finance et sanctions, diasporas et cultes, universités, médias, marchés publics ; fiches transversales sur le fédéralisme et les évaluations internationales (GRECO, OCDE, GAFI, Commission européenne) ; corpus de référence |
+| Prospective | Bruxelles 2030 : quatre scénarios construits par la méthode des futurs alternatifs (deux incertitudes critiques : solidité du parapluie euro-atlantique, cohésion de l'Union face à l'ingérence), quatorze moteurs du changement, 25 indicateurs d'alerte avec seuils et état sourcé, sept jokers, test de robustesse des treize recommandations et cinq pistes nouvelles. Les récits datés après le 5 décembre 2026 sont des projections signalées comme telles |
 | Cadre légal | Lois de 1991, 1998, 2010, réforme pénale 2024, Convention de Vienne |
 | Méthode | Cycle du renseignement, cotation des sources, probabilités et confiance, biais, ACH |
 | Parcours | 6 modules guidés « analyste débutant » avec quiz corrigés et sourcés, simulation complète et fictive (fuite « Mont des Arts ») |
@@ -55,6 +56,7 @@ src/
     lieux.json      points de la carte
     pays.json       grille comparative (une entrée = un pays)
     vulnerabilites.json  matrice de vulnérabilité (une entrée = un domaine) et corpus
+    prospective.json  scénarios 2030, moteurs, indicateurs d'alerte, test de robustesse
     glossaire.json
     site.json       navigation, statuts, catégories
   _includes/layouts gabarits (base, fiche)
@@ -62,6 +64,7 @@ src/
   analyses/         produits d'analyse originaux
   comparer/         une fiche par modèle national
   vulnerabilites/   une fiche par domaine de vulnérabilité
+  prospective/      scénarios 2030 (une fiche par scénario), méthode, indicateurs, jokers
   acteurs/  methode/  cadre-legal/  ...
   assets/           CSS et JS
 scripts/valider.mjs contrôle qualité exécuté en CI

@@ -1692,5 +1692,183 @@
     "langue": "en",
     "url": "https://www.oecd.org/en/about/news/press-releases/2013/10/belgium-should-address-flagrant-lack-of-resources-for-fighting-foreign-bribery-says-oecd.html",
     "note": "Communiqué accompagnant le rapport de phase 3 sur la Belgique."
+  },
+  "cia-2009-primer": {
+    "court": "CIA, Tradecraft Primer, 2009",
+    "titre": "A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis",
+    "editeur": "Center for the Study of Intelligence (CIA)",
+    "date": "2009-03",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.cia.gov/resources/csi/static/955180a45afe3f5013772c313b16face/Tradecraft-Primer-apr09.pdf",
+    "note": "Fiches « Indicators or Signposts of Change » (p. 12-13) et « Alternative Futures Analysis » (p. 34-36)."
+  },
+  "godet-1983": {
+    "court": "Godet 1983",
+    "titre": "Prospective : sept idées-clés et une méthode",
+    "editeur": "Michel Godet, Conservatoire national des arts et métiers (LIPSOR)",
+    "date": "1983-11",
+    "type": "academique",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://hal-lara.archives-ouvertes.fr/hal-02186050v1/document",
+    "note": "Texte fondateur de l'école française de prospective (méthode des scénarios)."
+  },
+  "nato-2025-lahaye": {
+    "court": "OTAN, déclaration de La Haye, 2025",
+    "titre": "The Hague Summit Declaration",
+    "editeur": "OTAN — chefs d'État et de gouvernement",
+    "date": "2025-06-25",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+  },
+  "chathamhouse-2025-rutte": {
+    "court": "Chatham House, 9 juin 2025",
+    "titre": "NATO chief Mark Rutte warns Russia could use military force against alliance in five years",
+    "editeur": "Chatham House",
+    "date": "2025-06-09",
+    "type": "academique",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.chathamhouse.org/2025/06/nato-chief-mark-rutte-warns-russia-could-use-military-force-against-alliance-five-years"
+  },
+  "ce-2025-readiness": {
+    "court": "Commission, Livre blanc 2025",
+    "titre": "White Paper for European Defence – Readiness 2030",
+    "editeur": "Commission européenne et Haute représentante",
+    "date": "2025-03-19",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/white-paper-european-defence-readiness-2030_en"
+  },
+  "ac-2026-ankara": {
+    "court": "Atlantic Council, 9 juil. 2026",
+    "titre": "Eleven takeaways from the NATO Summit in Ankara",
+    "editeur": "Atlantic Council",
+    "date": "2026-07-09",
+    "type": "academique",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.atlanticcouncil.org/dispatches/eleven-takeaways-from-the-nato-summit-in-ankara/"
+  },
+  "stripes-2026-retrait": {
+    "court": "Stars and Stripes, 1er mai 2026",
+    "titre": "US to withdraw up to 5,000 troops from Germany",
+    "editeur": "Stars and Stripes",
+    "date": "2026-05-01",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.stripes.com/theaters/europe/2026-05-01/trump-withdraw-5000-troops-germany-21550153.html"
+  },
+  "euronews-2026-ddis": {
+    "court": "Euronews, 24 sept. 2026",
+    "titre": "Denmark says Russian invasion of NATO country 'highly unlikely' but cannot be ruled out",
+    "editeur": "Euronews",
+    "date": "2026-09-24",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/2026/09/24/denmark-says-russian-invasion-of-nato-country-highly-unlikely-but-cannot-be-ruled-out",
+    "note": "Évaluation actualisée de la menace russe présentée par le service de renseignement de la défense danois (FE/DDIS)."
+  },
+  "aljazeera-2026-rubio": {
+    "court": "Al Jazeera, 2 déc. 2026",
+    "titre": "Rubio warns of growing Russia-Ukraine war spillover threats",
+    "editeur": "Al Jazeera (avec AFP et Reuters)",
+    "date": "2026-12-02",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+  },
+  "csis-2025-shadow-war": {
+    "court": "CSIS, mars 2025",
+    "titre": "Russia's Shadow War Against the West",
+    "editeur": "Center for Strategic and International Studies (CSIS)",
+    "date": "2025-03",
+    "type": "academique",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.csis.org/analysis/russias-shadow-war-against-west",
+    "note": "Auteur : Seth G. Jones. Base de données des attaques couvrant janvier 2022 à mars 2025."
+  },
+  "ce-2026-ecdr": {
+    "court": "Commission, Centre pour la résilience démocratique",
+    "titre": "European Centre for Democratic Resilience",
+    "editeur": "Commission européenne",
+    "date": "2026-02-24",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://commission.europa.eu/european-centre-democratic-resilience_en",
+    "note": "Pièce maîtresse du Bouclier européen de la démocratie ; opérationnel depuis le 24 février 2026."
+  },
+  "eeas-2026-fimi": {
+    "court": "SEAE, 4e rapport FIMI, 2026",
+    "titre": "4th EEAS Report on Foreign Information Manipulation and Interference Threats",
+    "editeur": "Service européen pour l'action extérieure (SEAE)",
+    "date": "2026-03",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.eeas.europa.eu/sites/default/files/2026/documents/EEAS%204th%20Threat%20Report_web.pdf"
+  },
+  "irishtimes-2025-nss": {
+    "court": "Irish Times (FT), 5 déc. 2025",
+    "titre": "US national strategy advocates 'cultivating resistance' in Europe",
+    "editeur": "The Irish Times (article du Financial Times)",
+    "date": "2025-12-05",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.irishtimes.com/world/europe/2025/12/05/us-national-strategy-advocates-cultivating-resistance-in-europe/"
+  },
+  "aljazeera-2026-hongrie": {
+    "court": "Al Jazeera, 12 avr. 2026",
+    "titre": "Peter Magyar wins Hungary election, unseating Viktor Orban after 16 years",
+    "editeur": "Al Jazeera",
+    "date": "2026-04-12",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.aljazeera.com/news/2026/4/12/hungary-election-early-results-show-magyars-tisza-ahead-of-orbans-fidesz"
+  },
+  "bankinglaw-2026-euroclear": {
+    "court": "bankinglaw.be, 9 sept. 2026",
+    "titre": "Russian assets at Euroclear: immobilised, not confiscated",
+    "editeur": "bankinglaw.be (Gilles Laguesse, avocat au barreau de Bruxelles)",
+    "date": "2026-09-09",
+    "type": "academique",
+    "fiabilite": "C",
+    "langue": "en",
+    "url": "https://bankinglaw.be/en/russian-assets-euroclear-immobilised/",
+    "note": "Note juridique d'un avocat : source secondaire, utilisée pour l'état des procédures et des montants."
+  },
+  "ce-2025-pqc": {
+    "court": "Commission, 23 juin 2025",
+    "titre": "EU reinforces its cybersecurity with post-quantum cryptography",
+    "editeur": "Commission européenne",
+    "date": "2025-06-23",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-reinforces-its-cybersecurity-post-quantum-cryptography",
+    "note": "Feuille de route coordonnée de transition vers la cryptographie post-quantique."
+  },
+  "cdr-2026-calendrier": {
+    "court": "Comité des régions, calendrier électoral",
+    "titre": "EU Elections Calendar 2024-2029 (mise à jour de mai 2026)",
+    "editeur": "Comité européen des régions",
+    "date": "2026-05",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.cor.europa.eu/sites/default/files/2026-05/Elections%20Calendar%202024-2029%20UPDATE%20END%20MAY%202026.pdf",
+    "note": "Belgique : élections fédérales et régionales en 2029, provinciales et communales en 2030."
   }
 }

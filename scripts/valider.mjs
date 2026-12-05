@@ -15,6 +15,7 @@ const site = lire("src/_data/site.json");
 const pays = lire("src/_data/pays.json");
 const quiz = lire("src/_data/quiz.json");
 const vulnerabilites = lire("src/_data/vulnerabilites.json");
+const prospective = lire("src/_data/prospective.json");
 
 // 1. Sources
 const TYPES = ["officiel", "juridique", "academique", "presse", "ong", "encyclopedie", "partie"];
@@ -41,7 +42,7 @@ if (dates.join() !== [...dates].sort().join()) err("chronologie : les événemen
 
 // 3. Fiches Markdown : front matter minimal et au moins une source pour les dossiers et analyses
 const fm = (txt) => (txt.match(/^---\n([\s\S]*?)\n---/) || [])[1] || "";
-for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours", "comparer", "vulnerabilites"]) {
+for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours", "comparer", "vulnerabilites", "prospective"]) {
   for (const f of readdirSync(join("src", dossier)).filter((f) => f.endsWith(".md"))) {
     const txt = readFileSync(join("src", dossier, f), "utf8");
     const meta = fm(txt);
@@ -51,7 +52,7 @@ for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours",
       const st = (meta.match(/^statut:\s*(\S+)/m) || [])[1];
       if (!site.statuts[st]) err(`${dossier}/${f} : statut absent ou inconnu`);
     }
-    if (["dossiers", "analyses", "acteurs", "parcours", "comparer", "vulnerabilites"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
+    if (["dossiers", "analyses", "acteurs", "parcours", "comparer", "vulnerabilites", "prospective"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
     if (dossier === "vulnerabilites") {
       if (!/^ordre:/m.test(meta)) err(`vulnerabilites/${f} : ordre manquant`);
       const dom = (meta.match(/^domaine:\s*"?([^"\n]+)"?/m) || [])[1];
@@ -99,6 +100,67 @@ for (const d of vulnerabilites.domaines || []) {
 for (const g of vulnerabilites.corpus || []) {
   if (!g.groupe || !g.sources?.length) err(`corpus « ${g.groupe} » : groupe ou sources manquants`);
   for (const id of g.sources || []) if (!sources[id]) err(`corpus « ${g.groupe} » : source inconnue ${id}`);
+}
+
+// 3 quinquies. Prospective (src/_data/prospective.json) : scénarios, moteurs, indicateurs, robustesse
+{
+  const P = prospective;
+  const n = (m) => `prospective : ${m}`;
+  const poles = Object.fromEntries(Object.entries(P.axes || {}).map(([a, ax]) => [a, Object.keys(ax.poles || {})]));
+  if (!poles.alliance?.length || !poles.union?.length) err(n("les axes « alliance » et « union » doivent définir leurs pôles"));
+  const idsSc = new Set();
+  const quadrants = new Set();
+  for (const sc of P.scenarios || []) {
+    const ns = `scénario « ${sc.titre || sc.id} »`;
+    for (const c of ["id", "code", "titre", "url", "alliance", "union", "accroche", "menace", "risquePropre", "domaines"]) if (!sc[c] || (Array.isArray(sc[c]) && !sc[c].length)) err(n(`${ns} : champ « ${c} » manquant`));
+    if (idsSc.has(sc.id)) err(n(`${ns} : identifiant en double`));
+    idsSc.add(sc.id);
+    if (sc.url !== `/prospective/${sc.id}/`) err(n(`${ns} : l'URL doit être /prospective/${sc.id}/`));
+    const fiche = join("src", "prospective", `${sc.id}.md`);
+    if (!existsSync(fiche)) err(n(`${ns} : fiche ${fiche} introuvable`));
+    else if (!new RegExp(`^scenario:\\s*"?${sc.id}"?\\s*$`, "m").test(fm(readFileSync(fiche, "utf8")))) err(n(`${ns} : le front matter de la fiche doit contenir « scenario: ${sc.id} »`));
+    if (!poles.alliance?.includes(sc.alliance)) err(n(`${ns} : pôle « alliance » inconnu (${sc.alliance})`));
+    if (!poles.union?.includes(sc.union)) err(n(`${ns} : pôle « union » inconnu (${sc.union})`));
+    const q = `${sc.alliance}/${sc.union}`;
+    if (quadrants.has(q)) err(n(`${ns} : deux scénarios occupent le même quadrant (${q})`));
+    quadrants.add(q);
+    for (const d of sc.domaines || []) {
+      if (!vulnerabilites.domaines.some((v) => v.id === d.id)) err(n(`${ns} : domaine de vulnérabilité inconnu ${d.id}`));
+      if (!P.pressions?.[d.pression]) err(n(`${ns} : pression inconnue (${d.pression}) pour ${d.id}`));
+      if (!d.pourquoi) err(n(`${ns} : justification manquante pour ${d.id}`));
+    }
+  }
+  if (quadrants.size !== (poles.alliance?.length || 0) * (poles.union?.length || 0)) err(n("les scénarios doivent couvrir chaque quadrant de la matrice"));
+  const note15 = (v) => Number.isInteger(v) && v >= 1 && v <= 5;
+  for (const m of P.moteurs || []) {
+    const nm = `moteur « ${m.titre || m.id} »`;
+    for (const c of ["id", "titre", "categorie", "statut", "etat", "sources"]) if (!m[c] || (Array.isArray(m[c]) && !m[c].length)) err(n(`${nm} : champ « ${c} » manquant`));
+    if (!P.statutsMoteurs?.[m.statut]) err(n(`${nm} : statut inconnu (${m.statut})`));
+    for (const c of ["impact", "incertitude"]) if (!note15(m[c])) err(n(`${nm} : ${c} doit être un entier de 1 à 5`));
+    for (const id of m.sources || []) if (!sources[id]) err(n(`${nm} : source inconnue ${id}`));
+  }
+  const idsInd = new Set();
+  for (const i of P.indicateurs || []) {
+    const ni = `indicateur ${i.id || "?"}`;
+    for (const c of ["id", "famille", "libelle", "signal", "seuil", "ouRegarder", "etat", "constat"]) if (!i[c]) err(n(`${ni} : champ « ${c} » manquant`));
+    if (idsInd.has(i.id)) err(n(`${ni} : identifiant en double`));
+    idsInd.add(i.id);
+    if (!P.familles?.[i.famille]) err(n(`${ni} : famille inconnue (${i.famille})`));
+    if (poles[i.famille] && !poles[i.famille].includes(i.pole)) err(n(`${ni} : pôle inconnu pour l'axe ${i.famille} (${i.pole})`));
+    if (!poles[i.famille] && i.pole) err(n(`${ni} : seuls les indicateurs d'axe portent un pôle`));
+    if (!P.etats?.[i.etat]) err(n(`${ni} : état inconnu (${i.etat})`));
+    if (!Array.isArray(i.scenarios)) err(n(`${ni} : « scenarios » doit être une liste`));
+    for (const sid of i.scenarios || []) if (!idsSc.has(sid)) err(n(`${ni} : scénario inconnu ${sid}`));
+    if (!Array.isArray(i.sources)) err(n(`${ni} : « sources » doit être une liste`));
+    else if (!i.sources.length && !["absent", "a-venir"].includes(i.etat)) err(n(`${ni} : un état « ${i.etat} » doit être sourcé`));
+    for (const id of i.sources || []) if (!sources[id]) err(n(`${ni} : source inconnue ${id}`));
+    if (i.reco && !(P.robustesse || []).some((r) => r.id === i.reco)) err(n(`${ni} : recommandation inconnue ${i.reco}`));
+  }
+  for (const sc of P.scenarios || []) if (!(P.indicateurs || []).some((i) => i.scenarios?.includes(sc.id))) err(n(`scénario ${sc.id} : aucun indicateur d'alerte`));
+  for (const r of [...(P.robustesse || []), ...(P.pistes || [])]) {
+    if (!r.id || !r.titre) err(n(`mesure ${r.id || "?"} : identifiant ou titre manquant`));
+    for (const sid of idsSc) if (!P.notesRobustesse?.[r.notes?.[sid]]) err(n(`mesure ${r.id} : note absente ou inconnue pour le scénario ${sid}`));
+  }
 }
 
 // 3 bis. Quiz du parcours : réponses valides, sources existantes

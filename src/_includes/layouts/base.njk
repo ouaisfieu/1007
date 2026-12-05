@@ -11,7 +11,7 @@
 </head>
 <body data-base="{{ "/" | url }}">
 <a class="sauter" href="#contenu">Aller au contenu</a>
-<div class="marquage" role="note">{{ site.marquage }}</div>
+<div class="marquage" role="note">{{ marquage or site.marquage }}</div>
 <header class="entete">
   <a class="logo" href="/"><span class="logo__num">1007</span><span class="logo__txt">{{ site.sousTitre }}</span></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -26,7 +26,7 @@
 {% block contenu %}{{ content | safe }}{% endblock %}
 </main>
 <footer class="pied">
-  <div class="marquage marquage--pied">{{ site.marquage }}</div>
+  <div class="marquage marquage--pied">{{ marquage or site.marquage }}</div>
   <p><strong>1007</strong> est un projet pédagogique indépendant fondé exclusivement sur des sources ouvertes. Il n'est lié à aucun service de renseignement. Les personnes citées dans des procédures en cours sont présumées innocentes. <a href="/a-propos/">Charte éditoriale</a> · <a href="/glossaire/">Glossaire</a> · <a href="{{ site.depot }}">Code source</a></p>
 </footer>
 <div class="infobulle" role="tooltip" hidden></div>

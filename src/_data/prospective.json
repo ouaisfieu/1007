@@ -1,0 +1,615 @@
+{
+  "dateReference": "2026-12-05",
+  "horizon": 2030,
+  "questionFocale": "Dans quel environnement d'espionnage, d'ingérence et de corruption Bruxelles se trouvera-t-elle en 2030, et la Belgique y sera-t-elle plus ou moins vulnérable qu'aujourd'hui ?",
+  "axes": {
+    "alliance": {
+      "titre": "Le parapluie euro-atlantique",
+      "question": "La garantie de sécurité américaine et la cohésion de l'OTAN tiennent-elles ?",
+      "poles": {
+        "tient": { "label": "tient", "desc": "Les États-Unis restent engagés dans la défense de l'Europe, l'article 5 reste crédible, le partage de renseignement transatlantique continue." },
+        "se-fissure": { "label": "se fissure", "desc": "La garantie américaine devient conditionnelle ou s'efface, l'article 5 est mis en doute, le partage de renseignement devient transactionnel." }
+      }
+    },
+    "union": {
+      "titre": "La cohésion de l'Union face à l'ingérence",
+      "question": "Les États membres se dotent-ils ensemble de protections, ou l'Union devient-elle un terrain d'influence de l'intérieur ?",
+      "poles": {
+        "se-protege": { "label": "se protège", "desc": "Les États membres adoptent et appliquent des outils communs : registres, bouclier démocratique, renseignement partagé, effort de défense coordonné." },
+        "se-divise": { "label": "se divise", "desc": "Des gouvernements et des forces politiques hostiles aux politiques communes bloquent le Conseil ou pèsent au Parlement ; les institutions deviennent un terrain d'influence de l'intérieur." }
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "bastion",
+      "code": "S1",
+      "titre": "Le bastion",
+      "url": "/prospective/bastion/",
+      "alliance": "tient",
+      "union": "se-protege",
+      "accroche": "Le cœur européen se ferme ; la menace se déplace vers la périphérie : communes, ports, sous-traitants, laboratoires.",
+      "menace": "Forte mais contenue au centre, en hausse à la périphérie",
+      "risquePropre": "La sécurisation sans transparence, qui fragilise la légitimité de la réponse",
+      "domaines": [
+        { "id": "elus", "pression": "hausse", "pourquoi": "Report vers les élus locaux et leurs collaborateurs, avant les communales de 2030." },
+        { "id": "marches-publics", "pression": "forte-hausse", "pourquoi": "Afflux de commandes de défense vers des fournisseurs nouveaux et peu contrôlés." },
+        { "id": "universites", "pression": "hausse", "pourquoi": "Recherche duale et technologies critiques plus convoitées, protections inégales selon les Communautés." },
+        { "id": "ports-infrastructures", "pression": "hausse", "pourquoi": "Logistique militaire et sous-traitance, cibles plus faciles que les sièges sécurisés." },
+        { "id": "diasporas-cultes", "pression": "hausse", "pourquoi": "Risque de mesures disproportionnées, annulées en justice, qui alimentent la défiance." }
+      ]
+    },
+    {
+      "id": "cheval-de-troie",
+      "code": "S2",
+      "titre": "Le cheval de Troie",
+      "url": "/prospective/cheval-de-troie/",
+      "alliance": "tient",
+      "union": "se-divise",
+      "accroche": "La dissuasion tient à l'Est, mais la bataille passe à l'intérieur des institutions : relais d'États membres, capture de procédures, immunités.",
+      "menace": "Moins militaire, plus politique : capture et corruption de l'intérieur",
+      "risquePropre": "Une ingérence portée par des acteurs légitimes, que l'État hôte ne peut ni surveiller ni sanctionner facilement",
+      "domaines": [
+        { "id": "lobbying", "pression": "forte-hausse", "pourquoi": "Les influences étrangères passent par des États membres, que le futur registre européen ne couvre pas." },
+        { "id": "elus", "pression": "forte-hausse", "pourquoi": "Eurodéputés, assistants et fondations deviennent le canal principal d'influence." },
+        { "id": "justice", "pression": "forte-hausse", "pourquoi": "La justice belge instruit seule des affaires bloquées par les immunités et les délais." },
+        { "id": "integrite", "pression": "hausse", "pourquoi": "Portes tournantes et conflits d'intérêts exploités par des réseaux politiques organisés." },
+        { "id": "medias", "pression": "hausse", "pourquoi": "Narratifs relayés par des acteurs politiques européens, plus difficiles à qualifier d'ingérence." }
+      ]
+    },
+    {
+      "id": "europe-seule",
+      "code": "S3",
+      "titre": "L'Europe seule",
+      "url": "/prospective/europe-seule/",
+      "alliance": "se-fissure",
+      "union": "se-protege",
+      "accroche": "Washington s'éloigne, l'Europe s'arme : Bruxelles devient le cerveau de la défense européenne, et la cible la plus convoitée du continent.",
+      "menace": "En forte hausse : espionnage de défense, sabotage, pression sur les avoirs gelés",
+      "risquePropre": "Protéger le centre de la défense européenne avec les moyens d'un État moyen, et moins de renseignement américain",
+      "domaines": [
+        { "id": "marches-publics", "pression": "forte-hausse", "pourquoi": "Des centaines de milliards d'euros de dépenses de défense, des arbitrages industriels très disputés." },
+        { "id": "ports-infrastructures", "pression": "forte-hausse", "pourquoi": "Sabotage des flux logistiques et de l'industrie de défense, drones au-dessus des sites." },
+        { "id": "finance-sanctions", "pression": "forte-hausse", "pourquoi": "Euroclear au centre d'un bras de fer juridique, financier et cyber avec Moscou." },
+        { "id": "integrite", "pression": "hausse", "pourquoi": "Portes tournantes entre administrations et industrie de défense en pleine croissance." },
+        { "id": "universites", "pression": "hausse", "pourquoi": "Programmes européens de recherche de défense, cibles d'espionnage technologique." }
+      ]
+    },
+    {
+      "id": "ville-ouverte",
+      "code": "S4",
+      "titre": "Ville ouverte",
+      "url": "/prospective/ville-ouverte/",
+      "alliance": "se-fissure",
+      "union": "se-divise",
+      "accroche": "Une crise de l'OTAN mal tranchée, une Union divisée, des élections saturées d'ingérences : chaque service travaille à Bruxelles pour son compte.",
+      "menace": "Maximale et multidirectionnelle, y compris physique",
+      "risquePropre": "Une capacité de réponse belge dépassée, privée de ses deux appuis extérieurs",
+      "domaines": [
+        { "id": "elus", "pression": "forte-hausse", "pourquoi": "Campagnes électorales de 2029 et 2030 ciblées, candidats approchés à tous les échelons." },
+        { "id": "medias", "pression": "forte-hausse", "pourquoi": "Contenus générés par IA, fuites mêlant vrai et faux, régulateurs débordés." },
+        { "id": "justice", "pression": "forte-hausse", "pourquoi": "Magistrats et enquêteurs menacés, dossiers d'ingérence qui s'enlisent." },
+        { "id": "finance-sanctions", "pression": "forte-hausse", "pourquoi": "Pressions pour restituer les avoirs gelés dans le cadre d'un accord, cyberattaques, procédures étrangères." },
+        { "id": "financement-politique", "pression": "hausse", "pourquoi": "Argent liquide, structures écrans et cryptoactifs autour des campagnes." },
+        { "id": "diasporas-cultes", "pression": "hausse", "pourquoi": "Répression transnationale moins coûteuse quand l'attention des services est saturée." }
+      ]
+    }
+  ],
+  "pressions": {
+    "forte-hausse": { "label": "Forte hausse", "symbole": "⇈" },
+    "hausse": { "label": "Hausse", "symbole": "↗" },
+    "stable": { "label": "Stable", "symbole": "→" },
+    "baisse": { "label": "Baisse", "symbole": "↘" }
+  },
+  "statutsMoteurs": {
+    "incertitude-critique": { "label": "Incertitude critique", "desc": "Impact fort, évolution très incertaine : candidate pour structurer les scénarios." },
+    "incertitude": { "label": "Incertitude", "desc": "Évolution incertaine, mais impact moindre ou dépendant d'une autre incertitude." },
+    "tendance": { "label": "Tendance lourde", "desc": "Évolution déjà engagée et peu réversible d'ici 2030 : commune à tous les scénarios." },
+    "levier": { "label": "Levier d'action", "desc": "Variable que les autorités belges maîtrisent : testée contre les scénarios plutôt qu'utilisée pour les construire." }
+  },
+  "moteurs": [
+    {
+      "id": "m-otan",
+      "titre": "Engagement américain dans l'OTAN",
+      "categorie": "Géopolitique",
+      "statut": "incertitude-critique",
+      "impact": 5,
+      "incertitude": 5,
+      "etat": "L'Alliance a réaffirmé à Ankara un engagement « à toute épreuve » envers l'article 5, mais Washington retire jusqu'à 5 000 soldats d'Allemagne et lie publiquement ses effectifs à des différends extérieurs.",
+      "sources": ["ac-2026-ankara", "stripes-2026-retrait"],
+      "retenu": "Axe 1"
+    },
+    {
+      "id": "m-cohesion",
+      "titre": "Cohésion politique de l'Union",
+      "categorie": "Europe",
+      "statut": "incertitude-critique",
+      "impact": 5,
+      "incertitude": 4,
+      "etat": "Le départ de Viktor Orbán en avril 2026 retire au Conseil le principal allié de Moscou ; mais la stratégie de sécurité nationale américaine de décembre 2025 annonce vouloir « cultiver la résistance » au sein des nations européennes, et les élections européennes de 2029 restent ouvertes.",
+      "sources": ["aljazeera-2026-hongrie", "irishtimes-2025-nss"],
+      "retenu": "Axe 2"
+    },
+    {
+      "id": "m-ukraine",
+      "titre": "Issue de la guerre en Ukraine et posture russe",
+      "categorie": "Géopolitique",
+      "statut": "incertitude-critique",
+      "impact": 5,
+      "incertitude": 4,
+      "etat": "Pas de cessez-le-feu au 2 décembre 2026 ; Washington juge que la guerre risque de s'étendre et des Alliés accusent Moscou de sabotages et de tentatives d'assassinat sur leur sol.",
+      "sources": ["aljazeera-2026-rubio"],
+      "retenu": "Non retenu comme axe : ses effets sur Bruxelles passent par les deux axes"
+    },
+    {
+      "id": "m-hybride",
+      "titre": "Campagne hybride russe en Europe",
+      "categorie": "Menace",
+      "statut": "tendance",
+      "impact": 4,
+      "incertitude": 2,
+      "etat": "Les sabotages attribués à la Russie en Europe sont passés de 3 en 2022 à 34 en 2024 ; les services danois signalent en 2026 des préparatifs de sabotage contre l'industrie de défense danoise.",
+      "sources": ["csis-2025-shadow-war", "euronews-2026-ddis"]
+    },
+    {
+      "id": "m-rearmement",
+      "titre": "Réarmement européen",
+      "categorie": "Géopolitique",
+      "statut": "tendance",
+      "impact": 4,
+      "incertitude": 2,
+      "etat": "Objectif OTAN de 5 % du PIB en 2035, dont jusqu'à 1,5 % pour la résilience et les infrastructures critiques ; objectif européen d'une défense « prête » en 2030, avec jusqu'à 800 milliards d'euros de dépenses supplémentaires.",
+      "sources": ["nato-2025-lahaye", "ce-2025-readiness"]
+    },
+    {
+      "id": "m-cibles",
+      "titre": "Concentration de cibles à Bruxelles",
+      "categorie": "Belgique",
+      "statut": "tendance",
+      "impact": 5,
+      "incertitude": 1,
+      "etat": "Institutions de l'UE, siège de l'OTAN, SHAPE, missions diplomatiques, représentants d'intérêts, infrastructures financières : la concentration ne se défera pas d'ici 2030.",
+      "sources": ["ceio-2020", "vsse-ir-2025"]
+    },
+    {
+      "id": "m-ia",
+      "titre": "Intelligence artificielle et manipulation de l'information",
+      "categorie": "Technologie",
+      "statut": "tendance",
+      "impact": 4,
+      "incertitude": 2,
+      "etat": "En 2025, le SEAE a recensé 540 incidents de manipulation de l'information ; 27 % impliquaient des techniques liées à l'IA, contre 41 cas en 2024.",
+      "sources": ["eeas-2026-fimi"]
+    },
+    {
+      "id": "m-chine",
+      "titre": "Rivalité technologique et espionnage économique",
+      "categorie": "Technologie",
+      "statut": "tendance",
+      "impact": 4,
+      "incertitude": 2,
+      "etat": "La VSSE désigne les universités, les centres de recherche et les spin-offs comme cibles de l'espionnage chinois ; un premier rachat a été bloqué par le filtrage interfédéral en août 2026.",
+      "sources": ["vsse-ir-2025", "dh-2026-nhv"]
+    },
+    {
+      "id": "m-euroclear",
+      "titre": "Avoirs russes immobilisés chez Euroclear",
+      "categorie": "Économie",
+      "statut": "incertitude",
+      "impact": 4,
+      "incertitude": 3,
+      "etat": "Environ 202 milliards d'euros immobilisés sans limite de durée depuis décembre 2025 ; un tribunal de Moscou a condamné Euroclear à plus de 18 000 milliards de roubles en mai 2026.",
+      "sources": ["bankinglaw-2026-euroclear", "egmont-2026-euroclear"]
+    },
+    {
+      "id": "m-normes",
+      "titre": "Calendrier normatif européen",
+      "categorie": "Europe",
+      "statut": "tendance",
+      "impact": 3,
+      "incertitude": 2,
+      "etat": "Directive anticorruption publiée le 11 mai 2026 (transposition en deux ans, stratégie nationale en trois) ; position des États membres sur la directive « pays tiers » arrêtée le 2 décembre 2026.",
+      "sources": ["eucrim-2026-directive", "bt-2026-directive"]
+    },
+    {
+      "id": "m-elections",
+      "titre": "Calendrier électoral belge",
+      "categorie": "Belgique",
+      "statut": "tendance",
+      "impact": 4,
+      "incertitude": 1,
+      "etat": "Élections fédérales et régionales en 2029, en même temps que les européennes ; élections provinciales et communales en 2030.",
+      "sources": ["cdr-2026-calendrier"]
+    },
+    {
+      "id": "m-crime",
+      "titre": "Pression du crime organisé",
+      "categorie": "Belgique",
+      "statut": "tendance",
+      "impact": 4,
+      "incertitude": 2,
+      "etat": "Saisies record de cocaïne à Anvers, corruption d'agents portuaires et douaniers, magistrats sous protection.",
+      "sources": ["belga-2026-cocaine", "bt-2025-juge-narco", "eppo-2026-steamboat"]
+    },
+    {
+      "id": "m-quantique",
+      "titre": "Transition vers la cryptographie post-quantique",
+      "categorie": "Technologie",
+      "statut": "incertitude",
+      "impact": 3,
+      "incertitude": 3,
+      "etat": "Feuille de route européenne : engager la transition fin 2026, protéger les infrastructures critiques au plus tard fin 2030.",
+      "sources": ["ce-2025-pqc"]
+    },
+    {
+      "id": "m-capacite",
+      "titre": "Capacité de réponse belge",
+      "categorie": "Belgique",
+      "statut": "levier",
+      "impact": 4,
+      "incertitude": 3,
+      "etat": "Droit pénal modernisé, mais ni stratégie nationale ni moyens suffisants selon la Commission, l'OCDE et le GAFI.",
+      "sources": ["ce-rol-2026-be", "ocde-2025-phase4-cp", "gafi-2025-belgique"],
+      "retenu": "Testé dans le test de robustesse"
+    }
+  ],
+  "etats": {
+    "observe": { "label": "Observé", "desc": "Le signal est présent et documenté en sources ouvertes." },
+    "partiel": { "label": "Signal faible", "desc": "Des éléments vont dans ce sens, sans franchir le seuil." },
+    "absent": { "label": "Non observé", "desc": "Aucun élément documenté en sources ouvertes à la date de lecture." },
+    "contraire": { "label": "Signal contraire", "desc": "L'évolution observée va dans le sens opposé." },
+    "a-venir": { "label": "Échéance à venir", "desc": "Le signal ne pourra être lu qu'à une date connue." }
+  },
+  "familles": {
+    "alliance": "Axe 1 · Parapluie euro-atlantique",
+    "union": "Axe 2 · Cohésion de l'Union",
+    "menace": "Pression adverse",
+    "capacite": "Capacité de réponse belge"
+  },
+  "indicateurs": [
+    {
+      "id": "A1",
+      "famille": "alliance",
+      "pole": "se-fissure",
+      "scenarios": ["europe-seule", "ville-ouverte"],
+      "libelle": "Présence militaire américaine en Europe",
+      "signal": "Nouveaux retraits annoncés, fermeture de bases ou de quartiers généraux.",
+      "seuil": "Effectifs américains en Europe sous le plancher de 76 000 fixé par le Congrès.",
+      "ouRegarder": "Annonces du Pentagone, loi annuelle de programmation militaire américaine (NDAA).",
+      "etat": "partiel",
+      "constat": "Le Pentagone a annoncé en mai 2026 le retrait de jusqu'à 5 000 soldats d'Allemagne en six à douze mois ; les effectifs en Europe resteraient autour de 80 000, au-dessus du plancher.",
+      "sources": ["stripes-2026-retrait"]
+    },
+    {
+      "id": "A2",
+      "famille": "alliance",
+      "pole": "tient",
+      "scenarios": ["bastion", "cheval-de-troie"],
+      "libelle": "Réaffirmation de la défense collective",
+      "signal": "Déclarations communes sans ambiguïté sur l'article 5, renforts et exercices sur le flanc oriental, sommets réguliers.",
+      "seuil": "Réponse collective rapide et unie à une agression contre un Allié.",
+      "ouRegarder": "Déclarations des sommets et réunions ministérielles de l'OTAN.",
+      "etat": "observe",
+      "constat": "La déclaration d'Ankara (juillet 2026) réaffirme un engagement « à toute épreuve » envers l'article 5 ; les Alliés y ont annoncé environ 50 milliards de dollars d'accords industriels de défense.",
+      "sources": ["ac-2026-ankara"]
+    },
+    {
+      "id": "A3",
+      "famille": "alliance",
+      "pole": "se-fissure",
+      "scenarios": ["europe-seule", "ville-ouverte"],
+      "libelle": "Garantie américaine conditionnée",
+      "signal": "Défense collective ou présence militaire liées publiquement à des différends extérieurs ; réponses évasives des dirigeants sur des scénarios d'agression.",
+      "seuil": "Réponse collective refusée ou retardée après une agression contre un Allié.",
+      "ouRegarder": "Déclarations de la Maison-Blanche et du Pentagone, analyses des sommets de l'OTAN.",
+      "etat": "partiel",
+      "constat": "Après le sommet d'Ankara, le niveau des troupes américaines en Europe a été lié publiquement à des différends sur le Groenland et l'Iran ; le sommet de 2027 n'est pas confirmé.",
+      "sources": ["ac-2026-ankara"]
+    },
+    {
+      "id": "A4",
+      "famille": "alliance",
+      "pole": "se-fissure",
+      "scenarios": ["europe-seule", "ville-ouverte"],
+      "libelle": "Partage de renseignement transatlantique",
+      "signal": "Suspension, conditionnement ou réduction publique du partage de renseignement avec des Alliés européens.",
+      "seuil": "Suspension visant un Allié européen ou les structures de l'OTAN.",
+      "ouRegarder": "Rapports des services européens, auditions parlementaires, presse spécialisée.",
+      "etat": "absent",
+      "constat": "Aucune suspension visant un Allié européen n'est documentée en sources ouvertes au 5 décembre 2026.",
+      "sources": []
+    },
+    {
+      "id": "U1",
+      "famille": "union",
+      "pole": "se-protege",
+      "scenarios": ["bastion", "europe-seule"],
+      "libelle": "Registre européen des intérêts de pays tiers",
+      "signal": "Adoption définitive de la directive, transposition, mise en service des registres nationaux.",
+      "seuil": "Registre belge opérationnel et consultable.",
+      "ouRegarder": "Journal officiel de l'UE, Moniteur belge.",
+      "etat": "partiel",
+      "constat": "Les États membres ont arrêté leur position le 2 décembre 2026 ; le texte ne couvrira pas l'influence exercée pour des États membres.",
+      "sources": ["bt-2026-directive"]
+    },
+    {
+      "id": "U2",
+      "famille": "union",
+      "pole": "se-protege",
+      "scenarios": ["bastion", "europe-seule"],
+      "libelle": "Bouclier européen de la démocratie",
+      "signal": "Fonctionnement effectif du Centre européen pour la résilience démocratique : alertes partagées, attributions publiques.",
+      "seuil": "Attribution publique et coordonnée d'une campagne d'ingérence électorale dans l'Union.",
+      "ouRegarder": "Publications du Centre, rapports du SEAE sur les manipulations de l'information.",
+      "etat": "observe",
+      "constat": "Le Centre fonctionne depuis le 24 février 2026, avec les 27 États membres, le Parlement, la Commission et le SEAE.",
+      "sources": ["ce-2026-ecdr"]
+    },
+    {
+      "id": "U3",
+      "famille": "union",
+      "pole": "se-protege",
+      "scenarios": ["bastion", "europe-seule"],
+      "libelle": "Effort de défense européen commun",
+      "signal": "Prêts SAFE engagés, achats communs, montée des budgets nationaux.",
+      "seuil": "Objectifs capacitaires de 2030 atteints collectivement.",
+      "ouRegarder": "Rapports de la Commission et de l'Agence européenne de défense, chiffres annuels de l'OTAN.",
+      "etat": "observe",
+      "constat": "La Commission vise une défense « prête » en 2030, avec jusqu'à 800 milliards d'euros de dépenses supplémentaires et 150 milliards de prêts SAFE ; les dépenses européennes et canadiennes ont augmenté d'environ 20 % en un an.",
+      "sources": ["ce-2025-readiness", "ac-2026-ankara"]
+    },
+    {
+      "id": "U4",
+      "famille": "union",
+      "pole": "se-divise",
+      "scenarios": ["cheval-de-troie", "ville-ouverte"],
+      "libelle": "Blocages au Conseil sur la Russie et l'Ukraine",
+      "signal": "Vetos répétés sur les sanctions ou l'aide à l'Ukraine ; minorité de blocage stable.",
+      "seuil": "Non-renouvellement d'un régime de sanctions contre la Russie.",
+      "ouRegarder": "Conclusions du Conseil européen, décisions du Conseil.",
+      "etat": "contraire",
+      "constat": "La défaite de Viktor Orbán en avril 2026 retire au Conseil le principal allié de Moscou dans l'Union, qui bloquait notamment un prêt de 90 milliards d'euros à l'Ukraine.",
+      "sources": ["aljazeera-2026-hongrie"]
+    },
+    {
+      "id": "U5",
+      "famille": "union",
+      "pole": "se-divise",
+      "scenarios": ["cheval-de-troie", "ville-ouverte"],
+      "libelle": "Soutien déclaré de puissances étrangères à des forces politiques européennes",
+      "signal": "Doctrines, financements ou campagnes de soutien à des partis hostiles aux politiques communes.",
+      "seuil": "Financement ou coordination documentés d'une campagne électorale européenne par un État tiers.",
+      "ouRegarder": "Documents stratégiques publics, enquêtes de presse, rapports du SEAE.",
+      "etat": "observe",
+      "constat": "La stratégie de sécurité nationale américaine de décembre 2025 prône de « cultiver la résistance » à la trajectoire actuelle de l'Europe au sein des nations européennes.",
+      "sources": ["irishtimes-2025-nss"]
+    },
+    {
+      "id": "U6",
+      "famille": "union",
+      "pole": "se-divise",
+      "scenarios": ["cheval-de-troie", "ville-ouverte"],
+      "libelle": "Élections européennes et belges de 2029",
+      "signal": "Campagnes d'ingérence documentées, poids des forces hostiles aux politiques communes.",
+      "seuil": "Ingérence attribuée ayant pesé sur un résultat ou provoqué sa contestation.",
+      "ouRegarder": "Bilans du SEAE, du Centre pour la résilience démocratique et du Conseil national de sécurité.",
+      "etat": "a-venir",
+      "constat": "Scrutins prévus en 2029. Le SEAE estime que les élections resteront des cibles clés de la manipulation russe.",
+      "sources": ["cdr-2026-calendrier", "eeas-2026-fimi"]
+    },
+    {
+      "id": "U7",
+      "famille": "union",
+      "pole": "se-divise",
+      "scenarios": ["cheval-de-troie"],
+      "libelle": "Espionnage d'États membres contre les institutions",
+      "signal": "Nouvelles révélations d'activités de services d'États membres visant les institutions de l'Union.",
+      "seuil": "Affaire établie par une enquête interne ou judiciaire.",
+      "ouRegarder": "Enquêtes internes de la Commission, presse d'investigation.",
+      "etat": "absent",
+      "constat": "Dernière affaire publique : le réseau hongrois à la Commission (faits de 2012 à 2018, révélés en 2025). Aucune nouvelle affaire documentée depuis.",
+      "sources": ["direkt36-2025-hongrie"]
+    },
+    {
+      "id": "U8",
+      "famille": "union",
+      "pole": "se-divise",
+      "scenarios": ["cheval-de-troie", "ville-ouverte"],
+      "libelle": "Immunités et enquêtes au Parlement européen",
+      "signal": "Refus de lever l'immunité d'eurodéputés visés par des enquêtes de corruption ou d'ingérence.",
+      "seuil": "Enquête majeure bloquée par un refus de levée d'immunité.",
+      "ouRegarder": "Votes de la commission des affaires juridiques et de la plénière.",
+      "etat": "partiel",
+      "constat": "Dans l'affaire Huawei, le Parlement a protégé des eurodéputés en juin 2026, puis autorisé les poursuites contre l'un d'eux.",
+      "sources": ["tnw-2026-huawei", "eunews-2026-huawei"]
+    },
+    {
+      "id": "M1",
+      "famille": "menace",
+      "scenarios": ["europe-seule", "ville-ouverte"],
+      "libelle": "Agressions russes contre le territoire de l'Alliance",
+      "signal": "Incursions de missiles ou de drones, sabotages, tentatives d'assassinat attribuées.",
+      "seuil": "Action militaire délibérée contre un Allié.",
+      "ouRegarder": "Déclarations de l'OTAN, évaluations des services nordiques et baltes.",
+      "etat": "partiel",
+      "constat": "Des missiles de croisière russes sont entrés en Pologne ; des Alliés accusent Moscou d'incendies, de sabotages et de tentatives d'assassinat. Le renseignement militaire danois juge « faible mais croissant » le risque d'une attaque limitée.",
+      "sources": ["aljazeera-2026-rubio", "euronews-2026-ddis"]
+    },
+    {
+      "id": "M2",
+      "famille": "menace",
+      "scenarios": ["europe-seule", "ville-ouverte"],
+      "libelle": "Sabotage de l'industrie de défense et des infrastructures",
+      "signal": "Hausse des actes de sabotage attribués en Europe ; recrutement d'exécutants par les réseaux sociaux.",
+      "seuil": "Sabotage réussi contre une infrastructure critique ou un site de défense en Belgique.",
+      "ouRegarder": "Rapports de la VSSE et du SGRS, parquet fédéral, bases de données d'instituts de recherche.",
+      "etat": "observe",
+      "constat": "Le CSIS recense 3 sabotages russes en Europe en 2022, 12 en 2023 et 34 en 2024 ; les services danois signalent en 2026 des préparatifs contre l'industrie de défense danoise et le recrutement de citoyens ordinaires en ligne.",
+      "sources": ["csis-2025-shadow-war", "euronews-2026-ddis"]
+    },
+    {
+      "id": "M3",
+      "famille": "menace",
+      "scenarios": ["bastion", "europe-seule", "ville-ouverte"],
+      "libelle": "Drones au-dessus des sites sensibles belges",
+      "signal": "Nouvelles vagues de survols de casernes, d'aéroports et d'infrastructures critiques.",
+      "seuil": "Attribution publique à un État, ou drone armé.",
+      "ouRegarder": "Rapports annuels du SGRS et de la VSSE, communiqués de la Défense.",
+      "etat": "partiel",
+      "constat": "Vague de signalements à l'automne 2025 ; le SGRS y voit des opérations planifiées et coordonnées, sans élément matériel permettant une attribution.",
+      "sources": ["sgrs-ra-2025", "vsse-ir-2025"]
+    },
+    {
+      "id": "M4",
+      "famille": "menace",
+      "scenarios": ["europe-seule", "ville-ouverte"],
+      "libelle": "Pression sur Euroclear et les avoirs gelés",
+      "signal": "Procédures étrangères, cyberattaques, pressions politiques pour restituer ou utiliser les avoirs.",
+      "seuil": "Saisie d'actifs d'Euroclear à l'étranger, incident opérationnel majeur ou décision politique de restitution.",
+      "ouRegarder": "Résultats semestriels d'Euroclear, Tribunal de l'UE, décisions du Conseil.",
+      "etat": "observe",
+      "constat": "Environ 202 milliards d'euros d'avoirs russes immobilisés ; un tribunal de Moscou a condamné Euroclear à plus de 18 000 milliards de roubles en mai 2026, jugement confirmé en appel en juillet.",
+      "sources": ["bankinglaw-2026-euroclear"]
+    },
+    {
+      "id": "M5",
+      "famille": "menace",
+      "scenarios": ["bastion", "europe-seule"],
+      "libelle": "Espionnage visant la défense et la technologie en Belgique",
+      "signal": "Arrestations ou poursuites dans l'industrie de défense, les quartiers généraux militaires et les laboratoires.",
+      "seuil": "Condamnation, ou affaire touchant un programme européen de défense.",
+      "ouRegarder": "Parquet fédéral, rapports de la VSSE et du SGRS.",
+      "etat": "observe",
+      "constat": "En 2026, une stagiaire du SHAPE et un ancien chercheur de BelGaN sont poursuivis pour espionnage présumé ; ils sont présumés innocents.",
+      "sources": ["lalibre-2026-shape", "euronews-2026-belgan"]
+    },
+    {
+      "id": "M6",
+      "famille": "menace",
+      "scenarios": ["bastion", "cheval-de-troie", "ville-ouverte"],
+      "libelle": "Approches d'élus locaux",
+      "signal": "Avertissements de la VSSE à des mandataires communaux, invitations et voyages payés, jumelages instrumentalisés.",
+      "seuil": "Affaire judiciaire visant un mandataire local pour ingérence.",
+      "ouRegarder": "Rapports de la VSSE, enquêtes de presse, presse locale.",
+      "etat": "partiel",
+      "constat": "Le cas de Huy (faits vers 2020, révélés en 2025) montre l'approche d'un élu local par un contact chinois ; la VSSE l'a averti, aucune poursuite n'a été engagée et l'intéressé nie tout rapport compromettant.",
+      "sources": ["lavenir-2025-huy", "bt-2025-huy"]
+    },
+    {
+      "id": "M7",
+      "famille": "menace",
+      "scenarios": ["cheval-de-troie", "ville-ouverte"],
+      "libelle": "Manipulation de l'information assistée par l'IA",
+      "signal": "Part croissante des incidents utilisant des contenus générés ; fausses vidéos de responsables.",
+      "seuil": "Fausse vidéo ou faux document ayant pesé sur un scrutin belge.",
+      "ouRegarder": "Rapports annuels du SEAE, EDMO, régulateurs des médias.",
+      "etat": "observe",
+      "constat": "Sur 540 incidents recensés par le SEAE en 2025, 27 % impliquaient des techniques liées à l'IA (147 cas, contre 41 en 2024).",
+      "sources": ["eeas-2026-fimi"]
+    },
+    {
+      "id": "C1",
+      "famille": "capacite",
+      "scenarios": [],
+      "libelle": "Stratégie nationale contre la corruption et l'ingérence",
+      "signal": "Adoption d'une stratégie fondée sur une évaluation des risques, avec une structure de coordination interfédérale.",
+      "seuil": "Stratégie publiée avant l'échéance européenne de mai 2029.",
+      "ouRegarder": "Moniteur belge, rapport annuel de la Commission sur l'État de droit.",
+      "etat": "absent",
+      "constat": "La Commission relève l'absence de stratégie anticorruption d'ensemble et de structure nationale de coordination ; la directive 2026/1021 impose une stratégie nationale dans les trois ans.",
+      "sources": ["ce-rol-2026-be", "eucrim-2026-directive"],
+      "reco": "R1"
+    },
+    {
+      "id": "C2",
+      "famille": "capacite",
+      "scenarios": [],
+      "libelle": "Briefings de sécurité des mandataires",
+      "signal": "Sensibilisation préventive et annuelle de tous les mandataires et de leurs collaborateurs.",
+      "seuil": "Briefings proposés aux candidats avant les communales de 2030.",
+      "ouRegarder": "Rapports du Comité R, réponses aux questions parlementaires.",
+      "etat": "absent",
+      "constat": "Le Comité R a recommandé ces briefings en 2024, dans un délai de six mois ; leur mise en œuvre n'est pas documentée publiquement.",
+      "sources": ["comiter-ingerence-fin"],
+      "reco": "R6"
+    },
+    {
+      "id": "C3",
+      "famille": "capacite",
+      "scenarios": [],
+      "libelle": "Moyens de la chaîne répressive",
+      "signal": "Création de la section financière du parquet fédéral, renfort de l'OCRC, publication d'un tableau de bord.",
+      "seuil": "Effectifs publiés et premiers jugements fondés sur l'incrimination d'ingérence de 2024.",
+      "ouRegarder": "Budgets de la Justice, rapports de l'OCDE et du GAFI.",
+      "etat": "partiel",
+      "constat": "Une section financière du parquet fédéral est en projet ; l'OCDE et le GAFI relèvent un manque de moyens persistant.",
+      "sources": ["ce-rol-2026-be", "ocde-2025-phase4-cp", "gafi-2025-belgique"],
+      "reco": "R5"
+    },
+    {
+      "id": "C4",
+      "famille": "capacite",
+      "scenarios": [],
+      "libelle": "Filtrage des investissements étrangers",
+      "signal": "Examens menés, conditions imposées, refus motivés.",
+      "seuil": "Rapport annuel public et refus confirmés en recours.",
+      "ouRegarder": "Rapports du Comité de filtrage interfédéral.",
+      "etat": "observe",
+      "constat": "191 investissements examinés en un an ; premier refus en août 2026 (rachat de l'hélicoptériste NHV par un groupe chinois).",
+      "sources": ["dh-2026-ide-rapport", "dh-2026-nhv"]
+    },
+    {
+      "id": "C5",
+      "famille": "capacite",
+      "scenarios": [],
+      "libelle": "Migration post-quantique de l'État et des infrastructures critiques",
+      "signal": "Plan national publié, inventaire des systèmes, calendrier de migration.",
+      "seuil": "Infrastructures critiques migrées fin 2030, comme le demande la feuille de route européenne.",
+      "ouRegarder": "Centre pour la cybersécurité Belgique (CCB), Commission européenne.",
+      "etat": "absent",
+      "constat": "La feuille de route européenne demande d'engager la transition fin 2026 ; aucun plan belge public n'a été identifié par 1007 au 5 décembre 2026.",
+      "sources": ["ce-2025-pqc"]
+    },
+    {
+      "id": "C6",
+      "famille": "capacite",
+      "scenarios": [],
+      "libelle": "Protection des scrutins de 2029 et 2030",
+      "signal": "Cellule électorale permanente, exercice préalable, bilan public après chaque scrutin.",
+      "seuil": "Bilan public des élections de 2029 publié avant les communales de 2030.",
+      "ouRegarder": "Conseil national de sécurité, VSSE, Centre de crise.",
+      "etat": "partiel",
+      "constat": "Avant les élections de 2024, le Conseil national de sécurité a mis en garde contre des tentatives d'ingérence ; le dispositif et son bilan ne sont pas publics, à notre connaissance.",
+      "sources": ["vrt-2024-cns-elections"],
+      "reco": "R12"
+    }
+  ],
+  "notesRobustesse": {
+    "decisive": { "label": "Décisive", "symbole": "●●", "desc": "Réduit fortement une vulnérabilité centrale de ce futur." },
+    "utile": { "label": "Utile", "symbole": "●", "desc": "Réduit la vulnérabilité, sans être centrale." },
+    "faible": { "label": "Peu d'effet", "symbole": "○", "desc": "Ne répond pas au problème principal de ce futur." },
+    "adapter": { "label": "À adapter", "symbole": "△", "desc": "Dépend d'un partenaire défaillant ou risque un effet pervers dans ce futur." }
+  },
+  "robustesse": [
+    { "id": "R1", "titre": "Stratégie nationale contre la corruption et l'ingérence", "notes": { "bastion": "utile", "cheval-de-troie": "decisive", "europe-seule": "utile", "ville-ouverte": "decisive" }, "commentaire": "Sa valeur augmente quand l'Union ne protège plus : elle donne à la Belgique un cadre propre." },
+    { "id": "R2", "titre": "Registre de transparence fédéral unique", "notes": { "bastion": "utile", "cheval-de-troie": "decisive", "europe-seule": "utile", "ville-ouverte": "decisive" }, "commentaire": "Couvre ce que la directive européenne laissera de côté : l'influence exercée pour des États membres." },
+    { "id": "R3", "titre": "Règles de portes tournantes", "notes": { "bastion": "utile", "cheval-de-troie": "decisive", "europe-seule": "decisive", "ville-ouverte": "utile" }, "commentaire": "Indispensable quand l'industrie de défense recrute massivement dans les administrations." },
+    { "id": "R4", "titre": "Déclarations de patrimoine vérifiables", "notes": { "bastion": "utile", "cheval-de-troie": "decisive", "europe-seule": "utile", "ville-ouverte": "utile" }, "commentaire": "Surtout utile contre la corruption de décideurs, cœur du scénario « cheval de Troie »." },
+    { "id": "R5", "titre": "Moyens de la chaîne répressive et tableau de bord", "notes": { "bastion": "decisive", "cheval-de-troie": "decisive", "europe-seule": "decisive", "ville-ouverte": "decisive" }, "commentaire": "La plus robuste : sans enquêteurs ni jugements, aucun futur n'est gérable." },
+    { "id": "R6", "titre": "Briefings de sécurité des mandataires (Comité R)", "notes": { "bastion": "decisive", "cheval-de-troie": "decisive", "europe-seule": "utile", "ville-ouverte": "decisive" }, "commentaire": "Répond au report de la menace vers les élus locaux, avant les communales de 2030." },
+    { "id": "R7", "titre": "Suivre l'argent autour des élus", "notes": { "bastion": "utile", "cheval-de-troie": "decisive", "europe-seule": "utile", "ville-ouverte": "decisive" }, "commentaire": "Vise les voyages, fondations et cryptoactifs, canaux privilégiés de l'influence de l'intérieur." },
+    { "id": "R8", "titre": "Protéger les agents exposés et l'intégrité portuaire", "notes": { "bastion": "decisive", "cheval-de-troie": "utile", "europe-seule": "decisive", "ville-ouverte": "decisive" }, "commentaire": "Les ports et la logistique sont des cibles dans tous les futurs où la menace devient physique." },
+    { "id": "R9", "titre": "Cadre commun de sécurité du savoir", "notes": { "bastion": "decisive", "cheval-de-troie": "utile", "europe-seule": "decisive", "ville-ouverte": "utile" }, "commentaire": "Décisive quand la recherche de défense européenne s'accélère." },
+    { "id": "R10", "titre": "Point de contact contre la répression transnationale", "notes": { "bastion": "utile", "cheval-de-troie": "utile", "europe-seule": "utile", "ville-ouverte": "decisive" }, "commentaire": "Devient central quand les services belges, saturés, ne peuvent plus suivre les diasporas ciblées." },
+    { "id": "R11", "titre": "Transparence des financements des cultes plutôt qu'interdictions", "notes": { "bastion": "decisive", "cheval-de-troie": "utile", "europe-seule": "utile", "ville-ouverte": "adapter" }, "commentaire": "Antidote à la sur-sécurisation du « bastion » ; sous pression extrême, la tentation de l'interdiction reviendra et devra rester étayée." },
+    { "id": "R12", "titre": "Régulateurs des médias et cellule électorale permanente", "notes": { "bastion": "utile", "cheval-de-troie": "decisive", "europe-seule": "utile", "ville-ouverte": "decisive" }, "commentaire": "Échéance concrète : les scrutins de 2029 et 2030." },
+    { "id": "R13", "titre": "Rapport public annuel sur l'ingérence", "notes": { "bastion": "decisive", "cheval-de-troie": "utile", "europe-seule": "utile", "ville-ouverte": "utile" }, "commentaire": "Contrepoids démocratique d'une sécurisation renforcée." }
+  ],
+  "pistes": [
+    { "id": "P1", "titre": "Plan de continuité du renseignement", "texte": "Préparer la perte partielle du partage de renseignement américain : cartographier les dépendances, renforcer les échanges avec les services européens voisins et avec les structures d'analyse de l'Union.", "notes": { "bastion": "faible", "cheval-de-troie": "faible", "europe-seule": "decisive", "ville-ouverte": "decisive" } },
+    { "id": "P2", "titre": "Protéger les scrutins de 2029 et 2030", "texte": "Exercice d'ingérence électorale avant 2029, protocole d'attribution rapide avec le Centre européen pour la résilience démocratique, briefings proposés aux candidats communaux avant octobre 2030.", "notes": { "bastion": "utile", "cheval-de-troie": "decisive", "europe-seule": "utile", "ville-ouverte": "decisive" } },
+    { "id": "P3", "titre": "Migration post-quantique avant 2030", "texte": "Inventorier les systèmes de l'État et des infrastructures critiques et suivre la feuille de route européenne, pour que des communications interceptées aujourd'hui ne deviennent pas lisibles demain.", "notes": { "bastion": "decisive", "cheval-de-troie": "utile", "europe-seule": "decisive", "ville-ouverte": "decisive" } },
+    { "id": "P4", "titre": "Intégrité de l'effort de défense", "texte": "Contrôles d'intégrité des marchés de défense, filtrage de sécurité des sous-traitants, avis publiés sur les passages entre administration et industrie de défense.", "notes": { "bastion": "decisive", "cheval-de-troie": "utile", "europe-seule": "decisive", "ville-ouverte": "utile" } },
+    { "id": "P5", "titre": "Exercice national de crise hybride à Bruxelles", "texte": "Tester ensemble Conseil national de sécurité, entités fédérées, zone de police unique (2028), communes et institutions internationales face à une crise combinant sabotage, désinformation et cyberattaque.", "notes": { "bastion": "utile", "cheval-de-troie": "utile", "europe-seule": "decisive", "ville-ouverte": "decisive" } }
+  ]
+}

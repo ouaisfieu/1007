@@ -71,6 +71,17 @@ Autres shortcodes : `{% encadre "info|attention|reflexion", "Titre" %}…{% ende
 
 Le validateur vérifie la présence des champs, l'existence de la fiche et celle des sources.
 
+## Mettre à jour la prospective (scénarios 2030)
+
+Tout est dans `src/_data/prospective.json` ; les pages de `src/prospective/` le lisent.
+
+- **Relire un indicateur** : modifier `etat` (`observe`, `partiel`, `absent`, `contraire`, `a-venir`), `constat` et `sources` (identifiants de `sources.json`), puis la date `dateReference`. Un état autre que `absent` ou `a-venir` doit être sourcé.
+- **Ajouter un indicateur** : champs `id`, `famille` (`alliance`, `union`, `menace`, `capacite`), `pole` pour les deux axes, `scenarios`, `libelle`, `signal`, `seuil`, `ouRegarder`, `etat`, `constat`, `sources`.
+- **Si un seuil est franchi** : réviser le scénario concerné et les jugements clés de `src/prospective/index.njk`.
+- **Règle propre à la rubrique** : les récits datés après la date de référence sont des fictions encadrées (`{% encadre "recit", "…" %}`) qui ne prêtent aucun acte à une personne réelle ; les faits qui les rendent plausibles sont sourcés comme partout ailleurs.
+
+Le validateur vérifie les quadrants, les pôles, les états, les scénarios et les sources.
+
 ## Ajouter un événement ou un lieu
 
 - `src/_data/chronologie.json` : garder l'ordre chronologique ; `categorie` et `statut` doivent exister dans `site.json`.

@@ -1,0 +1,13 @@
+{#- Matrice des quatre scénarios (données : src/_data/prospective.json).
+    Sortie sans ligne vide pour pouvoir être incluse dans un fichier Markdown.
+    Variable facultative : scenarioCourant (identifiant du scénario mis en évidence). -#}
+{%- set ax = prospective.axes -%}
+<figure class="futurs"><div class="futurs__grille">
+<p class="futurs__entete futurs__entete--col" style="grid-area: col-tient"><span>Axe 1</span>Le parapluie euro-atlantique <strong>{{ ax.alliance.poles["tient"].label }}</strong></p>
+<p class="futurs__entete futurs__entete--col" style="grid-area: col-se-fissure"><span>Axe 1</span>Le parapluie euro-atlantique <strong>{{ ax.alliance.poles["se-fissure"].label }}</strong></p>
+<p class="futurs__entete futurs__entete--lig" style="grid-area: lig-se-protege"><span>Axe 2</span>L'Union <strong>{{ ax.union.poles["se-protege"].label }}</strong></p>
+<p class="futurs__entete futurs__entete--lig" style="grid-area: lig-se-divise"><span>Axe 2</span>L'Union <strong>{{ ax.union.poles["se-divise"].label }}</strong></p>
+{%- for s in prospective.scenarios %}{% set t = (1 if s.alliance == "se-fissure" else 0) + (1 if s.union == "se-divise" else 0) %}
+<a class="futurs__case" style="grid-area: {{ s.alliance }}-{{ s.union }}; --t: {{ t }}" href="{{ s.url }}"{% if s.id == scenarioCourant %} aria-current="page"{% endif %}><span class="futurs__code">{{ s.code }}</span><strong class="futurs__nom">{{ s.titre }}</strong><span class="futurs__hyp">Parapluie : {{ ax.alliance.poles[s.alliance].label }} · Union : {{ ax.union.poles[s.union].label }}</span><span class="futurs__accroche">{{ s.accroche }}</span><span class="futurs__menace">Menace pour Bruxelles : {{ s.menace | lower }}</span></a>
+{%- endfor %}
+</div><figcaption>Les deux incertitudes critiques retenues forment quatre futurs contrastés. La teinte indique l'intensité de la menace pour Bruxelles dans chaque futur, pas sa probabilité.</figcaption></figure>

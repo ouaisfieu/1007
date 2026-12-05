@@ -1,0 +1,8 @@
+{
+  "layout": "layouts/fiche.njk",
+  "type": "prospective",
+  "surtitre": "Prospective · Bruxelles 2030",
+  "projection": true,
+  "horizon": "2030",
+  "marquage": "NON CLASSIFIÉ — SOURCES OUVERTES — PROJECTION 2030"
+}

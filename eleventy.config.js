@@ -122,6 +122,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("where", (arr = [], key, val) => arr.filter((x) => x[key] === val));
   eleventyConfig.addFilter("sortBy", (arr = [], key) => [...arr].sort((a, b) => String(a[key]).localeCompare(String(b[key]), "fr")));
 
+  // ---- Prospective --------------------------------------------------------
+  // {{ notes | compterNotes("decisive") }} : nombre de futurs où une mesure obtient
+  // l'une des notes demandées (test de robustesse, src/_data/prospective.json).
+  eleventyConfig.addFilter("compterNotes", (notes = {}, ...valeurs) =>
+    Object.values(notes).filter((v) => valeurs.includes(v)).length
+  );
+
   // ---- Matrice de vulnérabilité ------------------------------------------
   // Score = exposition + fragilité + (6 − capacité de réponse), de 3 à 15.
   // Les seuils sont une convention de lecture de 1007, pas une norme.
