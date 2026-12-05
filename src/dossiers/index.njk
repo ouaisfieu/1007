@@ -1,0 +1,20 @@
+---
+title: "Dossiers"
+layout: layouts/base.njk
+description: "Les affaires d'espionnage, d'interception et d'ingérence liées à Bruxelles, documentées et qualifiées."
+---
+<header class="hero">
+  <p class="fiche__surtitre">Dossiers</p>
+  <h1>Les affaires</h1>
+  <p class="chapo">Chaque dossier distingue les faits établis, ce qui reste allégué, et une lecture « renseignement » avec des jugements explicitement qualifiés. Les statuts sont définis dans la <a href="/a-propos/#statuts">charte</a>.</p>
+</header>
+<ul class="grille">
+{% for p in collections.dossiers %}
+  <li><a class="carte-item" href="{{ p.url }}">
+    <span class="meta">{{ p.data.periode }}</span>
+    <h3>{{ p.data.title }}</h3>
+    <p>{{ p.data.description }}</p>
+    <span><span class="badge badge--statut-{{ p.data.statut }}">{{ site.statuts[p.data.statut].label }}</span></span>
+  </a></li>
+{% endfor %}
+</ul>

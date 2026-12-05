@@ -1,0 +1,38 @@
+---
+title: "Chronologie"
+layout: layouts/base.njk
+description: "Les affaires, lois et décisions qui jalonnent l'histoire récente du renseignement à Bruxelles, filtrables par type et par statut."
+---
+<header class="hero">
+  <p class="fiche__surtitre">Chronologie</p>
+  <h1>Trente ans d'espionnage et de contre-espionnage à Bruxelles</h1>
+  <p class="chapo">{{ chronologie.length }} événements sourcés. Filtrez par catégorie ou par acteur ; chaque entrée indique le statut de l'information et renvoie à ses sources.</p>
+</header>
+
+<div class="filtres" role="group" aria-label="Filtrer par catégorie">
+  <button type="button" data-cat="" aria-pressed="true">Tout</button>
+  {% for cle, label in site.categories %}<button type="button" data-cat="{{ cle }}" aria-pressed="false">{{ label }}</button>{% endfor %}
+</div>
+<div class="filtres">
+  <label>Acteur :
+    <select id="filtre-acteur"><option value="">Tous</option></select>
+  </label>
+  <label><input type="checkbox" id="filtre-ordre"> Plus récent d'abord</label>
+  <span id="compte" aria-live="polite"></span>
+</div>
+
+<ol class="frise" id="frise">
+{% for e in chronologie %}
+  <li data-cat="{{ e.categorie }}" data-acteurs="{{ e.acteurs | join('|') }}">
+    <time datetime="{{ e.date }}">{{ e.date | dateFr }}</time>
+    · <span class="badge">{{ site.categories[e.categorie] }}</span>
+    <span class="badge badge--statut-{{ e.statut }}" title="{{ site.statuts[e.statut].desc }}">{{ site.statuts[e.statut].label }}</span>
+    <h3>{% if e.lien %}<a href="{{ e.lien }}">{{ e.titre }}</a>{% else %}{{ e.titre }}{% endif %}</h3>
+    <p>{{ e.resume }}</p>
+    <p class="src">Sources :
+      {% for id in e.sources %}{% set s = id | sourceById %}<a href="{{ s.url }}" rel="noopener external">{{ s.court }}</a> <span class="badge badge--fiab-{{ s.fiabilite }}">{{ s.fiabilite }}</span>{% if not loop.last %} · {% endif %}{% endfor %}
+    </p>
+  </li>
+{% endfor %}
+</ol>
+<script src="/assets/js/chronologie.js" defer></script>

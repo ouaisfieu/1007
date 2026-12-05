@@ -1,0 +1,19 @@
+---
+title: "Recherche"
+layout: layouts/base.njk
+pagefindIgnore: true
+excludeFromIndex: true
+---
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<h1>Rechercher</h1>
+<div id="recherche"></div>
+<noscript>La recherche nécessite JavaScript.</noscript>
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    new PagefindUI({ element: "#recherche", showSubResults: true, showImages: false, translations: { placeholder: "Rechercher dans 1007 (ex. : ingérence, Belgacom, VSSE)…", zero_results: "Aucun résultat pour [SEARCH_TERM]" } });
+    const q = new URLSearchParams(location.search).get("q");
+    if (q) { const i = document.querySelector("#recherche input"); if (i) { i.value = q; i.dispatchEvent(new Event("input")); } }
+  });
+</script>
+<p><small>Recherche fournie par <a href="https://pagefind.app/">Pagefind</a>, entièrement locale : aucune requête n'est envoyée à un serveur tiers.</small></p>

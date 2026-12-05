@@ -1,0 +1,43 @@
+---
+title: "Briefing"
+layout: layouts/base.njk
+---
+<section class="hero">
+  <p class="fiche__ref">1007/BRIEFING · mis à jour le 5 décembre 2026</p>
+  <h1>Bruxelles, carrefour du renseignement</h1>
+  <p class="chapo">Capitale de l'Union européenne, siège de l'OTAN, ville de diplomates, de lobbyistes et d'infrastructures mondiales : Bruxelles est l'une des cibles prioritaires des services étrangers en Europe. <strong>1007</strong> documente les affaires, explique le cadre et les méthodes, et produit ses propres analyses, en sources ouvertes et avec les standards d'un service d'analyse.</p>
+</section>
+
+<div class="compteurs">
+  <div><strong>{{ collections.dossiers.length }}</strong><span>dossiers documentés</span></div>
+  <div><strong>{{ chronologie.length }}</strong><span>événements datés</span></div>
+  <div><strong>{{ sources | dictsort | length }}</strong><span>sources ouvertes citées</span></div>
+  <div><strong>{{ collections.analyses.length }}</strong><span>analyses originales</span></div>
+</div>
+
+<h2>Jugements clés du moment</h2>
+<div class="prose">
+{% jugement "presque-certain", "elevee", "JC1" %}<p>Bruxelles est l'une des <strong>cibles prioritaires</strong> du renseignement étranger en Europe, en raison d'une concentration de cibles sans équivalent.</p>{% endjugement %}
+{% jugement "tres-probable", "moderee", "JC3" %}<p>La menace est <strong>multidirectionnelle</strong> : adversaires, mais aussi alliés, États membres et intérêts privés.</p>{% endjugement %}
+{% jugement "probable", "moderee", "JC4" %}<p>Le centre de gravité visible s'est déplacé de l'<strong>espionnage</strong> vers l'<strong>ingérence</strong> par intermédiaires.</p>{% endjugement %}
+<p><a href="/analyses/nid-d-espions/">Lire l'évaluation complète →</a></p>
+</div>
+
+<h2>Explorer</h2>
+<ul class="grille">
+  <li><a class="carte-item" href="/dossiers/"><span class="meta">Dossiers</span><h3>Les affaires</h3><p>Justus Lipsius, Belgacom, Qatargate, Voice of Europe, réseau hongrois… faits établis et lecture renseignement.</p></a></li>
+  <li><a class="carte-item" href="/analyses/"><span class="meta">Analyses</span><h3>Production originale</h3><p>Évaluations, notes transversales, angles morts, guide de vigilance.</p></a></li>
+  <li><a class="carte-item" href="/chronologie/"><span class="meta">Chronologie</span><h3>Trente ans de faits</h3><p>Une frise filtrable, chaque événement qualifié et sourcé.</p></a></li>
+  <li><a class="carte-item" href="/carte/"><span class="meta">Carte</span><h3>Géographie d'un carrefour</h3><p>Institutions, lieux d'affaires, tribunaux, sur une carte interactive.</p></a></li>
+  <li><a class="carte-item" href="/cadre-legal/"><span class="meta">Cadre légal</span><h3>Ce que la loi permet</h3><p>Lois organiques, méthodes de recueil, nouvelles incriminations, immunités.</p></a></li>
+  <li><a class="carte-item" href="/acteurs/"><span class="meta">Acteurs</span><h3>Qui fait quoi</h3><p>VSSE, SGRS, Comité R, OCAM, INTCEN, OTAN.</p></a></li>
+  <li><a class="carte-item" href="/methode/"><span class="meta">Méthode</span><h3>Penser comme un analyste</h3><p>Cycle, cotation des sources, probabilités, biais, hypothèses concurrentes.</p></a></li>
+  <li><a class="carte-item" href="/outils/"><span class="meta">Outils</span><h3>S'exercer</h3><p>Calibrer ses probabilités, coter une source, résoudre un cas fictif.</p></a></li>
+</ul>
+
+<h2>Derniers dossiers</h2>
+<ul class="grille">
+{% for p in collections.dossiers | head(3) %}
+  <li><a class="carte-item" href="{{ p.url }}"><span class="meta">{{ p.data.periode }}</span><h3>{{ p.data.title }}</h3><p>{{ p.data.description }}</p></a></li>
+{% endfor %}
+</ul>

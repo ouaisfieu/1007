@@ -1,0 +1,16 @@
+---
+title: "Méthodologie"
+layout: layouts/base.njk
+description: "Les outils intellectuels d'un analyste du renseignement, appliqués aux affaires bruxelloises."
+---
+<header class="hero">
+  <p class="fiche__surtitre">Méthodologie</p>
+  <h1>Penser comme un analyste</h1>
+  <p class="chapo">Le renseignement n'est pas une collection de secrets, c'est une discipline de raisonnement sous incertitude. Ces fiches présentent les outils que ce site applique à lui-même.</p>
+</header>
+<ul class="grille">
+{% for p in collections.methode %}
+  <li><a class="carte-item" href="{{ p.url }}"><span class="meta">Fiche {{ loop.index }}</span><h3>{{ p.data.title }}</h3><p>{{ p.data.description }}</p></a></li>
+{% endfor %}
+  <li><a class="carte-item" href="/a-propos/"><span class="meta">Charte</span><h3>Notre charte éditoriale</h3><p>Comment ce site note ses sources, qualifie ses faits et formule ses jugements.</p></a></li>
+</ul>

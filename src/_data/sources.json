@@ -1,0 +1,515 @@
+{
+  "vsse-ir-2024": {
+    "court": "VSSE 2024",
+    "titre": "Intelligence Report 2024",
+    "editeur": "Sûreté de l'État (VSSE)",
+    "date": "2025",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://vsse.be/sites/default/files/vsse_intelligence_report_2024_en.pdf",
+    "url_alt": "https://vsse.be/sites/default/files/2025-07/vsse_intelligence_report_2024_fr.pdf",
+    "note": "Rapport public annuel du service civil de renseignement belge. Version française disponible (url_alt). Les pages citées renvoient à la version anglaise."
+  },
+  "comiter-ingerence-fin": {
+    "court": "Comité R 2024",
+    "titre": "Enquête de contrôle 2023.310 — la détection de l'ingérence par le financement de partis, d'institutions ou de mandataires",
+    "editeur": "Comité permanent de contrôle des services de renseignement (Comité R)",
+    "date": "2024",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/Rapport_final_TO_2023_Ing%C3%A9rence.pdf",
+    "note": "Version publique d'un rapport de contrôle. Enquête ouverte le 17 avril 2023."
+  },
+  "comiter-legislation": {
+    "court": "Comité R, législation",
+    "titre": "Legislation — textes légaux relatifs aux services de renseignement et à leur contrôle",
+    "editeur": "Comité permanent R",
+    "date": "consulté en 2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.comiteri.be/index.php/en/legislation"
+  },
+  "comiter-codex": {
+    "court": "Codex L.R&S",
+    "titre": "Loi organique des services de renseignement et de sécurité — codex coordonné",
+    "editeur": "Comité permanent R",
+    "date": "version coordonnée",
+    "type": "juridique",
+    "fiabilite": "A",
+    "langue": "nl/fr",
+    "url": "https://www.comiteri.be/images/pdf/wetgeving/WIV_-_LRS_-_codex.pdf"
+  },
+  "loi-mrd-2010": {
+    "court": "Loi MRD 2010",
+    "titre": "Loi du 4 février 2010 relative aux méthodes de recueil des données par les services de renseignement et de sécurité",
+    "editeur": "Moniteur belge (reproduit par Wallex)",
+    "date": "2010-02-04",
+    "type": "juridique",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://wallex.wallonie.be/nl/contents/acts/45/45332/1.html"
+  },
+  "cc-2011-145": {
+    "court": "C. const. 145/2011",
+    "titre": "Arrêt n° 145/2011 (recours contre la loi MRD)",
+    "editeur": "Cour constitutionnelle",
+    "date": "2011",
+    "type": "juridique",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://fr.const-court.be/public/f/2011/2011-145f.pdf"
+  },
+  "rtbf-2023-01-code-penal": {
+    "court": "RTBF, 5 janv. 2023",
+    "titre": "Les espions risquent de plus lourdes peines en Belgique avec le nouveau Code pénal",
+    "editeur": "RTBF",
+    "date": "2023-01-05",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.rtbf.be/article/les-espions-risquent-de-plus-lourdes-peines-en-belgique-avec-le-nouveau-code-penal-11131671"
+  },
+  "rtbf-2024-01-espionnage": {
+    "court": "RTBF, 31 janv. 2024",
+    "titre": "L'espionnage et l'ingérence étrangère vont être davantage punis en Belgique",
+    "editeur": "RTBF",
+    "date": "2024-01-31",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.rtbf.be/article/l-espionnage-et-l-ingerence-etrangere-vont-etre-davantage-punis-en-belgique-11322185"
+  },
+  "lalibre-2024-02-code-penal": {
+    "court": "La Libre, 22 févr. 2024",
+    "titre": "La Chambre adopte la réforme du code pénal",
+    "editeur": "La Libre Belgique",
+    "date": "2024-02-22",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.lalibre.be/belgique/judiciaire/2024/02/22/la-chambre-adopte-la-reforme-du-code-penal-FXSSMHRUCNELXO37AQBGJDO664/"
+  },
+  "justice-reforme-cp": {
+    "court": "SPF Justice, réforme",
+    "titre": "Réforme du Code pénal",
+    "editeur": "SPF Justice",
+    "date": "consulté en 2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.justice.belgium.be/fr/themes/securite_et_criminalite/reforme_du_code_penal"
+  },
+  "statewatch-2003-bugs": {
+    "court": "Statewatch, 2003",
+    "titre": "EU delegations' offices bugged in Brussels HQ",
+    "editeur": "Statewatch",
+    "date": "2003-03",
+    "type": "ong",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.statewatch.org/news/2003/march/eu-delegations-offices-bugged-in-brussels-hq",
+    "note": "Reprend la communication du Conseil et la décision du Conseil Affaires générales du 14 avril 2003."
+  },
+  "irishtimes-2003-bugs": {
+    "court": "Irish Times, 2003",
+    "titre": "Listening devices found in offices of EU states",
+    "editeur": "The Irish Times",
+    "date": "2003-03",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.irishtimes.com/news/listening-devices-found-in-offices-of-eu-states-1.352774"
+  },
+  "swift-press-2006": {
+    "court": "SWIFT, 2006",
+    "titre": "US terrorist financing investigations and the role of SWIFT",
+    "editeur": "SWIFT (communiqué)",
+    "date": "2006",
+    "type": "partie",
+    "fiabilite": "D",
+    "langue": "en",
+    "url": "https://www.swift.com/insights/press-releases/us-terrorist-financing-investigations-and-the-role-of-swift",
+    "note": "Point de vue de l'entreprise concernée : utile pour sa version des faits, à recouper."
+  },
+  "jurist-2006-swift": {
+    "court": "Jurist, nov. 2006",
+    "titre": "EU panel says financial institution broke privacy laws by sharing data with US",
+    "editeur": "JURIST",
+    "date": "2006-11",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.jurist.org/news/2006/11/eu-panel-says-financial-institution/?edition=US"
+  },
+  "pi-swift": {
+    "court": "Privacy International",
+    "titre": "Pulling a Swift one? Bank transfer information sent to U.S. authorities",
+    "editeur": "Privacy International",
+    "date": "s.d.",
+    "type": "ong",
+    "fiabilite": "C",
+    "langue": "en",
+    "url": "https://www.privacyinternational.org/long-read/990/pulling-swift-one-bank-transfer-information-sent-us-authorities",
+    "note": "ONG de défense de la vie privée : analyse engagée, faits documentés."
+  },
+  "lalibre-2013-belgacom": {
+    "court": "La Libre, 21 sept. 2013",
+    "titre": "« Opération socialiste » sur Belgacom",
+    "editeur": "La Libre Belgique",
+    "date": "2013-09-21",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.lalibre.be/international/2013/09/21/operation-socialiste-sur-belgacom-DNK7SNIYEFDXPGIWA2UKFZTTPE/"
+  },
+  "intercept-2018-belgacom": {
+    "court": "The Intercept, 17 févr. 2018",
+    "titre": "Belgian investigation into GCHQ Belgacom hack",
+    "editeur": "The Intercept (Ryan Gallagher)",
+    "date": "2018-02-17",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://theintercept.com/2018/02/17/gchq-belgacom-investigation-europe-hack/"
+  },
+  "wiki-op-socialist": {
+    "court": "Wikipedia, Operation Socialist",
+    "titre": "Operation Socialist",
+    "editeur": "Wikipedia (en)",
+    "date": "consulté en 2026",
+    "type": "encyclopedie",
+    "fiabilite": "C",
+    "langue": "en",
+    "url": "https://en.wikipedia.org/wiki/Operation_Socialist",
+    "note": "Point d'entrée : utiliser ses références primaires plutôt que l'article lui-même."
+  },
+  "rferl-2019-spies": {
+    "court": "RFE/RL, 9 févr. 2019",
+    "titre": "Hundreds Of Chinese, Russian Agents Operating In Brussels",
+    "editeur": "Radio Free Europe / Radio Liberty",
+    "date": "2019-02-09",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.rferl.org/a/hundreds-of-chinese-russia-agents-operating-in-brussels/29760615.html",
+    "note": "Reprend Welt am Sonntag, citant un avertissement du SEAE à ses diplomates. Média financé par le gouvernement américain."
+  },
+  "scmp-2019-spies": {
+    "court": "SCMP, févr. 2019",
+    "titre": "China hits back at European Union's claim it has 250 spies working in Brussels",
+    "editeur": "South China Morning Post",
+    "date": "2019-02",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/2185587/china-hits-back-european-unions-claim-it-has-250-spies-working"
+  },
+  "statewatch-2019-steakhouse": {
+    "court": "Statewatch, févr. 2019",
+    "titre": "'I'll talk, but then I have to call Putin': steakhouse at centre of EU spy alert",
+    "editeur": "Statewatch",
+    "date": "2019-02",
+    "type": "ong",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.statewatch.org/news/2019/february/eu-i-ll-talk-but-then-i-have-to-call-putin-steakhouse-at-centre-of-eu-spy-alert"
+  },
+  "rtbf-nid-espions": {
+    "court": "RTBF, « La Belgique, nid d'espions »",
+    "titre": "La Belgique, nid d'espions ?",
+    "editeur": "RTBF",
+    "date": "s.d.",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.rtbf.be/article/la-belgique-nid-despions-10587265"
+  },
+  "bt-2020-cameron": {
+    "court": "Brussels Times, 20 sept. 2020",
+    "titre": "Head of Brussels think-tank accused of leaking information to Chinese spies",
+    "editeur": "The Brussels Times",
+    "date": "2020-09-20",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://brusselstimes.com/132029/head-of-brussels-think-tank-accused-of-leaking-information-to-chinese-spies",
+    "note": "Reprend De Standaard (17 septembre 2020) et Politico."
+  },
+  "euobs-2020-sabathil": {
+    "court": "EUobserver, janv. 2020",
+    "titre": "China spy suspect worked for EU for 30 years",
+    "editeur": "EUobserver",
+    "date": "2020-01",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://euobserver.com/world/147184"
+  },
+  "ansa-2020-sabathil": {
+    "court": "ANSA, 24 nov. 2020",
+    "titre": "German Federal Prosecutor's Office discontinues preliminary proceedings against former top EU official",
+    "editeur": "ANSA (communiqué)",
+    "date": "2020-11-24",
+    "type": "partie",
+    "fiabilite": "C",
+    "langue": "en",
+    "url": "https://ansa.it/pressrelease/english/2020/11/24/german-federal-prosecutors-office-discontinues-preliminary-proceedings-against-former-top-eu-offici_0d085eff-dd7b-45cb-9271-6a74cd28dc7c.html",
+    "note": "Communiqué de presse diffusé par ANSA pour le compte de la partie concernée."
+  },
+  "belga-2022-expulsions": {
+    "court": "Belga, 29 mars 2022",
+    "titre": "Belgium expels 21 Russian diplomats for espionage",
+    "editeur": "Belga News Agency",
+    "date": "2022-03-29",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.belganewsagency.eu/belgium-expels-21-russian-diplomats-for-espionage"
+  },
+  "lalibre-2022-expulsions": {
+    "court": "La Libre, 29 mars 2022",
+    "titre": "La Belgique expulse 21 diplomates russes pour espionnage et menace sécuritaire",
+    "editeur": "La Libre Belgique",
+    "date": "2022-03-29",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2022/03/29/la-belgique-expulse-21-diplomates-russes-pour-espionnage-et-menace-securitaire-SHTFG3RW6NE5RMNEQZO7CJ5KQQ/"
+  },
+  "reuters-2022-qatar": {
+    "court": "Reuters, 15 déc. 2022",
+    "titre": "EU-Qatar graft scandal uncovered by year-long, pan-Europe probe, Belgium says",
+    "editeur": "Reuters (repris par Stabroek News)",
+    "date": "2022-12-15",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://stabroeknews.com/2022/12/15/news/world/eu-qatar-graft-scandal-uncovered-by-year-long-pan-europe-probe-belgium-says"
+  },
+  "lalibre-2022-qatar-cash": {
+    "court": "La Libre, 13 déc. 2022",
+    "titre": "Corruption au Parlement européen : plus d'un million et demi d'euros cash saisi chez Eva Kaili et un ex-eurodéputé italien",
+    "editeur": "La Libre Belgique",
+    "date": "2022-12-13",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.lalibre.be/international/europe/2022/12/13/corruption-au-parlement-europeen-plus-dun-million-et-demi-deuros-cash-saisi-chez-eva-kaili-et-un-ex-eurodepute-italien-KHBX645DR5DYFEJCI4D75E7JPM/"
+  },
+  "rtbf-2023-qatargate-un-an": {
+    "court": "RTBF, déc. 2023",
+    "titre": "Qatargate : après un an d'enquête, des inculpations mais encore beaucoup de zones d'ombre",
+    "editeur": "RTBF",
+    "date": "2023-12",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.rtbf.be/article/qatargate-apres-un-an-d-enquete-des-inculpations-mais-encore-beaucoup-de-zones-d-ombre-11297103"
+  },
+  "euronews-2025-kaili": {
+    "court": "Euronews, 12 déc. 2025",
+    "titre": "Three years on, former MEP Kaili still awaits trial in case slammed as 'Belgiangate'",
+    "editeur": "Euronews",
+    "date": "2025-12-12",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/news/2025/12/12/three-years-on-former-mep-kaili-still-awaits-trial-in-case-slammed-as-belgiangate"
+  },
+  "rtbf-2023-creyelman": {
+    "court": "RTBF, 15 déc. 2023",
+    "titre": "L'ancien député Vlaams Belang Frank Creyelman piloté par l'espionnage chinois",
+    "editeur": "RTBF",
+    "date": "2023-12-15",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.rtbf.be/article/lancien-depute-vlaams-belang-frank-creyelman-pilote-par-lespionnage-chinois-11301626",
+    "note": "Reprend l'enquête conjointe Financial Times / Le Monde / Der Spiegel."
+  },
+  "vrt-2023-creyelman": {
+    "court": "VRT NWS, 15 déc. 2023",
+    "titre": "Was voormalig Vlaams Parlementslid Frank Creyelman een informant?",
+    "editeur": "VRT NWS",
+    "date": "2023-12-15",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "nl",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/12/15/was-voormalig-vlaams-parlementslid-frank-creyelman-een-informant/"
+  },
+  "euronews-2024-03-voe": {
+    "court": "Euronews, 29 mars 2024",
+    "titre": "European Parliament 'looking into' claims members were paid to spread Russian propaganda",
+    "editeur": "Euronews",
+    "date": "2024-03-29",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/my-europe/2024/03/29/european-parliament-looking-into-claims-members-were-paid-to-spread-russian-propaganda"
+  },
+  "euronews-2024-04-voe": {
+    "court": "Euronews, 12 avr. 2024",
+    "titre": "Belgium investigating Russian influence network suspected of paying EU lawmakers",
+    "editeur": "Euronews",
+    "date": "2024-04-12",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/my-europe/2024/04/12/belgium-investigating-russian-influence-network-suspected-of-paying-eu-lawmakers"
+  },
+  "nbc-2025-jianguo": {
+    "court": "NBC News, 30 sept. 2025",
+    "titre": "Former aide to German far-right lawmaker in the European Parliament is convicted of spying for China",
+    "editeur": "NBC News (AP)",
+    "date": "2025-09-30",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.nbcnews.com/world/europe/former-aide-german-far-right-lawmaker-european-parliament-convicted-sp-rcna234626"
+  },
+  "euronews-2025-03-huawei": {
+    "court": "Euronews, 13 mars 2025",
+    "titre": "Belgian authorities searched Huawei offices in fresh European Parliament corruption probe",
+    "editeur": "Euronews",
+    "date": "2025-03-13",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/my-europe/2025/03/13/belgian-authorities-searched-huawei-offices-in-fresh-european-parliament-corruption-probe"
+  },
+  "euronews-2025-03-huawei-charges": {
+    "court": "Euronews, 18 mars 2025",
+    "titre": "Five people charged in European Parliament corruption probe linked to suspected bribery by Huawei",
+    "editeur": "Euronews",
+    "date": "2025-03-18",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/my-europe/2025/03/18/five-people-charged-in-european-parliament-corruption-probe-linked-to-suspected-bribery-by"
+  },
+  "euronews-2025-10-hongrie": {
+    "court": "Euronews, 9 oct. 2025",
+    "titre": "European Commission probes alleged Hungarian spy network in Brussels",
+    "editeur": "Euronews",
+    "date": "2025-10-09",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.euronews.com/my-europe/2025/10/09/european-commission-probes-alleged-hungarian-spy-network-in-brussels"
+  },
+  "direkt36-2025-hongrie": {
+    "court": "Direkt36/Telex, 10 oct. 2025",
+    "titre": "Inside the Fall of Viktor Orbán's Secret Brussels Spy Network",
+    "editeur": "Direkt36 (publié par Telex), avec Paper Trail Media, Der Spiegel, De Tijd",
+    "date": "2025-10-10",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://telex.hu/direkt36/2025/10/10/inside-the-fall-of-viktor-orbans-secret-brussels-spy-network"
+  },
+  "aljazeera-2021-assadi": {
+    "court": "Al Jazeera, 4 févr. 2021",
+    "titre": "Belgian court jails Iranian diplomat for 20 years over bomb plot",
+    "editeur": "Al Jazeera",
+    "date": "2021-02-04",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://www.aljazeera.com/news/2021/2/4/belgium-court-jails-iranian-diplomat-for-20-years-over-bomb-plot"
+  },
+  "ap-2023-swap": {
+    "court": "AP, 26 mai 2023",
+    "titre": "Belgium, Iran conduct prisoner swap in Oman, freeing aid worker and diplomat convicted in bomb plot",
+    "editeur": "Associated Press (repris par The Washington Times)",
+    "date": "2023-05-26",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "en",
+    "url": "https://m.washingtontimes.com/news/2023/may/26/belgium-iran-conduct-prisoner-swap-in-oman-freeing/"
+  },
+  "lalibre-2026-shape": {
+    "court": "La Libre, 30 juil. 2026",
+    "titre": "La Canadienne, stagiaire au SHAPE, soupçonnée d'espionnage au profit de la Chine",
+    "editeur": "La Libre Belgique",
+    "date": "2026-07-30",
+    "type": "presse",
+    "fiabilite": "B",
+    "langue": "fr",
+    "url": "https://www.lalibre.be/international/europe/2026/07/30/la-canadienne-stagiaire-au-shape-soupconnee-despionnage-au-profit-de-la-chine-PHY3IIIRPNELPA6HYEVBO6CU64/"
+  },
+  "icd-203": {
+    "court": "ICD 203",
+    "titre": "Intelligence Community Directive 203 — Analytic Standards",
+    "editeur": "Office of the Director of National Intelligence (États-Unis)",
+    "date": "2015",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.dni.gov/files/documents/ICD/ICD-203.pdf"
+  },
+  "kent-1964": {
+    "court": "Kent 1964",
+    "titre": "Words of Estimative Probability",
+    "editeur": "Sherman Kent, Studies in Intelligence (CIA), vol. 8 n° 4",
+    "date": "1964",
+    "type": "academique",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf"
+  },
+  "heuer-1999": {
+    "court": "Heuer 1999",
+    "titre": "Psychology of Intelligence Analysis",
+    "editeur": "Richards J. Heuer Jr., Center for the Study of Intelligence (CIA)",
+    "date": "1999",
+    "type": "academique",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf",
+    "note": "Ouvrage de référence sur les biais cognitifs et l'analyse des hypothèses concurrentes (chap. 8)."
+  },
+  "intcen-factsheet": {
+    "court": "EEAS, fiche INTCEN",
+    "titre": "EU INTCEN Fact Sheet",
+    "editeur": "Service européen pour l’action extérieure (reproduit par Statewatch)",
+    "date": "2016",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://www.statewatch.org/media/documents/news/2016/may/eu-intcen-factsheet.pdf",
+    "note": "Document officiel du SEAE publié par Statewatch."
+  },
+  "nato-review-2017": {
+    "court": "NATO Review, 2017",
+    "titre": "L’architecture du renseignement adaptée à la vision d’une seule et même OTAN",
+    "editeur": "NATO Review (Secrétaire général adjoint pour le renseignement et la sécurité)",
+    "date": "2017-09-08",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.nato.int/docu/review/fr/articles/2017/09/08/l-architecture-du-renseignement-adaptee-a-la-vision-d-une-seule-et-meme-otan/index.html"
+  },
+  "comiter-ocam": {
+    "court": "Comité R, OCAM",
+    "titre": "What is the Coordination Unit for Threat Assessment?",
+    "editeur": "Comité permanent R",
+    "date": "consulté en 2026",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://comiteri.be/index.php/en/39-pages-gb/306-what-is-the-coordination-unit-for-threat-assessment"
+  },
+  "vienne-1961": {
+    "court": "Convention de Vienne 1961",
+    "titre": "Convention de Vienne sur les relations diplomatiques (18 avril 1961)",
+    "editeur": "Nations unies, Bibliothèque audiovisuelle de droit international",
+    "date": "1961-04-18",
+    "type": "juridique",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://legal.un.org/avl/pdf/ha/vcdr/vcdr_f.pdf"
+  }
+}

@@ -1,0 +1,16 @@
+---
+title: "Glossaire"
+layout: layouts/base.njk
+description: "Le vocabulaire du renseignement et du contre-espionnage, expliqué simplement."
+---
+<header class="hero">
+  <p class="fiche__surtitre">Glossaire</p>
+  <h1>Les mots du métier</h1>
+  <p class="chapo">{{ glossaire.length }} termes. Dans les pages, les mots soulignés en pointillés affichent leur définition au survol.</p>
+</header>
+<dl class="prose">
+{% for t in glossaire | sortBy("terme") %}
+  <dt id="{{ t.id }}"><strong>{{ t.terme }}</strong></dt>
+  <dd>{{ t.definition }}</dd>
+{% endfor %}
+</dl>

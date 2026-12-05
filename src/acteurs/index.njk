@@ -1,0 +1,18 @@
+---
+title: "Acteurs"
+layout: layouts/base.njk
+description: "Services belges, organes de contrôle, structures de l'UE et de l'OTAN : qui fait quoi dans le renseignement à Bruxelles."
+---
+<header class="hero">
+  <p class="fiche__surtitre">Acteurs</p>
+  <h1>Qui fait quoi ?</h1>
+  <p class="chapo">Les services belges, leur contrôle, et les structures de renseignement des organisations internationales établies à Bruxelles.</p>
+</header>
+<ul class="grille">
+{% for p in collections.acteurs %}
+  <li><a class="carte-item" href="{{ p.url }}"><h3>{{ p.data.title }}</h3><p>{{ p.data.description }}</p></a></li>
+{% endfor %}
+</ul>
+{% encadre "info", "Et les services étrangers ?" %}
+<p>Ce site ne consacre pas de fiche individuelle aux services étrangers : les sources ouvertes fiables sur leur présence à Bruxelles sont trop parcellaires. Leur activité est traitée à travers les <a href="/dossiers/">dossiers</a> et l'<a href="/analyses/nid-d-espions/">évaluation de fond</a>.</p>
+{% endencadre %}
