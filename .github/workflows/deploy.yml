@@ -1,4 +1,7 @@
-name: Construire et déployer
+name: Construire et publier
+
+# Publication sur la branche gh-pages (Settings → Pages → Source : « Deploy from a branch », branche gh-pages, dossier / (root)).
+# Cette méthode ne dépend pas de l'environnement protégé « github-pages ».
 
 on:
   push:
@@ -7,9 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages-${{ github.ref }}
@@ -18,37 +19,27 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      PATH_PREFIX: /1007/
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Configurer GitHub Pages
-        id: pages
-        if: github.event_name != 'pull_request'
-        uses: actions/configure-pages@v5
       - name: Construire le site
         run: npm run build
-        env:
-          PATH_PREFIX: ${{ github.event_name == 'pull_request' && '/1007/' || format('{0}/', steps.pages.outputs.base_path) }}
       - name: Valider sources, données et liens
         run: node scripts/valider.mjs
-        env:
-          PATH_PREFIX: ${{ github.event_name == 'pull_request' && '/1007/' || format('{0}/', steps.pages.outputs.base_path) }}
-      - uses: actions/upload-pages-artifact@v3
+      - name: Publier sur la branche gh-pages
         if: github.event_name != 'pull_request'
-        with:
-          path: _site
-
-  deploy:
-    if: github.event_name != 'pull_request'
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+        working-directory: _site
+        run: |
+          touch .nojekyll
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Publication du site depuis ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
