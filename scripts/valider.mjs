@@ -12,6 +12,7 @@ const sources = lire("src/_data/sources.json");
 const chronologie = lire("src/_data/chronologie.json");
 const lieux = lire("src/_data/lieux.json");
 const site = lire("src/_data/site.json");
+const pays = lire("src/_data/pays.json");
 const quiz = lire("src/_data/quiz.json");
 
 // 1. Sources
@@ -39,7 +40,7 @@ if (dates.join() !== [...dates].sort().join()) err("chronologie : les événemen
 
 // 3. Fiches Markdown : front matter minimal et au moins une source pour les dossiers et analyses
 const fm = (txt) => (txt.match(/^---\n([\s\S]*?)\n---/) || [])[1] || "";
-for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours"]) {
+for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours", "comparer"]) {
   for (const f of readdirSync(join("src", dossier)).filter((f) => f.endsWith(".md"))) {
     const txt = readFileSync(join("src", dossier, f), "utf8");
     const meta = fm(txt);
@@ -49,7 +50,7 @@ for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours"]
       const st = (meta.match(/^statut:\s*(\S+)/m) || [])[1];
       if (!site.statuts[st]) err(`${dossier}/${f} : statut absent ou inconnu`);
     }
-    if (["dossiers", "analyses", "acteurs", "parcours"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
+    if (["dossiers", "analyses", "acteurs", "parcours", "comparer"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
     if (dossier === "parcours") {
       const id = f.replace(/\.md$/, "");
       if (!/^ordre:/m.test(meta)) err(`parcours/${f} : ordre manquant`);
@@ -58,6 +59,20 @@ for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours"]
     }
     for (const m of txt.matchAll(/\{% src "([^"]+)"/g)) if (!sources[m[1]]) err(`${dossier}/${f} : source inconnue ${m[1]}`);
   }
+}
+
+// 3 ter. Grille comparative des modèles nationaux (src/_data/pays.json)
+const CHAMPS_PAYS = ["id", "nom", "url", "famille", "architecture", "controle", "autorisation", "registre", "moyens", "sources"];
+const idsPays = new Set();
+for (const p of pays) {
+  const n = `pays « ${p.nom || p.id} »`;
+  for (const c of CHAMPS_PAYS) if (!p[c] || (Array.isArray(p[c]) && !p[c].length)) err(`${n} : champ « ${c} » manquant`);
+  if (idsPays.has(p.id)) err(`${n} : identifiant en double`);
+  idsPays.add(p.id);
+  if (p.url !== `/comparer/${p.id}/`) err(`${n} : l'URL doit être /comparer/${p.id}/`);
+  if (!existsSync(join("src", "comparer", `${p.id}.md`))) err(`${n} : fiche src/comparer/${p.id}.md introuvable`);
+  for (const id of p.sources || []) if (!sources[id]) err(`${n} : source inconnue ${id}`);
+  if (p.capitaleHote) for (const c of ["ville", "protectionPenale", "posture"]) if (!p.capitaleHote[c]) err(`${n} : capitaleHote.${c} manquant`);
 }
 
 // 3 bis. Quiz du parcours : réponses valides, sources existantes

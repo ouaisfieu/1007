@@ -1,0 +1,142 @@
+[
+  {
+    "id": "belgique",
+    "nom": "Belgique",
+    "url": "/comparer/belgique/",
+    "famille": "Référence · capitale hôte",
+    "architecture": "Deux services : VSSE (civile, Justice) et SGRS (militaire, Défense) ; pas de service extérieur distinct.",
+    "controle": "Comité permanent R, rattaché à la Chambre : 18 agents, 7 commissaires-auditeurs, 6,3 M€ (2024).",
+    "autorisation": "Avis conforme de la Commission BIM (magistrats) pour les méthodes exceptionnelles ; contrôle a posteriori du Comité R.",
+    "registre": "Aucun registre d'influence étrangère identifié ; directive européenne en négociation.",
+    "moyens": "Non publiés : ni budget ni effectifs dans le rapport 2025 de la VSSE.",
+    "capitaleHote": {
+      "ville": "Bruxelles (UE, OTAN)",
+      "protectionPenale": "Oui, depuis 2024 : l'espionnage et l'ingérence visant les institutions internationales établies en Belgique sont punissables.",
+      "posture": "Expulsions massives de diplomates russes : 21 annoncées en 2022, une vingtaine d'autres en 2023 restées discrètes."
+    },
+    "sources": ["comiter-codex", "comiter-ra-2024", "loi-mrd-2010", "vsse-ir-2024", "vsse-ir-2025", "bt-2026-directive", "belga-2022-expulsions", "bt-2025-russes"]
+  },
+  {
+    "id": "france",
+    "nom": "France",
+    "url": "/comparer/france/",
+    "famille": "Grand État voisin",
+    "architecture": "Six services de premier cercle, dont DGSE (extérieur) et DGSI (intérieur) ; coordination nationale rattachée à l'Élysée.",
+    "controle": "Délégation parlementaire au renseignement ; CNCTR (autorité indépendante) : 9 membres, 22 agents, 3,4 M€.",
+    "autorisation": "Avis préalable de la CNCTR sur chaque demande, puis autorisation du Premier ministre : 100 813 demandes en 2025, 0,4 % d'avis défavorables.",
+    "registre": "Oui, depuis le 1er octobre 2025 (HATVP), pour les mandants hors UE.",
+    "moyens": "Budgets des services non documentés ici ; volumes publiés (25 332 personnes surveillées en 2025).",
+    "sources": ["cnctr-ra-2025", "elysee-cnrlt", "hatvp-2025-registre"]
+  },
+  {
+    "id": "pays-bas",
+    "nom": "Pays-Bas",
+    "url": "/comparer/pays-bas/",
+    "famille": "Voisin · capitale hôte",
+    "architecture": "Deux services : AIVD (civil) et MIVD (militaire), régis par une loi commune de 2017.",
+    "controle": "Commission indépendante TIB ; loi de 2017 rejetée par référendum consultatif (2018) puis amendée.",
+    "autorisation": "Avis contraignant de la TIB avant les pouvoirs spéciaux : 4 445 avis en 2024, 3,6 % jugés illégaux.",
+    "registre": "Non documenté ici.",
+    "moyens": "Non documentés ici.",
+    "capitaleHote": {
+      "ville": "La Haye (CPI, OIAC)",
+      "protectionPenale": "Réforme pénale de mai 2025 élargie (informations sensibles, diasporas) ; le communiqué officiel ne précise pas le cas des organisations internationales.",
+      "posture": "Dénonciation publique d'officiers du GRU, avec documents d'identité (2018, 2022)."
+    },
+    "sources": ["tk-2018-wiv", "tib-2024", "nos-2018-referendum", "nl-2025-spionage", "aljazeera-2018-opcw", "aivd-2022-cpi"]
+  },
+  {
+    "id": "royaume-uni",
+    "nom": "Royaume-Uni",
+    "url": "/comparer/royaume-uni/",
+    "famille": "Grand État · allié hors UE",
+    "architecture": "Trois agences civiles (MI5, SIS, GCHQ) financées par un compte commun.",
+    "controle": "Commission parlementaire ISC : 9 ETP et 1,425 M£ en 2024-25 ; IPCO (juges-commissaires).",
+    "autorisation": "« Double verrou » : mandat ministériel approuvé par un juge-commissaire.",
+    "registre": "Oui, FIRS depuis le 1er juillet 2025 ; niveau renforcé pour la Russie et l'Iran.",
+    "moyens": "Publiés : 4,35 Md£ de dépenses nettes de fonctionnement (2024-25).",
+    "sources": ["sia-2024-25", "isc-2025", "ipco-double-lock", "uk-2025-firs"]
+  },
+  {
+    "id": "allemagne",
+    "nom": "Allemagne",
+    "url": "/comparer/allemagne/",
+    "famille": "Grand État voisin",
+    "architecture": "BND (extérieur) et BfV (intérieur, niveau fédéral).",
+    "controle": "Conseil de contrôle indépendant (UKRat, 59 postes), créé après l'arrêt constitutionnel de 2020.",
+    "autorisation": "Organe quasi juridictionnel de l'UKRat, composé d'anciens juges fédéraux, avant les mesures de surveillance du BND.",
+    "registre": "Non documenté ici.",
+    "moyens": "Budget du BfV publié : 468,9 M€ (2024), 686,7 M€ prévus (2026).",
+    "sources": ["bverfg-2020-bnd", "lto-2026-kontrollrat", "bundestag-2025-bfv"]
+  },
+  {
+    "id": "etats-unis",
+    "nom": "États-Unis",
+    "url": "/comparer/etats-unis/",
+    "famille": "Superpuissance · allié",
+    "architecture": "18 organisations coordonnées par le directeur du renseignement national (depuis 2005).",
+    "controle": "Tribunal spécialisé (FISC) ; base légale de la collecte « 702 » expirée le 12 juin 2026.",
+    "autorisation": "Autorisations annuelles du FISC pour la collecte visant des étrangers, encore en vigueur jusqu'aux environs de mars 2027.",
+    "registre": "Oui, FARA depuis 1938.",
+    "moyens": "Publiés : 73,3 Md$ pour le programme national de renseignement (2025).",
+    "sources": ["odni-about", "odni-nip-2025", "crs-2026-702", "crs-fara"]
+  },
+  {
+    "id": "autriche",
+    "nom": "Autriche",
+    "url": "/comparer/autriche/",
+    "famille": "Petit État · capitale hôte",
+    "architecture": "DSN (renseignement intérieur, ministère de l'Intérieur), qui a remplacé le BVT en décembre 2021.",
+    "controle": "Commission de contrôle indépendante, élue par le Parlement à la majorité des deux tiers (depuis 2023).",
+    "autorisation": "Non documenté ici.",
+    "registre": "Non documenté ici.",
+    "moyens": "Non documentés ici.",
+    "capitaleHote": {
+      "ville": "Vienne (organisations internationales)",
+      "protectionPenale": "Non : seul l'espionnage contre l'Autriche est puni ; projet de loi de novembre 2026 pour couvrir l'UE et les organisations internationales.",
+      "posture": "Quelques expulsions en 2022, après des critiques ; service de renseignement intérieur refondé après une perte de confiance des partenaires."
+    },
+    "sources": ["wiki-dsn", "ukv-2024", "ap-2024-ott", "afp-2026-autriche", "nos-2026-ott", "swissinfo-2023-espionnage"]
+  },
+  {
+    "id": "suisse",
+    "nom": "Suisse",
+    "url": "/comparer/suisse/",
+    "famille": "Petit État · capitale hôte",
+    "architecture": "Service de renseignement de la Confédération (SRC), régi par la LRens.",
+    "controle": "Autorité de surveillance indépendante (AS-Rens) ; loi approuvée par 65,5 % des votants (2016).",
+    "autorisation": "Non documenté ici.",
+    "registre": "Non documenté ici.",
+    "moyens": "Non documentés ici.",
+    "capitaleHote": {
+      "ville": "Genève (ONU, près de 240 représentations étrangères)",
+      "protectionPenale": "Partielle : l'espionnage politique n'est puni que s'il vise la Suisse ; au préjudice d'États étrangers, seulement s'il est militaire.",
+      "posture": "Refus d'expulser des diplomates russes en 2022 ; « des dizaines » d'officiers présumés toujours présents en 2026."
+    },
+    "sources": ["admin-lrens", "asrens-2025-25-3", "ch-2017-lrens-resultat", "cp-ch-272", "cp-ch-301", "swissinfo-2022-expulsions", "swissinfo-2023-espionnage", "ndb-2026"]
+  },
+  {
+    "id": "luxembourg",
+    "nom": "Luxembourg",
+    "url": "/comparer/luxembourg/",
+    "famille": "Petit État · siège d'institutions de l'UE",
+    "architecture": "Service de renseignement de l'État (SRE), réorganisé par la loi du 5 juillet 2016.",
+    "controle": "Une commission d'enquête parlementaire a établi en 2013 les abus du service (2003-2009).",
+    "autorisation": "Non documenté ici.",
+    "registre": "Non documenté ici.",
+    "moyens": "Non publiés dans le rapport d'activité 2024 ; volumes de criblage publiés.",
+    "sources": ["aljazeera-2013-srel", "lu-sre-2024"]
+  },
+  {
+    "id": "danemark",
+    "nom": "Danemark",
+    "url": "/comparer/danemark/",
+    "famille": "Petit État · allié de l'OTAN",
+    "architecture": "Renseignement de défense (FE), au cœur de l'affaire des câbles exploités avec la NSA.",
+    "controle": "Organe de contrôle TET, alerté par un lanceur d'alerte (2020).",
+    "autorisation": "Non documenté ici.",
+    "registre": "Non documenté ici.",
+    "moyens": "Non documentés ici.",
+    "sources": ["register-2020-tet", "aljazeera-2021-danemark", "thelocal-2023-findsen"]
+  }
+]

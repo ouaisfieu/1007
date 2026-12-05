@@ -209,6 +209,21 @@
     "lien": "/dossiers/affaires-chinoises-2020/"
   },
   {
+    "date": "2020-12-09",
+    "titre": "« Indian Chronicles » : une ONG bruxelloise expose quinze ans d'influence",
+    "resume": "EU DisinfoLab décrit une opération au service d'intérêts indiens visant l'UE à Bruxelles et l'ONU à Genève : ONG disparues ressuscitées, faux médias, tribunes d'eurodéputés dans un média fictif. Le rapport publie le droit de réponse des organisations mises en cause.",
+    "categorie": "influence",
+    "acteurs": [
+      "EU DisinfoLab",
+      "Inde (intérêts présumés)"
+    ],
+    "statut": "allegation",
+    "sources": [
+      "disinfolab-2020-indian"
+    ],
+    "lien": "/analyses/hors-de-l-etat/"
+  },
+  {
     "date": "2021",
     "titre": "Des élus belges ciblés par APT31",
     "resume": "Des députés et eurodéputés belges critiques de Pékin sont ciblés par des campagnes de cyberespionnage, dont une attribuée au groupe APT31. Le FBI le découvre en 2022 ; les élus l’apprennent en avril 2024.",
@@ -236,6 +251,22 @@
       "aljazeera-2021-assadi"
     ],
     "lien": "/dossiers/assadi-2018-2023/"
+  },
+  {
+    "date": "2021-07-21",
+    "titre": "Pegasus : le numéro de Charles Michel sur une liste de cibles",
+    "resume": "Le consortium Pegasus Project, avec Le Soir et Knack, révèle que le numéro du Premier ministre belge de l'époque figurait sur une liste de cibles potentielles, probablement sélectionnées par le Maroc, qui dément. La présence sur la liste ne prouve pas une infection.",
+    "categorie": "technique",
+    "acteurs": [
+      "Maroc (présumé)",
+      "NSO Group",
+      "Consortium de presse"
+    ],
+    "statut": "allegation",
+    "sources": [
+      "bt-2021-pegasus"
+    ],
+    "lien": "/analyses/hors-de-l-etat/"
   },
   {
     "date": "2021-10-06",
@@ -266,6 +297,21 @@
       "lalibre-2022-expulsions"
     ],
     "lien": "/dossiers/expulsions-russes-2022/"
+  },
+  {
+    "date": "2022-09",
+    "titre": "« Doppelganger » : des clones de médias européens au service de la propagande russe",
+    "resume": "EU DisinfoLab expose une opération de clonage de sites de grands médias. Meta l'attribue à deux sociétés russes en décembre 2022 ; l'UE les sanctionne en juillet 2023.",
+    "categorie": "influence",
+    "acteurs": [
+      "Russie",
+      "EU DisinfoLab"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "disinfolab-doppelganger"
+    ],
+    "lien": "/analyses/hors-de-l-etat/"
   },
   {
     "date": "2022-12-09",
@@ -312,6 +358,20 @@
     "lien": "/acteurs/comite-r/"
   },
   {
+    "date": "2023-05-08",
+    "titre": "Logiciels espions : la commission PEGA du Parlement européen adopte ses conclusions",
+    "resume": "Après un an d'enquête, la commission dénonce des violations graves du droit européen en Hongrie et en Pologne et propose notamment un laboratoire technologique européen indépendant.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Parlement européen"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "pe-2023-pega"
+    ],
+    "lien": "/analyses/hors-de-l-etat/"
+  },
+  {
     "date": "2023-05-26",
     "titre": "Assadi échangé contre Olivier Vandecasteele",
     "resume": "Via une médiation omanaise, la Belgique libère le diplomate condamné en échange de l'humanitaire belge Olivier Vandecasteele, détenu en Iran.",
@@ -353,6 +413,21 @@
       "rtbf-2024-01-espionnage"
     ],
     "lien": "/cadre-legal/"
+  },
+  {
+    "date": "2024-02-21",
+    "titre": "Logiciels espions sur les téléphones de deux eurodéputés",
+    "resume": "Le Parlement européen annonce que des logiciels espions ont été trouvés sur les téléphones de deux membres de sa sous-commission sécurité et défense, et fait examiner les appareils par ses services informatiques. Auteur inconnu.",
+    "categorie": "technique",
+    "acteurs": [
+      "Inconnu",
+      "Parlement européen"
+    ],
+    "statut": "non-attribue",
+    "sources": [
+      "bt-2024-sede"
+    ],
+    "lien": "/analyses/hors-de-l-etat/"
   },
   {
     "date": "2024-02-22",
@@ -628,5 +703,19 @@
       "euronews-2026-belgan"
     ],
     "lien": "/dossiers/belgan-2026/"
+  },
+  {
+    "date": "2026-12-02",
+    "titre": "Influence des pays tiers : les États membres arrêtent leur position",
+    "resume": "Le Conseil de l'UE adopte sa position sur la directive imposant des registres nationaux des activités de lobbying menées pour des pays tiers. Les négociations avec le Parlement peuvent commencer.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Conseil de l'UE"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "bt-2026-directive"
+    ],
+    "lien": "/comparer/belgique/"
   }
 ]

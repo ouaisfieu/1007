@@ -10,6 +10,7 @@
     { "titre": "Dossiers", "url": "/dossiers/" },
     { "titre": "Analyses", "url": "/analyses/" },
     { "titre": "Acteurs", "url": "/acteurs/" },
+    { "titre": "Comparer", "url": "/comparer/" },
     { "titre": "Cadre légal", "url": "/cadre-legal/" },
     { "titre": "Chronologie", "url": "/chronologie/" },
     { "titre": "Carte", "url": "/carte/" },

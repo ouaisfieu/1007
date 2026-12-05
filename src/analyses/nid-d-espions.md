@@ -11,6 +11,7 @@ voirAussi:
   - ["Note : angles morts des sources ouvertes", "/analyses/angles-morts/"]
   - ["Note : la surface d'attaque en chiffres", "/analyses/surface-d-attaque/"]
   - ["Chronologie", "/chronologie/"]
+  - ["Évaluation : le modèle belge au miroir", "/analyses/modele-belge-au-miroir/"]
 ---
 
 ## Jugements clés

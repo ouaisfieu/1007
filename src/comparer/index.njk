@@ -1,0 +1,82 @@
+---
+title: "Comparer : le modèle belge face aux autres"
+description: "Élargir la focale sans perdre Bruxelles : le modèle belge comparé à neuf pays (organisation, contrôle, moyens, droit), et face au renseignement non étatique."
+type: page
+surtitre: "Élargir la focale"
+maj: 2026-12-05
+chapo: "Comparer n'est pas classer. Cette rubrique regarde neuf autres pays avec une question fixe : qu'est-ce que leurs choix nous apprennent sur la façon dont la Belgique protège Bruxelles ? Puis elle sort de l'État, pour regarder ceux qui font du renseignement sans en être."
+enBref:
+  - "Un point fixe : le <a href=\"/comparer/belgique/\">modèle belge</a>, décrit selon les mêmes quatre axes que les autres."
+  - "Neuf pays choisis pour ce qu'ils éclairent : grands voisins, allié américain, autres capitales hôtes (La Haye, Vienne, Genève), petits États."
+  - "Deux évaluations : <a href=\"/analyses/modele-belge-au-miroir/\">le modèle belge au miroir</a> et <a href=\"/analyses/hors-de-l-etat/\">le renseignement hors de l'État</a>."
+voirAussi:
+  - ["Cadre légal belge", "/cadre-legal/"]
+  - ["Acteurs belges et internationaux", "/acteurs/"]
+  - ["Note : angles morts des sources ouvertes", "/analyses/angles-morts/"]
+---
+<h2>Pourquoi ces pays</h2>
+<p>La sélection n'est pas exhaustive. Chaque pays a été retenu parce qu'il éclaire un aspect du cas belge :</p>
+<ul>
+  <li><strong>les grands voisins</strong> (France, Allemagne, Royaume-Uni), qui disposent de services extérieurs distincts et sont présents à Bruxelles à la fois comme partenaires et comme acteurs ;</li>
+  <li><strong>l'allié américain</strong>, dont la taille rend la comparaison budgétaire absurde mais dont les choix institutionnels (budget publié, registre des agents étrangers) restent instructifs ;</li>
+  <li><strong>les autres capitales hôtes</strong> (Pays-Bas avec La Haye, Autriche avec Vienne, Suisse avec Genève), qui affrontent le même problème que Bruxelles : protéger des organisations internationales qui n'ont pas de contre-espionnage propre ;</li>
+  <li><strong>les petits États</strong> (Luxembourg, Danemark), dont les scandales montrent ce qui arrive quand le contrôle est trop faible ou trop tardif.</li>
+</ul>
+
+<ul class="grille">
+{% for p in collections.comparer %}
+  <li><a class="carte-item" href="{{ p.url }}"><span class="meta">{{ p.data.famille }}</span><h3>{{ p.data.title }}</h3><p>{{ p.data.description }}</p></a></li>
+{% endfor %}
+</ul>
+
+<h2 id="grille">La grille comparative</h2>
+<p>Les cellules résument les fiches pays, où chaque fait est sourcé. La mention <em>« non documenté ici »</em> signifie que 1007 n'a pas encore vérifié l'information dans une source ouverte fiable, pas qu'elle n'existe pas : ces cases sont des <a href="{{ site.depot }}">invitations à contribuer</a>.</p>
+
+<h3>1. Organisation et contrôle</h3>
+<div class="tableau-defilant">
+<table class="grille-pays">
+  <thead><tr><th scope="col">Pays</th><th scope="col">Architecture</th><th scope="col">Contrôle</th><th scope="col">Autorisation des méthodes intrusives</th><th scope="col">Sources</th></tr></thead>
+  <tbody>
+  {% for p in pays %}
+    <tr{% if p.id == "belgique" %} class="grille-pays__ref"{% endif %}><th scope="row"><a href="{{ p.url }}">{{ p.nom }}</a></th><td>{{ p.architecture }}</td><td>{{ p.controle }}</td><td>{{ p.autorisation }}</td><td class="grille-pays__sources">{% for s in p.sources %}{% src s %} {% endfor %}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+
+<h3>2. Transparence : influence étrangère et moyens</h3>
+<div class="tableau-defilant">
+<table class="grille-pays">
+  <thead><tr><th scope="col">Pays</th><th scope="col">Registre de l'influence étrangère</th><th scope="col">Moyens des services rendus publics</th></tr></thead>
+  <tbody>
+  {% for p in pays %}
+    <tr{% if p.id == "belgique" %} class="grille-pays__ref"{% endif %}><th scope="row"><a href="{{ p.url }}">{{ p.nom }}</a></th><td>{{ p.registre }}</td><td>{{ p.moyens }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+
+<h3 id="capitales-hotes">3. Les capitales hôtes</h3>
+<p>Quatre pays de la comparaison accueillent des organisations internationales et en assument, de fait, la protection. Leurs choix divergent nettement.</p>
+<div class="tableau-defilant">
+<table class="grille-pays">
+  <thead><tr><th scope="col">Pays</th><th scope="col">Ville et institutions</th><th scope="col">Le droit pénal protège-t-il les organisations internationales ?</th><th scope="col">Posture face aux officiers étrangers</th></tr></thead>
+  <tbody>
+  {% for p in pays %}{% if p.capitaleHote %}
+    <tr{% if p.id == "belgique" %} class="grille-pays__ref"{% endif %}><th scope="row"><a href="{{ p.url }}">{{ p.nom }}</a></th><td>{{ p.capitaleHote.ville }}</td><td>{{ p.capitaleHote.protectionPenale }}</td><td>{{ p.capitaleHote.posture }}</td></tr>
+  {% endif %}{% endfor %}
+  </tbody>
+</table>
+</div>
+
+{% encadre "reflexion", "Ce que cette grille ne dit pas" %}
+- **L'efficacité** : un contrôle bien conçu sur le papier peut être sous-dimensionné en pratique (voir le [Royaume-Uni](/comparer/royaume-uni/)) ; un service sans contrôle visible peut être performant. Aucune case ne mesure les résultats.
+- **La coopération** : l'essentiel du renseignement européen circule entre services, hors de toute grille nationale. La VSSE envoie davantage de notes à ses partenaires étrangers qu'aux autorités belges ([fiche Belgique](/comparer/belgique/)).
+- **Le non-étatique** : journalistes, ONG, sociétés privées, lobbys et proxys ne figurent dans aucune de ces colonnes, alors qu'ils produisent et consomment une part croissante du renseignement à Bruxelles. C'est l'objet de l'[évaluation dédiée](/analyses/hors-de-l-etat/).
+{% endencadre %}
+
+<h2>Les deux évaluations</h2>
+<ul class="grille">
+  <li><a class="carte-item" href="/analyses/modele-belge-au-miroir/"><span class="meta">1007/EVAL/2026-02</span><h3>Petit appareil, grande cible : le modèle belge au miroir</h3><p>Ce que neuf pays apprennent à la Belgique sur l'organisation, le contrôle, les moyens et le droit du renseignement.</p></a></li>
+  <li><a class="carte-item" href="/analyses/hors-de-l-etat/"><span class="meta">1007/EVAL/2026-03</span><h3>Hors de l'État : le renseignement non étatique vu de Bruxelles</h3><p>Journalistes et OSINT, renseignement privé, lobbys, proxys et cyber, ONG : ressources ou menaces pour le modèle belge ?</p></a></li>
+</ul>

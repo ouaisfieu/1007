@@ -36,7 +36,7 @@ export default function (eleventyConfig) {
   // ---- Collections -------------------------------------------------------
   const byOrder = (a, b) => (a.data.ordre ?? 99) - (b.data.ordre ?? 99) || a.data.title.localeCompare(b.data.title, "fr");
   const parDateDesc = (a, b) => b.date - a.date;
-  for (const section of ["methode", "acteurs", "dossiers", "analyses", "parcours"]) {
+  for (const section of ["methode", "acteurs", "dossiers", "analyses", "parcours", "comparer"]) {
     eleventyConfig.addCollection(section, (api) =>
       api
         .getFilteredByGlob(`src/${section}/*.md`)

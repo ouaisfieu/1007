@@ -183,3 +183,11 @@ label.faux, label.faux-si-coche:has(input:checked) { background: color-mix(in sr
 .ach-simu { border-collapse: collapse; font-size: .85rem; min-width: 40rem; }
 .ach-simu th, .ach-simu td { border: 1px solid var(--trait); padding: .35rem .5rem; }
 .ach-simu tfoot td { font-weight: 700; font-family: var(--mono); }
+
+/* Rubrique « Comparer » : grilles comparatives larges */
+.tableau-defilant { overflow-x: auto; margin: 1rem 0; }
+.tableau-defilant table { min-width: 46rem; margin: 0; }
+.grille-pays th[scope="row"] { white-space: nowrap; }
+.grille-pays__ref th, .grille-pays__ref td { background: var(--papier); }
+.grille-pays__ref th[scope="row"] { border-left: 4px solid var(--accent); }
+.grille-pays__sources { font-size: .78rem; min-width: 9rem; }
