@@ -82,6 +82,16 @@ Tout est dans `src/_data/prospective.json` ; les pages de `src/prospective/` le 
 
 Le validateur vérifie les quadrants, les pôles, les états, les scénarios et les sources.
 
+## Ajouter ou enrichir un dossier thématique
+
+Un dossier thématique relit plusieurs affaires sous un même angle. Il ne contient pas de fait nouveau qui ne soit sourcé comme ailleurs, et ne prête à personne plus que le dossier qui la concerne.
+
+1. Dans `src/_data/thematiques.json`, ajoutez une entrée à `themes` : `id`, `court` (libellé de colonne), `famille` (`acteurs`, `modes` ou `cibles`), `affaires` (au moins trois identifiants d'affaires du graphe de `reseaux.json`), `acteurs` (entités du graphe à inclure), `exclure` (voisins à masquer dans le sous-graphe) et `vulnerabilites` (identifiants de `vulnerabilites.json`).
+2. Créez `src/themes/<id>.md` avec `title`, `description`, `theme: <id>`, `ordre`, `reference`, `periode`, `confiance`, `maj`, `chapo`, `enBref` et `voirAussi`. Le corps suit la trame commune : « Ce que montrent les affaires », « Lecture transversale » (jugements qualifiés), un encadré `reflexion`, « Hypothèse alternative », « Ce qui manque pour juger », « Indicateurs à surveiller ».
+3. Le panorama (solidité de la base, affaires, sous-graphe, failles, croisements, repères) est généré au build : rien à écrire.
+
+Le build échoue si une affaire ou un acteur est inconnu du graphe, si un acteur n'a aucun lien dans le sous-graphe, si un domaine de vulnérabilité est inconnu, si la fiche manque, ne cite aucune source, ne formule aucun jugement ou n'a pas de section « Ce qui manque pour juger ». Les dossiers et fiches de vulnérabilité concernés affichent automatiquement un lien vers le thème.
+
 ## Ajouter un événement ou un lieu
 
 - `src/_data/chronologie.json` : garder l'ordre chronologique ; `categorie` et `statut` doivent exister dans `site.json`.

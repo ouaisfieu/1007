@@ -1870,5 +1870,36 @@
     "langue": "en",
     "url": "https://www.cor.europa.eu/sites/default/files/2026-05/Elections%20Calendar%202024-2029%20UPDATE%20END%20MAY%202026.pdf",
     "note": "Belgique : élections fédérales et régionales en 2029, provinciales et communales en 2030."
+  },
+  "be-2022-cyber-chine": {
+    "court": "SPF Affaires étrangères, 18 juil. 2022",
+    "titre": "China: Declaration by the Minister for Foreign Affairs on behalf of the Belgian Government urging Chinese authorities to take action against malicious cyber activities undertaken by Chinese actors",
+    "editeur": "SPF Affaires étrangères (diplomatie.belgium.be)",
+    "date": "2022-07-18",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "en",
+    "url": "https://diplomatie.belgium.be/en/news/declaration-minister-foreign-affairs-malicious-cyber-activities",
+    "note": "Attribution officielle des intrusions visant le SPF Intérieur (APT27, APT30, APT31) et la Défense (UNC2814/Gallium/Softcell)."
+  },
+  "cc-2023-36": {
+    "court": "C. const. 36/2023",
+    "titre": "La Cour rejette le recours contre la loi d'assentiment au traité belgo-iranien, mais les victimes d'un condamné doivent être informées de son transfèrement pour pouvoir le soumettre au contrôle de légalité du juge (arrêt n° 36/2023, communiqué)",
+    "editeur": "Cour constitutionnelle",
+    "date": "2023-03-03",
+    "type": "juridique",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://www.const-court.be/public/f/2023/2023-036f-info.pdf"
+  },
+  "ccb-2024-nis2": {
+    "court": "CCB, 18 oct. 2024",
+    "titre": "La Belgique est le premier État membre de l'Union européenne à mettre complètement en œuvre les nouvelles règles en matière de cybersécurité (NIS2)",
+    "editeur": "Centre pour la Cybersécurité Belgique (news.belgium.be)",
+    "date": "2024-10-18",
+    "type": "officiel",
+    "fiabilite": "A",
+    "langue": "fr",
+    "url": "https://news.belgium.be/fr/node/38221/pdf"
   }
 }

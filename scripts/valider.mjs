@@ -16,6 +16,7 @@ const pays = lire("src/_data/pays.json");
 const quiz = lire("src/_data/quiz.json");
 const vulnerabilites = lire("src/_data/vulnerabilites.json");
 const prospective = lire("src/_data/prospective.json");
+const thematiques = lire("src/_data/thematiques.json");
 
 // 1. Sources
 const TYPES = ["officiel", "juridique", "academique", "presse", "ong", "encyclopedie", "partie"];
@@ -42,7 +43,7 @@ if (dates.join() !== [...dates].sort().join()) err("chronologie : les événemen
 
 // 3. Fiches Markdown : front matter minimal et au moins une source pour les dossiers et analyses
 const fm = (txt) => (txt.match(/^---\n([\s\S]*?)\n---/) || [])[1] || "";
-for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours", "comparer", "vulnerabilites", "prospective"]) {
+for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours", "comparer", "vulnerabilites", "prospective", "themes"]) {
   for (const f of readdirSync(join("src", dossier)).filter((f) => f.endsWith(".md"))) {
     const txt = readFileSync(join("src", dossier, f), "utf8");
     const meta = fm(txt);
@@ -52,7 +53,7 @@ for (const dossier of ["dossiers", "analyses", "acteurs", "methode", "parcours",
       const st = (meta.match(/^statut:\s*(\S+)/m) || [])[1];
       if (!site.statuts[st]) err(`${dossier}/${f} : statut absent ou inconnu`);
     }
-    if (["dossiers", "analyses", "acteurs", "parcours", "comparer", "vulnerabilites", "prospective"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
+    if (["dossiers", "analyses", "acteurs", "parcours", "comparer", "vulnerabilites", "prospective", "themes"].includes(dossier) && !/\{% src /.test(txt)) err(`${dossier}/${f} : aucune source citée`);
     if (dossier === "vulnerabilites") {
       if (!/^ordre:/m.test(meta)) err(`vulnerabilites/${f} : ordre manquant`);
       const dom = (meta.match(/^domaine:\s*"?([^"\n]+)"?/m) || [])[1];
@@ -161,6 +162,34 @@ for (const g of vulnerabilites.corpus || []) {
     if (!r.id || !r.titre) err(n(`mesure ${r.id || "?"} : identifiant ou titre manquant`));
     for (const sid of idsSc) if (!P.notesRobustesse?.[r.notes?.[sid]]) err(n(`mesure ${r.id} : note absente ou inconnue pour le scénario ${sid}`));
   }
+}
+
+// 3 sexies. Dossiers thématiques (src/_data/thematiques.json + src/themes/<id>.md).
+// Les identifiants d'affaires et d'acteurs sont contrôlés au build par lib/reseaux.js.
+{
+  const n = (m) => `thèmes : ${m}`;
+  const ids = new Set();
+  const familles = Object.keys(thematiques.familles || {});
+  for (const t of thematiques.themes || []) {
+    const nt = `thème « ${t.court || t.id} »`;
+    for (const c of ["id", "court", "famille", "affaires", "vulnerabilites"]) if (!t[c] || (Array.isArray(t[c]) && !t[c].length)) err(n(`${nt} : champ « ${c} » manquant`));
+    if (ids.has(t.id)) err(n(`${nt} : identifiant en double`));
+    ids.add(t.id);
+    if (!familles.includes(t.famille)) err(n(`${nt} : famille inconnue (${t.famille})`));
+    for (const v of t.vulnerabilites || []) if (!vulnerabilites.domaines.some((d) => d.id === v)) err(n(`${nt} : domaine de vulnérabilité inconnu ${v}`));
+    const fiche = join("src", "themes", `${t.id}.md`);
+    if (!existsSync(fiche)) { err(n(`${nt} : fiche ${fiche} introuvable`)); continue; }
+    const txt = readFileSync(fiche, "utf8");
+    const meta = fm(txt);
+    if (!new RegExp(`^theme:\\s*"?${t.id}"?\\s*$`, "m").test(meta)) err(n(`${nt} : le front matter de la fiche doit contenir « theme: ${t.id} »`));
+    if (!/^ordre:/m.test(meta)) err(n(`${nt} : ordre manquant`));
+    if (!/\{% jugement /.test(txt)) err(n(`${nt} : la synthèse doit formuler au moins un jugement qualifié`));
+    if (!/^## Ce qui manque/m.test(txt)) err(n(`${nt} : section « Ce qui manque pour juger » absente`));
+  }
+  for (const f of readdirSync(join("src", "themes")).filter((f) => f.endsWith(".md"))) {
+    if (!ids.has(f.replace(/\.md$/, ""))) err(n(`themes/${f} : aucune entrée dans thematiques.json`));
+  }
+  for (const e of thematiques.ecartes || []) if (!e.titre || !e.raison) err(n(`thème écarté « ${e.titre || "?"} » : titre ou raison manquant`));
 }
 
 // 3 bis. Quiz du parcours : réponses valides, sources existantes

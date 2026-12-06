@@ -374,6 +374,21 @@
     "lien": "/dossiers/expulsions-russes-2022/"
   },
   {
+    "date": "2022-07-18",
+    "titre": "La Belgique attribue des cyberattaques à des groupes chinois",
+    "resume": "Le gouvernement attribue publiquement à des groupes APT chinois des intrusions visant le SPF Intérieur et la Défense, et demande aux autorités chinoises d'agir contre ces activités.",
+    "categorie": "technique",
+    "acteurs": [
+      "Groupes APT chinois",
+      "Gouvernement fédéral"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "be-2022-cyber-chine"
+    ],
+    "lien": "/themes/cyber/"
+  },
+  {
     "date": "2022-09",
     "titre": "« Doppelganger » : des clones de médias européens au service de la propagande russe",
     "resume": "EU DisinfoLab expose une opération de clonage de sites de grands médias. Meta l'attribue à deux sociétés russes en décembre 2022 ; l'UE les sanctionne en juillet 2023.",
@@ -417,6 +432,21 @@
       "bt-2025-russes"
     ],
     "lien": "/dossiers/ambassade-russe-2025/"
+  },
+  {
+    "date": "2023-03-03",
+    "titre": "Traité belgo-iranien : la Cour constitutionnelle rejette le recours",
+    "resume": "La Cour valide la loi d'assentiment au traité sur le transfèrement de personnes condamnées, contestée par des parties civiles du procès Assadi, mais impose d'informer les victimes de tout transfèrement.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Cour constitutionnelle",
+      "Iran"
+    ],
+    "statut": "juge",
+    "sources": [
+      "cc-2023-36"
+    ],
+    "lien": "/dossiers/assadi-2018-2023/"
   },
   {
     "date": "2023-04-17",
@@ -590,6 +620,20 @@
       "dh-2024-apt31"
     ],
     "lien": "/dossiers/apt31-parlementaires-2024/"
+  },
+  {
+    "date": "2024-10-18",
+    "titre": "Cybersécurité : les obligations NIS2 s'appliquent en Belgique",
+    "resume": "Premier État membre à appliquer pleinement la directive NIS2, la Belgique étend les obligations de cybersécurité de 7 à 18 secteurs ; au moins 2 500 organisations doivent signaler leurs incidents significatifs au CCB.",
+    "categorie": "cadre",
+    "acteurs": [
+      "Centre pour la Cybersécurité Belgique"
+    ],
+    "statut": "etabli",
+    "sources": [
+      "ccb-2024-nis2"
+    ],
+    "lien": "/themes/cyber/"
   },
   {
     "date": "2024-10-30",

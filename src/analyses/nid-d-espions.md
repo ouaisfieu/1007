@@ -78,4 +78,4 @@ Une lecture critique est possible : l'image du « nid d'espions » sert plusieur
 
 ## Lacunes
 
-Cette évaluation couvre encore partiellement l'espionnage économique et technologique (voir [BelGaN](/dossiers/belgan-2026/)), la répression transnationale contre les diasporas, que la VSSE dit avoir constatée à plusieurs reprises en 2025 {% src "vsse-ir-2025", "p. 16" %}, et le cyberespionnage (voir [APT31](/dossiers/apt31-parlementaires-2024/)). Ce sont les prochains chantiers du site.
+Cette évaluation couvre encore partiellement l'espionnage économique et technologique (voir [BelGaN](/dossiers/belgan-2026/)), la répression transnationale contre les diasporas, que la VSSE dit avoir constatée à plusieurs reprises en 2025 {% src "vsse-ir-2025", "p. 16" %}, et le cyberespionnage (voir [APT31](/dossiers/apt31-parlementaires-2024/)). Ces trois chantiers font désormais l'objet de dossiers thématiques : [économie et technologie](/themes/economie-technologie/), [répression transnationale](/themes/repression-transnationale/) et [cyber](/themes/cyber/). Le thème [entre alliés](/themes/entre-allies/) prolonge le jugement JC3.

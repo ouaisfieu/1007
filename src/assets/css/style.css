@@ -296,3 +296,26 @@ label.faux, label.faux-si-coche:has(input:checked) { background: color-mix(in sr
 @media (max-width: 40rem) { .ref { white-space: normal; } }
 .robustesse__note { position: relative; }
 .indicateurs .ref, .moteurs .ref, .chemin .ref { white-space: normal; }
+
+/* Rubrique « Thèmes » : dossiers thématiques, panorama, tableau des croisements */
+.fiche__themes { font-size: .9rem; }
+.grille--serree { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .7rem; }
+.carte-item h4 { margin: 0; font-size: .98rem; }
+.panorama { max-width: 60rem; margin-top: 2.5rem; padding-top: .2rem; border-top: 3px double var(--trait); }
+.panorama h3 { font: 600 .8rem var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--doux); margin-top: 1.8rem; }
+.panorama__solidite { max-width: 46rem; }
+.panorama__solidite small { color: var(--doux); }
+.panorama__failles, .panorama__croisements { padding-left: 1.2rem; max-width: 46rem; }
+.panorama__failles li, .panorama__croisements li { margin-bottom: .35rem; }
+.reperes { list-style: none; padding: 0; margin: .5rem 0; max-width: 46rem; border-left: 2px solid var(--trait); }
+.reperes li { position: relative; padding: .15rem 0 .35rem 1rem; font-size: .92rem; }
+.reperes li::before { content: ""; position: absolute; left: -5px; top: .65rem; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.reperes__date { font: .78rem var(--mono); color: var(--doux); margin-right: .3rem; }
+.matrice-themes { border-collapse: collapse; font-size: .85rem; min-width: 56rem !important; }
+.matrice-themes th, .matrice-themes td { border: 1px solid var(--trait); padding: .3rem .45rem; vertical-align: middle; }
+.matrice-themes thead th { background: var(--papier); font-size: .78rem; text-align: center; }
+.matrice-themes th[scope="row"] { text-align: left; white-space: nowrap; background: var(--papier); }
+.matrice-themes__case { text-align: center; color: var(--accent); font-size: 1rem; }
+.matrice-themes__nb { text-align: center; font: 700 .9rem var(--mono); }
+.matrice-themes caption { caption-side: bottom; text-align: left; font-size: .8rem; color: var(--doux); padding-top: .5rem; }
+.matrice-themes tbody tr:hover th, .matrice-themes tbody tr:hover td { background: color-mix(in srgb, var(--accent) 6%, var(--papier)); }

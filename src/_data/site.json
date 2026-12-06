@@ -8,6 +8,7 @@
   "nav": [
     { "titre": "Briefing", "url": "/" },
     { "titre": "Dossiers", "url": "/dossiers/" },
+    { "titre": "Thèmes", "url": "/themes/" },
     { "titre": "Analyses", "url": "/analyses/" },
     { "titre": "Acteurs", "url": "/acteurs/" },
     { "titre": "Comparer", "url": "/comparer/" },
