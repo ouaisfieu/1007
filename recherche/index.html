@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recherche · 1007 — Le renseignement vu de Bruxelles</title>
+<meta name="description" content="Site pédagogique en sources ouvertes sur l&#39;espionnage, l&#39;ingérence et le contre-renseignement à Bruxelles, capitale de l&#39;UE et siège de l&#39;OTAN.">
+<link rel="stylesheet" href="/1007/assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>◉</text></svg>">
+
+</head>
+<body data-base="/1007/">
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<div class="marquage" role="note">NON CLASSIFIÉ — SOURCES OUVERTES</div>
+<header class="entete">
+  <a class="logo" href="/1007/"><span class="logo__num">1007</span><span class="logo__txt">Le renseignement vu de Bruxelles</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav" aria-label="Navigation principale">
+    
+    <a href="/1007/">Briefing</a>
+    
+    <a href="/1007/dossiers/">Dossiers</a>
+    
+    <a href="/1007/themes/">Thèmes</a>
+    
+    <a href="/1007/analyses/">Analyses</a>
+    
+    <a href="/1007/acteurs/">Acteurs</a>
+    
+    <a href="/1007/comparer/">Comparer</a>
+    
+    <a href="/1007/vulnerabilites/">Vulnérabilités</a>
+    
+    <a href="/1007/prospective/">Prospective</a>
+    
+    <a href="/1007/cadre-legal/">Cadre légal</a>
+    
+    <a href="/1007/chronologie/">Chronologie</a>
+    
+    <a href="/1007/carte/">Carte</a>
+    
+    <a href="/1007/reseaux/">Réseaux</a>
+    
+    <a href="/1007/methode/">Méthode</a>
+    
+    <a href="/1007/parcours/">Parcours</a>
+    
+    <a href="/1007/outils/">Outils</a>
+    
+    <a href="/1007/sources/">Sources</a>
+    
+    <a href="/1007/recherche/" class="nav__recherche" aria-label="Rechercher">⌕</a>
+  </nav>
+</header>
+<main id="contenu">
+<link href="/1007/pagefind/pagefind-ui.css" rel="stylesheet">
+<h1>Rechercher</h1>
+<div id="recherche"></div>
+<noscript>La recherche nécessite JavaScript.</noscript>
+<script src="/1007/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    new PagefindUI({ element: "#recherche", showSubResults: true, showImages: false, translations: { placeholder: "Rechercher dans 1007 (ex. : ingérence, Belgacom, VSSE)…", zero_results: "Aucun résultat pour [SEARCH_TERM]" } });
+    const q = new URLSearchParams(location.search).get("q");
+    if (q) { const i = document.querySelector("#recherche input"); if (i) { i.value = q; i.dispatchEvent(new Event("input")); } }
+  });
+</script>
+<p><small>Recherche fournie par <a href="https://pagefind.app/">Pagefind</a>, entièrement locale : aucune requête n'est envoyée à un serveur tiers.</small></p>
+
+</main>
+<footer class="pied">
+  <div class="marquage marquage--pied">NON CLASSIFIÉ — SOURCES OUVERTES</div>
+  <p><strong>1007</strong> est un projet pédagogique indépendant fondé exclusivement sur des sources ouvertes. Il n'est lié à aucun service de renseignement. Les personnes citées dans des procédures en cours sont présumées innocentes. <a href="/1007/a-propos/">Charte éditoriale</a> · <a href="/1007/glossaire/">Glossaire</a> · <a href="https://github.com/ouaisfieu/1007">Code source</a></p>
+</footer>
+<div class="infobulle" role="tooltip" hidden=""></div>
+<script src="/1007/assets/js/site.js" defer=""></script>
+
+</body>
+</html>

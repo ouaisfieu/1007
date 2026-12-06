@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probabilités estimatives et niveaux de confiance · 1007 — Le renseignement vu de Bruxelles</title>
+<meta name="description" content="Dire « probable » ne suffit pas : comment les analystes expriment l&#39;incertitude, et pourquoi ils distinguent probabilité et confiance.">
+<link rel="stylesheet" href="/1007/assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>◉</text></svg>">
+
+</head>
+<body data-base="/1007/">
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<div class="marquage" role="note">NON CLASSIFIÉ — SOURCES OUVERTES</div>
+<header class="entete">
+  <a class="logo" href="/1007/"><span class="logo__num">1007</span><span class="logo__txt">Le renseignement vu de Bruxelles</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav" aria-label="Navigation principale">
+    
+    <a href="/1007/">Briefing</a>
+    
+    <a href="/1007/dossiers/">Dossiers</a>
+    
+    <a href="/1007/themes/">Thèmes</a>
+    
+    <a href="/1007/analyses/">Analyses</a>
+    
+    <a href="/1007/acteurs/">Acteurs</a>
+    
+    <a href="/1007/comparer/">Comparer</a>
+    
+    <a href="/1007/vulnerabilites/">Vulnérabilités</a>
+    
+    <a href="/1007/prospective/">Prospective</a>
+    
+    <a href="/1007/cadre-legal/">Cadre légal</a>
+    
+    <a href="/1007/chronologie/">Chronologie</a>
+    
+    <a href="/1007/carte/">Carte</a>
+    
+    <a href="/1007/reseaux/">Réseaux</a>
+    
+    <a href="/1007/methode/" aria-current="page">Méthode</a>
+    
+    <a href="/1007/parcours/">Parcours</a>
+    
+    <a href="/1007/outils/">Outils</a>
+    
+    <a href="/1007/sources/">Sources</a>
+    
+    <a href="/1007/recherche/" class="nav__recherche" aria-label="Rechercher">⌕</a>
+  </nav>
+</header>
+<main id="contenu" data-pagefind-body="">
+
+
+<article class="fiche fiche--methode">
+  <header class="fiche__entete">
+    
+    <p class="fiche__surtitre">Méthodologie</p>
+    <h1>Probabilités estimatives et niveaux de confiance</h1>
+    
+    <dl class="fiche__meta">
+      
+      
+      
+      
+      
+      
+      
+      <div><dt>Mise à jour</dt><dd>5 décembre 2026</dd></div>
+    </dl>
+  </header>
+  
+  
+  
+  <div class="fiche__corps prose">
+    <h2>Le problème</h2>
+<p>En 1964, Sherman Kent, figure fondatrice de l'analyse à la CIA, constate que des mots comme « probable » ou « possible » sont compris de façon très différente selon les lecteurs, au point de rendre certaines estimations inutilisables <a class="ref" data-src="kent-1964" href="#src-kent-1964" title="Words of Estimative Probability">[Kent 1964]</a>. Sa solution : associer chaque terme à une <strong>fourchette chiffrée</strong>.</p>
+<h2>L'échelle utilisée sur ce site</h2>
+<p>Nous reprenons les sept bandes de la directive américaine ICD 203 sur les standards analytiques <a class="ref" data-src="icd-203" href="#src-icd-203" title="Intelligence Community Directive 203 — Analytic Standards">[ICD 203]</a> :</p>
+<div class="echelle" aria-label="Échelle de probabilité estimative">
+<div style="--i: 1"><strong>Presque impossible</strong><br>1–5 %</div><div style="--i: 2"><strong>Très improbable</strong><br>5–20 %</div><div style="--i: 3"><strong>Improbable</strong><br>20–45 %</div><div style="--i: 4"><strong>Chances à peu près égales</strong><br>45–55 %</div><div style="--i: 5"><strong>Probable</strong><br>55–80 %</div><div style="--i: 6"><strong>Très probable</strong><br>80–95 %</div><div style="--i: 7"><strong>Presque certain</strong><br>95–99 %</div>
+</div>
+<p>Testez votre propre perception des mots avec l'<a href="/1007/outils/#calibration">outil de calibration</a>.</p>
+<h2>Probabilité ≠ confiance</h2>
+<p>Un jugement de ce site porte <strong>deux</strong> indications :</p>
+<ul>
+<li>la <strong>probabilité</strong> : quelle est la vraisemblance de ce que j'affirme ?</li>
+<li>la <strong>confiance</strong> : sur quelle base solide repose ce jugement ? Qualité et nombre des sources, cohérence, part de raisonnement.</li>
+</ul>
+<div class="jugement jugement--faible">
+<div class="jugement__meta"><span class="jugement__ref">Exemple</span>
+<a href="/1007/methode/probabilites/" class="badge badge--proba" title="55–80 %">Probable <small>(55–80 %)</small></a>
+<a href="/1007/a-propos/#confiance" class="badge badge--conf-faible">Confiance faible</a></div>
+<div class="jugement__texte"><p>On peut juger qu'un événement est <strong>probable</strong> tout en ayant une <strong>confiance faible</strong>, parce qu'on ne dispose que d'une seule source, même cohérente. Le lecteur sait alors que ce jugement peut basculer à la prochaine information.</p>
+</div></div>
+<table>
+<thead>
+<tr>
+<th>Confiance</th>
+<th>Signification sur ce site</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Élevée</strong></td>
+<td>Plusieurs sources indépendantes et de qualité (A/B) convergent ; peu d'hypothèses alternatives crédibles</td>
+</tr>
+<tr>
+<td><strong>Modérée</strong></td>
+<td>Sources crédibles mais limitées ou non entièrement recoupées ; part d'interprétation significative</td>
+</tr>
+<tr>
+<td><strong>Faible</strong></td>
+<td>Source unique, fragmentaire ou contestée ; jugement largement fondé sur un raisonnement</td>
+</tr>
+</tbody>
+</table>
+<aside class="encadre encadre--reflexion"><p class="encadre__titre">Pourquoi s'imposer cette discipline ?</p><p>Parce qu'elle rend l'analyse <strong>réfutable</strong> : un jugement « très probable » qui se révèle faux engage son auteur, alors qu'un « il n'est pas exclu que » ne l'engage jamais. Elle protège aussi le lecteur contre la confusion entre ce que l'on sait et ce que l'on pense.</p>
+</aside>
+
+  </div>
+  
+  
+  <section class="biblio" id="sources">
+    <h2>Sources citées</h2>
+    <ol>
+    
+      <li id="src-kent-1964">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        Sherman Kent, Studies in Intelligence (CIA), vol. 8 n° 4, « <a href="https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf" rel="noopener external">Words of Estimative Probability</a> », 1964 <small>[en]</small>.
+        
+      </li>
+    
+      <li id="src-icd-203">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        Office of the Director of National Intelligence (États-Unis), « <a href="https://www.dni.gov/files/documents/ICD/ICD-203.pdf" rel="noopener external">Intelligence Community Directive 203 — Analytic Standards</a> », 2015 <small>[en]</small>.
+        
+      </li>
+    
+    </ol>
+  </section>
+  
+  
+  
+  
+  
+  
+  
+  <p class="fiche__contribuer"><a href="https://github.com/ouaisfieu/1007/edit/main/src/methode/probabilites.md">Proposer une correction</a> — une erreur, une source manquante ? Le contenu est ouvert aux contributions.</p>
+</article>
+
+</main>
+<footer class="pied">
+  <div class="marquage marquage--pied">NON CLASSIFIÉ — SOURCES OUVERTES</div>
+  <p><strong>1007</strong> est un projet pédagogique indépendant fondé exclusivement sur des sources ouvertes. Il n'est lié à aucun service de renseignement. Les personnes citées dans des procédures en cours sont présumées innocentes. <a href="/1007/a-propos/">Charte éditoriale</a> · <a href="/1007/glossaire/">Glossaire</a> · <a href="https://github.com/ouaisfieu/1007">Code source</a></p>
+</footer>
+<div class="infobulle" role="tooltip" hidden=""></div>
+<script src="/1007/assets/js/site.js" defer=""></script>
+
+</body>
+</html>

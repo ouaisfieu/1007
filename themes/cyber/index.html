@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber : intrusions silencieuses, attaques bruyantes · 1007 — Le renseignement vu de Bruxelles</title>
+<meta name="description" content="De Belgacom aux téléphones d&#39;eurodéputés, les opérations cyber qui ont touché Bruxelles viennent d&#39;alliés comme d&#39;adversaires. Les plus graves sont silencieuses et découvertes tard, souvent par d&#39;autres ; les plus visibles sont les moins préjudiciables. Et l&#39;attribution politique reste sélective.">
+<link rel="stylesheet" href="/1007/assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>◉</text></svg>">
+<link rel="stylesheet" href="/1007/assets/css/reseaux.css">
+</head>
+<body data-base="/1007/">
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<div class="marquage" role="note">NON CLASSIFIÉ — SOURCES OUVERTES</div>
+<header class="entete">
+  <a class="logo" href="/1007/"><span class="logo__num">1007</span><span class="logo__txt">Le renseignement vu de Bruxelles</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav" aria-label="Navigation principale">
+    
+    <a href="/1007/">Briefing</a>
+    
+    <a href="/1007/dossiers/">Dossiers</a>
+    
+    <a href="/1007/themes/" aria-current="page">Thèmes</a>
+    
+    <a href="/1007/analyses/">Analyses</a>
+    
+    <a href="/1007/acteurs/">Acteurs</a>
+    
+    <a href="/1007/comparer/">Comparer</a>
+    
+    <a href="/1007/vulnerabilites/">Vulnérabilités</a>
+    
+    <a href="/1007/prospective/">Prospective</a>
+    
+    <a href="/1007/cadre-legal/">Cadre légal</a>
+    
+    <a href="/1007/chronologie/">Chronologie</a>
+    
+    <a href="/1007/carte/">Carte</a>
+    
+    <a href="/1007/reseaux/">Réseaux</a>
+    
+    <a href="/1007/methode/">Méthode</a>
+    
+    <a href="/1007/parcours/">Parcours</a>
+    
+    <a href="/1007/outils/">Outils</a>
+    
+    <a href="/1007/sources/">Sources</a>
+    
+    <a href="/1007/recherche/" class="nav__recherche" aria-label="Rechercher">⌕</a>
+  </nav>
+</header>
+<main id="contenu" data-pagefind-body="">
+
+
+<article class="fiche fiche--theme">
+  <header class="fiche__entete">
+    <p class="fiche__ref">1007/THEME/CYBER</p>
+    <p class="fiche__surtitre">Dossier thématique</p>
+    <h1>Cyber : intrusions silencieuses, attaques bruyantes</h1>
+    <p class="chapo">Le cyber est le seul mode opératoire où l&#39;on retrouve, dans le corpus de 1007, à la fois des alliés, des adversaires et des entreprises privées. C&#39;est aussi celui où l&#39;écart est le plus grand entre ce que le public perçoit et ce qui fait réellement mal.</p>
+    <dl class="fiche__meta">
+      <div><dt>Période</dt><dd>2011-2026</dd></div>
+      
+      
+      <div><dt>Confiance globale</dt><dd><a href="/1007/a-propos/#confiance" class="badge badge--conf-moderee">Confiance modérée</a></dd></div>
+      
+      
+      
+      <div><dt>Mise à jour</dt><dd>5 décembre 2026</dd></div>
+    </dl>
+  </header>
+  
+  
+  <section class="enbref" aria-label="En bref">
+    <h2>En bref</h2>
+    <ul><li>Trois familles d'opérations : l'interception des infrastructures (Belgacom, câbles), l'intrusion dans les administrations et chez les élus (SPF Intérieur et Défense, APT31), les logiciels espions sur les téléphones (Pegasus, Parlement européen).</li><li>La détection vient souvent de l'extérieur : le FBI pour APT31, des fuites pour Belgacom, un consortium de presse pour Pegasus.</li><li>La seule attribution politique belge connue, en 2022, vise des groupes chinois ; l'intrusion attribuée au GCHQ chez Belgacom n'a jamais été attribuée officiellement.</li></ul>
+  </section>
+  
+  
+  <div class="fiche__corps prose">
+    <h2>Ce que montrent les affaires</h2>
+<h3>Trois familles d'opérations</h3>
+<p><strong>Intercepter les tuyaux.</strong> La Belgique est un nœud de télécommunications. Selon l'enquête de <em>The Intercept</em>, le GCHQ britannique a compromis par étapes en 2011 les réseaux les plus sensibles de Belgacom en piégeant les ordinateurs de trois ingénieurs ; un incident de messagerie apparu à l'été 2012 est d'abord pris pour une panne, et l'entreprise ne comprend qu'en juin 2013 qu'elle a été piratée <a class="ref" data-src="intercept-2018-belgacom" href="#src-intercept-2018-belgacom" title="Belgian investigation into GCHQ Belgacom hack">[The Intercept, 17 févr. 2018]</a>. Les documents Snowden attribuent l'opération au GCHQ en septembre 2013 <a class="ref" data-src="lalibre-2013-belgacom" href="#src-lalibre-2013-belgacom" title="« Opération socialiste » sur Belgacom">[La Libre, 21 sept. 2013]</a>. En 2015, un élu autrichien affirme que le BND a intercepté pour la NSA des câbles reliant la Belgique, ce qui reste une allégation (<a href="/1007/dossiers/bnd-2015/">dossier</a>) <a class="ref" data-src="dh-2015-bnd" href="#src-dh-2015-bnd" title="Berlin accusé d’avoir piraté des câbles de Belgacom pour la NSA">[DH, 28 mai 2015]</a>.</p>
+<p><strong>S'introduire chez les décideurs.</strong> Le 18 juillet 2022, le gouvernement belge attribue à des groupes chinois des intrusions visant le SPF Intérieur (APT27, APT30 et APT31) et la Défense (UNC2814, dit aussi Gallium ou Softcell), les juge contraires aux normes de comportement responsable des États et demande aux autorités chinoises d'agir <a class="ref" data-src="be-2022-cyber-chine" href="#src-be-2022-cyber-chine" title="China: Declaration by the Minister for Foreign Affairs on behalf of the Belgian Government urging Chinese authorities to take action against malicious cyber activities undertaken by Chinese actors">[SPF Affaires étrangères, 18 juil. 2022]</a>. En 2021, APT31 avait aussi ciblé des parlementaires belges critiques de Pékin ; l'acte d'accusation américain de mars 2024 indique que le groupe a visé cette année-là tous les membres européens de l'Alliance interparlementaire sur la Chine <a class="ref" data-src="doj-2024-apt31" href="#src-doj-2024-apt31" title="Seven Hackers Associated with Chinese Government Charged with Computer Intrusions Targeting Perceived Critics of China and U.S. Businesses and Politicians">[DOJ, 25 mars 2024]</a>. Les élus belges ne l'apprennent qu'en avril 2024 <a class="ref" data-src="belga-2024-apt31" href="#src-belga-2024-apt31" title="Belgian MPs targeted by Chinese hackers call for investigation and sanctions">[Belga, avr. 2024]</a>.</p>
+<p><strong>Entrer dans les téléphones.</strong> En juillet 2021, le numéro de Charles Michel, alors Premier ministre, figure sur une liste de cibles potentielles du logiciel Pegasus, probablement sélectionnées par le Maroc, qui dément ; la présence sur la liste ne prouve pas une infection <a class="ref" data-src="bt-2021-pegasus" href="#src-bt-2021-pegasus" title="Revealed: Charles Michel as PM was targetted by Pegasus spyware">[Brussels Times, 21 juil. 2021]</a>. En février 2024, le Parlement européen annonce que des logiciels espions ont été trouvés sur les téléphones de deux membres de sa sous-commission sécurité et défense ; l'auteur n'est pas identifié <a class="ref" data-src="bt-2024-sede" href="#src-bt-2024-sede" title="Spyware found on phones of MEPs sitting on security and defence committee">[Brussels Times, 21 févr. 2024]</a>. La commission d'enquête du Parlement sur les logiciels espions avait conclu en 2023 à des violations graves du droit européen en Hongrie et en Pologne, et proposé un laboratoire européen indépendant capable d'examiner les appareils <a class="ref" data-src="pe-2023-pega" href="#src-pe-2023-pega" title="Spyware: MEPs sound alarm on threat to democracy and demand reforms">[Parlement européen, 8 mai 2023]</a>.</p>
+<h3>Le bruit, en contrepoint</h3>
+<p>Les attaques les plus visibles sont d'une autre nature. Le réseau prorusse NoName057(16), démantelé en partie en juillet 2025, recrutait ses participants par messagerie ; environ 4 000 utilisateurs auraient téléchargé un logiciel leur permettant de prendre part à ses attaques par déni de service <a class="ref" data-src="eurojust-2025-noname" href="#src-eurojust-2025-noname" title="Hacktivist group responsible for cyberattacks on critical infrastructure in Europe taken down">[Eurojust, 16 juil. 2025]</a>. La VSSE juge ce type d'attaques contre des sites belges « plus gênantes que réellement préjudiciables » <a class="ref" data-src="vsse-ir-2025" href="#src-vsse-ir-2025" title="Intelligence Report 2025">[VSSE 2025, p. 10-11]</a>. Côté défense, le SGRS signale plus de 19 000 cyberincidents enregistrés en 2024, dont plus de 1 100 à haut risque <a class="ref" data-src="sgrs-ra-2025" href="#src-sgrs-ra-2025" title="Rapport annuel 2025">[SGRS 2025, p. 31]</a>.</p>
+<h3>La réponse</h3>
+<p>Depuis le 18 octobre 2024, la Belgique applique pleinement la directive européenne NIS2, la première des États membres selon le Centre pour la cybersécurité : le nombre de secteurs concernés passe de 7 à 18, et au moins 2 500 organisations doivent signaler leurs incidents significatifs au CCB <a class="ref" data-src="ccb-2024-nis2" href="#src-ccb-2024-nis2" title="La Belgique est le premier État membre de l'Union européenne à mettre complètement en œuvre les nouvelles règles en matière de cybersécurité (NIS2)">[CCB, 18 oct. 2024]</a>. L'Union demande en outre de protéger les infrastructures critiques par une cryptographie résistante aux ordinateurs quantiques au plus tard fin 2030 <a class="ref" data-src="ce-2025-pqc" href="#src-ce-2025-pqc" title="EU reinforces its cybersecurity with post-quantum cryptography">[Commission, 23 juin 2025]</a>.</p>
+<h2>Lecture transversale</h2>
+<div class="jugement jugement--elevee">
+<div class="jugement__meta"><span class="jugement__ref">J1</span>
+<a href="/1007/methode/probabilites/" class="badge badge--proba" title="95–99 %">Presque certain <small>(95–99 %)</small></a>
+<a href="/1007/a-propos/#confiance" class="badge badge--conf-elevee">Confiance élevée</a></div>
+<div class="jugement__texte"><p>Des administrations belges, des élus et des infrastructures établies en Belgique ont été visés par des opérations cyber attribuées à <strong>plusieurs États</strong>, adversaires comme alliés. Le jugement repose sur une attribution officielle belge (2022), un acte d'accusation américain (2024), et des documents Snowden que l'enquête de presse de 2018 recoupe avec des sources proches de l'enquête belge (Belgacom).</p>
+</div></div>
+<div class="jugement jugement--moderee">
+<div class="jugement__meta"><span class="jugement__ref">J2</span>
+<a href="/1007/methode/probabilites/" class="badge badge--proba" title="80–95 %">Très probable <small>(80–95 %)</small></a>
+<a href="/1007/a-propos/#confiance" class="badge badge--conf-moderee">Confiance modérée</a></div>
+<div class="jugement__texte"><p>La détection des opérations les plus graves vient <strong>souvent de l'extérieur</strong> de la cible et arrive <strong>tard</strong> : près de deux ans pour Belgacom, qui a d'abord cru à une panne ; trois ans entre le ciblage d'APT31 et l'information des élus, découvert par le FBI. Les intrusions efficaces sont conçues pour ne pas être vues.</p>
+</div></div>
+<div class="jugement jugement--faible">
+<div class="jugement__meta"><span class="jugement__ref">J3</span>
+<a href="/1007/methode/probabilites/" class="badge badge--proba" title="55–80 %">Probable <small>(55–80 %)</small></a>
+<a href="/1007/a-propos/#confiance" class="badge badge--conf-faible">Confiance faible</a></div>
+<div class="jugement__texte"><p>L'<a class="terme" href="/1007/glossaire/#attribution" data-def="Désignation de l'auteur d'une opération, surtout cyber. L'attribution technique identifie un groupe à partir de traces (outils, infrastructures, horaires) ; l'attribution politique est la décision d'un gouvernement de désigner publiquement un État ou un groupe, avec un coût diplomatique. La seconde ne suit pas toujours la première.">attribution politique</a> belge est sélective : exercée en 2022 contre des groupes chinois, elle n'a jamais été rendue publique pour l'intrusion attribuée au GCHQ, pourtant documentée et plus coûteuse pour sa victime, qui a remplacé des milliers d'ordinateurs <a class="ref" data-src="intercept-2018-belgacom" href="#src-intercept-2018-belgacom" title="Belgian investigation into GCHQ Belgacom hack">[The Intercept, 17 févr. 2018]</a>. Le coût diplomatique pèse vraisemblablement autant que la solidité de la preuve.</p>
+</div></div>
+<aside class="encadre encadre--reflexion"><p class="encadre__titre">La perception inversée</p><p>Ce qui fait la une (sites publics rendus inaccessibles quelques heures, revendications sur messagerie) est ce qui cause le moins de dommage. Ce qui en cause le plus (un opérateur compromis pendant deux ans, des élus surveillés sans le savoir) ne se voit que lorsqu'un tiers le révèle. Une opinion qui jugerait la menace cyber à son volume médiatique se tromperait deux fois : en surestimant le bruit, et en sous-estimant le silence. La même erreur guette l'analyste qui compte les incidents : 19 000 incidents enregistrés disent l'activité des défenseurs autant que celle des attaquants.</p>
+</aside>
+<h2>Hypothèse alternative</h2>
+<p>L'inégalité de traitement entre attributions (J3) peut aussi s'expliquer par la <strong>nature de la preuve</strong> : en 2022, les services belges disposaient de leurs propres constatations sur leurs propres réseaux, alors que l'attribution de Belgacom repose sur des documents fuités qu'un gouvernement peut difficilement invoquer officiellement. Cette lecture est compatible avec les faits publics ; elle n'explique pas l'absence de toute réaction officielle depuis 2018.</p>
+<h2>Ce qui manque pour juger</h2>
+<ul>
+<li>L'identité de l'auteur et la nature des logiciels trouvés sur les téléphones des eurodéputés en 2024.</li>
+<li>Une analyse établissant si le téléphone de l'ancien Premier ministre a effectivement été infecté.</li>
+<li>Les conclusions de l'enquête du parquet fédéral sur Belgacom, ouverte en 2013.</li>
+<li>Une statistique publique des incidents notifiés au CCB depuis l'entrée en vigueur de NIS2.</li>
+</ul>
+<h2>Indicateurs à surveiller</h2>
+<ul>
+<li>Une nouvelle attribution officielle belge, et l'État qu'elle vise.</li>
+<li>La création du laboratoire européen d'examen des appareils proposé par la commission PEGA.</li>
+<li>Les premiers bilans publics de NIS2 en Belgique.</li>
+<li>L'état d'avancement de la migration post-quantique des infrastructures critiques, à l'échéance de 2030.</li>
+</ul>
+
+  </div>
+  
+
+
+<section class="panorama" aria-labelledby="panorama-titre" data-pagefind-ignore="">
+  <h2 id="panorama-titre">Le thème dans 1007</h2>
+
+  <p class="panorama__solidite">Ce thème s'appuie sur <strong>6 affaires</strong> du site.
+    <span class="badge badge--statut-etabli" title="Statut « fait établi » ou « jugé »">1 établie ou jugée</span>
+    <span class="badge badge--statut-instruction" title="Enquête en cours, attribution par la presse, allégation ou procédure classée">4 présumées</span>
+    <span class="badge badge--statut-non-attribue" title="Faits établis, auteur non désigné">1 sans auteur désigné</span>
+    <br><small>Plus la part d'affaires présumées est forte, plus les jugements de cette page reposent sur des enquêtes, des attributions de presse ou des allégations : c'est une mesure de la solidité de la base, pas de la gravité de la menace.</small></p>
+
+  <h3>Les affaires</h3>
+  <ul class="grille grille--serree">
+  
+    <li><a class="carte-item" href="/1007/dossiers/belgacom-2013/">
+      <span class="meta">Intrusion à partir de 2011, révélée en septembre 2013</span>
+      <h4>Belgacom et l&#39;« Operation Socialist » (2011-2013)</h4>
+      <span><span class="badge badge--statut-attribue-presse" title="Attribution ou faits établis par des enquêtes journalistiques, sans confirmation judiciaire.">Attribution par la presse</span></span>
+    </a></li>
+  
+    <li><a class="carte-item" href="/1007/dossiers/bnd-2015/">
+      <span class="meta">Interceptions alléguées de 2004 à 2008 au moins ; révélations en mai-juin 2015</span>
+      <h4>Le BND et les câbles belges (révélé en 2015)</h4>
+      <span><span class="badge badge--statut-allegation" title="Information rapportée, contestée par les intéressés, non vérifiée par une autorité.">Allégation</span></span>
+    </a></li>
+  
+    <li><a class="carte-item" href="/1007/analyses/hors-de-l-etat/">
+      <span class="meta">21 juillet 2021</span>
+      <h4>Pegasus : un Premier ministre belge sur une liste de cibles (2021)</h4>
+      <span><span class="badge badge--statut-allegation" title="Information rapportée, contestée par les intéressés, non vérifiée par une autorité.">Allégation</span> <small>affaire sans dossier propre</small></span>
+    </a></li>
+  
+    <li><a class="carte-item" href="/1007/themes/cyber/">
+      <span class="meta">Déclaration du 18 juillet 2022</span>
+      <h4>La Belgique attribue des cyberattaques à des groupes chinois (2022)</h4>
+      <span><span class="badge badge--statut-etabli" title="Fait public, documenté par des sources primaires ou concordantes.">Fait établi</span> <small>affaire sans dossier propre</small></span>
+    </a></li>
+  
+    <li><a class="carte-item" href="/1007/analyses/hors-de-l-etat/">
+      <span class="meta">21 février 2024</span>
+      <h4>Logiciels espions sur les téléphones de deux eurodéputés (2024)</h4>
+      <span><span class="badge badge--statut-non-attribue" title="Les faits sont établis mais aucun auteur n&#39;a été publiquement désigné.">Non attribué</span> <small>affaire sans dossier propre</small></span>
+    </a></li>
+  
+    <li><a class="carte-item" href="/1007/dossiers/apt31-parlementaires-2024/">
+      <span class="meta">Ciblage en 2021 ; révélation publique en avril 2024</span>
+      <h4>Des parlementaires belges visés par APT31 (2021-2024)</h4>
+      <span><span class="badge badge--statut-attribue-presse" title="Attribution ou faits établis par des enquêtes journalistiques, sans confirmation judiciaire.">Attribution par la presse</span></span>
+    </a></li>
+  
+  </ul>
+
+  <h3 id="sous-graphe">Le sous-graphe</h3>
+  <figure class="mini-reseau">
+    <div class="mini-reseau__cadre">
+      <svg class="mini-reseau__svg" viewBox="0 0 722 293" role="group" aria-label="Sous-graphe du thème : 18 acteurs et affaires, 17 liens. La liste des liens suit le graphe.">
+        <g>
+        <g class="lien lien--cause lien--presume"><title>GCHQ · désigné comme auteur ou bénéficiaire · Belgacom 2013 (lien présumé)</title><line class="lien__trait" x1="32" y1="63.7" x2="115.4" y2="52.1"></line></g>
+        <g class="lien lien--cible lien--etabli"><title>Belgacom / Proximus · visé · Belgacom 2013 (lien établi)</title><line class="lien__trait" x1="215.7" y1="23.8" x2="115.4" y2="52.1"></line></g>
+        <g class="lien lien--reponse lien--etabli"><title>Parquet fédéral · enquête, poursuit ou juge · Belgacom 2013 (lien établi)</title><line class="lien__trait" x1="174.6" y1="125.8" x2="115.4" y2="52.1"></line></g>
+        <g class="lien lien--cause lien--presume"><title>BND · désigné comme auteur ou bénéficiaire · Câbles et BND 2015 (lien présumé)</title><line class="lien__trait" x1="324.4" y1="40.5" x2="281.1" y2="120.1"></line></g>
+        <g class="lien lien--cause lien--presume"><title>NSA · désigné comme auteur ou bénéficiaire · Câbles et BND 2015 (lien présumé)</title><line class="lien__trait" x1="365.4" y1="99.9" x2="281.1" y2="120.1"></line></g>
+        <g class="lien lien--cible lien--presume"><title>Belgacom / Proximus · visé · Câbles et BND 2015 (lien présumé)</title><line class="lien__trait" x1="215.7" y1="23.8" x2="281.1" y2="120.1"></line></g>
+        <g class="lien lien--reponse lien--etabli"><title>Parquet fédéral · enquête, poursuit ou juge · Câbles et BND 2015 (lien établi)</title><line class="lien__trait" x1="174.6" y1="125.8" x2="281.1" y2="120.1"></line></g>
+        <g class="lien lien--cause lien--presume"><title>APT31 · désigné comme auteur ou bénéficiaire · Élus ciblés 2024 (lien présumé)</title><line class="lien__trait" x1="407" y1="99.6" x2="497.8" y2="98.1"></line></g>
+        <g class="lien lien--cible lien--presume"><title>Chambre · visé · Élus ciblés 2024 (lien présumé)</title><line class="lien__trait" x1="442.4" y1="158.3" x2="497.8" y2="98.1"></line></g>
+        <g class="lien lien--cible lien--presume"><title>Parlement européen · visé · Élus ciblés 2024 (lien présumé)</title><line class="lien__trait" x1="555.2" y1="191" x2="497.8" y2="98.1"></line></g>
+        <g class="lien lien--reponse lien--etabli"><title>FBI · détecte, signale ou évalue · Élus ciblés 2024 (lien établi)</title><line class="lien__trait" x1="477.7" y1="194" x2="497.8" y2="98.1"></line></g>
+        <g class="lien lien--cause lien--presume"><title>Maroc · désigné comme auteur ou bénéficiaire · Pegasus 2021 (lien présumé)</title><line class="lien__trait" x1="33" y1="253.9" x2="115.8" y2="240.5"></line></g>
+        <g class="lien lien--cause lien--presume"><title>NSO Group · outil ou relais · Pegasus 2021 (lien présumé)</title><line class="lien__trait" x1="56.5" y1="178.3" x2="115.8" y2="240.5"></line></g>
+        <g class="lien lien--cible lien--presume"><title>Gouvernement fédéral · visé · Pegasus 2021 (lien présumé)</title><line class="lien__trait" x1="219.4" y1="228.9" x2="115.8" y2="240.5"></line></g>
+        <g class="lien lien--cause lien--etabli"><title>APT31 · désigné comme auteur ou bénéficiaire · Cyberattaques SPF 2022 (lien établi)</title><line class="lien__trait" x1="407" y1="99.6" x2="332.8" y2="168.9"></line></g>
+        <g class="lien lien--reponse lien--etabli"><title>Gouvernement fédéral · riposte : déjoue, expulse, sanctionne · Cyberattaques SPF 2022 (lien établi)</title><line class="lien__trait" x1="219.4" y1="228.9" x2="332.8" y2="168.9"></line></g>
+        <g class="lien lien--cible lien--etabli"><title>Parlement européen · visé · Logiciels espions PE 2024 (lien établi)</title><line class="lien__trait" x1="555.2" y1="191" x2="621.6" y2="78.3"></line></g>
+        </g>
+        <g>
+        <a href="/1007/reseaux/#belgacom-2013" class="noeud noeud--affaire" transform="translate(115.4 52.1)"><title>Belgacom et l&#39;« Operation Socialist » (2011-2013) — ouvrir dans le graphe complet</title><rect class="forme forme--affaire" x="-7" y="-7" width="14" height="14" rx="2"></rect><text x="0" y="19" text-anchor="middle">Belgacom 2013</text></a>
+        <a href="/1007/reseaux/#bnd-2015" class="noeud noeud--affaire" transform="translate(281.1 120.1)"><title>Le BND et les câbles belges (révélé en 2015) — ouvrir dans le graphe complet</title><rect class="forme forme--affaire" x="-7" y="-7" width="14" height="14" rx="2"></rect><text x="0" y="19" text-anchor="middle">Câbles et BND 2015</text></a>
+        <a href="/1007/reseaux/#pegasus-2021" class="noeud noeud--affaire" transform="translate(115.8 240.5)"><title>Pegasus : un Premier ministre belge sur une liste de cibles (2021) — ouvrir dans le graphe complet</title><rect class="forme forme--affaire" x="-7" y="-7" width="14" height="14" rx="2"></rect><text x="0" y="19" text-anchor="middle">Pegasus 2021</text></a>
+        <a href="/1007/reseaux/#cyberattaques-spf-2022" class="noeud noeud--affaire" transform="translate(332.8 168.9)"><title>La Belgique attribue des cyberattaques à des groupes chinois (2022) — ouvrir dans le graphe complet</title><rect class="forme forme--affaire" x="-7" y="-7" width="14" height="14" rx="2"></rect><text x="0" y="19" text-anchor="middle">Cyberattaques SPF 2022</text></a>
+        <a href="/1007/reseaux/#apt31-parlementaires-2024" class="noeud noeud--affaire" transform="translate(497.8 98.1)"><title>Des parlementaires belges visés par APT31 (2021-2024) — ouvrir dans le graphe complet</title><rect class="forme forme--affaire" x="-7" y="-7" width="14" height="14" rx="2"></rect><text x="0" y="19" text-anchor="middle">Élus ciblés 2024</text></a>
+        <a href="/1007/reseaux/#logiciels-espions-pe" class="noeud noeud--affaire" transform="translate(621.6 78.3)"><title>Logiciels espions sur les téléphones de deux eurodéputés (2024) — ouvrir dans le graphe complet</title><rect class="forme forme--affaire" x="-7" y="-7" width="14" height="14" rx="2"></rect><text x="0" y="19" text-anchor="middle">Logiciels espions PE 2024</text></a>
+        <a href="/1007/reseaux/#gchq" class="noeud noeud--service" transform="translate(32 63.7)"><title>GCHQ — ouvrir dans le graphe complet</title><polygon class="forme forme--service" points="0,-8 8,0 0,8 -8,0"></polygon><text x="0" y="19" text-anchor="middle">GCHQ</text></a>
+        <a href="/1007/reseaux/#nsa" class="noeud noeud--service" transform="translate(365.4 99.9)"><title>NSA — ouvrir dans le graphe complet</title><polygon class="forme forme--service" points="0,-8 8,0 0,8 -8,0"></polygon><text x="0" y="19" text-anchor="middle">NSA</text></a>
+        <a href="/1007/reseaux/#apt31" class="noeud noeud--service" transform="translate(407 99.6)"><title>APT31 — ouvrir dans le graphe complet</title><polygon class="forme forme--service" points="0,-8.8 8.8,0 0,8.8 -8.8,0"></polygon><text x="0" y="19.8" text-anchor="middle">APT31</text></a>
+        <a href="/1007/reseaux/#nso" class="noeud noeud--organisation" transform="translate(56.5 178.3)"><title>NSO Group — ouvrir dans le graphe complet</title><circle class="forme forme--organisation" r="7"></circle><text x="0" y="19" text-anchor="middle">NSO Group</text></a>
+        <a href="/1007/reseaux/#belgacom" class="noeud noeud--organisation" transform="translate(215.7 23.8)"><title>Belgacom / Proximus — ouvrir dans le graphe complet</title><circle class="forme forme--organisation" r="7.8"></circle><text x="0" y="19.8" text-anchor="middle">Belgacom / Proximus</text></a>
+        <a href="/1007/reseaux/#parquet-federal" class="noeud noeud--belgique" transform="translate(174.6 125.8)"><title>Parquet fédéral — ouvrir dans le graphe complet</title><circle class="forme forme--belgique" r="7.8"></circle><text x="0" y="-11.8" text-anchor="middle">Parquet fédéral</text></a>
+        <a href="/1007/reseaux/#bnd" class="noeud noeud--service" transform="translate(324.4 40.5)"><title>BND — ouvrir dans le graphe complet</title><polygon class="forme forme--service" points="0,-8 8,0 0,8 -8,0"></polygon><text x="0" y="19" text-anchor="middle">BND</text></a>
+        <a href="/1007/reseaux/#chambre" class="noeud noeud--belgique" transform="translate(442.4 158.3)"><title>Chambre — ouvrir dans le graphe complet</title><circle class="forme forme--belgique" r="7"></circle><text x="0" y="19" text-anchor="middle">Chambre</text></a>
+        <a href="/1007/reseaux/#parlement-europeen" class="noeud noeud--international" transform="translate(555.2 191)"><title>Parlement européen — ouvrir dans le graphe complet</title><circle class="forme forme--international" r="7.8"></circle><text x="0" y="19.8" text-anchor="middle">Parlement européen</text></a>
+        <a href="/1007/reseaux/#fbi" class="noeud noeud--service" transform="translate(477.7 194)"><title>FBI — ouvrir dans le graphe complet</title><polygon class="forme forme--service" points="0,-8 8,0 0,8 -8,0"></polygon><text x="0" y="19" text-anchor="middle">FBI</text></a>
+        <a href="/1007/reseaux/#maroc" class="noeud noeud--etat" transform="translate(33 253.9)"><title>Maroc — ouvrir dans le graphe complet</title><circle class="forme forme--etat" r="7"></circle><text x="0" y="19" text-anchor="middle">Maroc</text></a>
+        <a href="/1007/reseaux/#gouvernement-federal" class="noeud noeud--belgique" transform="translate(219.4 228.9)"><title>Gouvernement fédéral — ouvrir dans le graphe complet</title><circle class="forme forme--belgique" r="7.8"></circle><text x="0" y="-11.8" text-anchor="middle">Gouvernement fédéral</text></a>
+        </g>
+      </svg>
+    </div>
+    <figcaption class="reseau__legende">
+      <span><svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-6" y="-6" width="12" height="12" rx="2" class="forme forme--affaire"></rect></svg>Affaire</span><span><svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="6" class="forme forme--etat"></circle></svg>État étranger</span><span><svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true"><polygon points="0,-7 7,0 0,7 -7,0" class="forme forme--service"></polygon></svg>Service ou administration étrangère</span><span><svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="6" class="forme forme--belgique"></circle></svg>Institution belge</span><span><svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="6" class="forme forme--international"></circle></svg>Institution européenne ou internationale</span><span><svg class="reseau__pastille" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="6" class="forme forme--organisation"></circle></svg>Entreprise, université ou ONG</span>
+      <span><svg class="reseau__trait" viewBox="0 0 28 8" aria-hidden="true"><line x1="0" y1="4" x2="28" y2="4" class="trait trait--etabli"></line></svg>Lien établi</span>
+      <span><svg class="reseau__trait" viewBox="0 0 28 8" aria-hidden="true"><line x1="0" y1="4" x2="28" y2="4" class="trait trait--presume"></line></svg>Lien présumé</span>
+      <span class="reseau__note">Les affaires du thème, les acteurs qui leur sont liés et les liens qui les relient entre eux, tirés du <a href="/1007/reseaux/">graphe complet</a>. Un clic sur un nœud l'ouvre dans le graphe complet, avec ses sources. Un lien n'est pas une accusation : les liens présumés (tirets) ne sont pas jugés.</span>
+    </figcaption>
+    <details class="mini-reseau__liste">
+      <summary>Lire les 17 liens</summary>
+      <ul>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#gchq">GCHQ</a> · désigné comme auteur ou bénéficiaire · <a href="/1007/reseaux/#belgacom-2013">Belgacom 2013</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-attribue-presse">Attribution par la presse</span></li>
+      
+        <li class="reseau-liste__lien--etabli"><a href="/1007/reseaux/#belgacom">Belgacom / Proximus</a> · visé · <a href="/1007/reseaux/#belgacom-2013">Belgacom 2013</a> <span class="badge badge--certitude-etabli">Lien établi</span> <span class="badge badge--statut-etabli">Fait établi</span></li>
+      
+        <li class="reseau-liste__lien--etabli"><a href="/1007/reseaux/#parquet-federal">Parquet fédéral</a> · enquête, poursuit ou juge · <a href="/1007/reseaux/#belgacom-2013">Belgacom 2013</a> <span class="badge badge--certitude-etabli">Lien établi</span> <span class="badge badge--statut-etabli">Fait établi</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#bnd">BND</a> · désigné comme auteur ou bénéficiaire · <a href="/1007/reseaux/#bnd-2015">Câbles et BND 2015</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-allegation">Allégation</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#nsa">NSA</a> · désigné comme auteur ou bénéficiaire · <a href="/1007/reseaux/#bnd-2015">Câbles et BND 2015</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-allegation">Allégation</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#belgacom">Belgacom / Proximus</a> · visé · <a href="/1007/reseaux/#bnd-2015">Câbles et BND 2015</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-allegation">Allégation</span></li>
+      
+        <li class="reseau-liste__lien--etabli"><a href="/1007/reseaux/#parquet-federal">Parquet fédéral</a> · enquête, poursuit ou juge · <a href="/1007/reseaux/#bnd-2015">Câbles et BND 2015</a> <span class="badge badge--certitude-etabli">Lien établi</span> <span class="badge badge--statut-etabli">Fait établi</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#apt31">APT31</a> · désigné comme auteur ou bénéficiaire · <a href="/1007/reseaux/#apt31-parlementaires-2024">Élus ciblés 2024</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-attribue-presse">Attribution par la presse</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#chambre">Chambre</a> · visé · <a href="/1007/reseaux/#apt31-parlementaires-2024">Élus ciblés 2024</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-attribue-presse">Attribution par la presse</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#parlement-europeen">Parlement européen</a> · visé · <a href="/1007/reseaux/#apt31-parlementaires-2024">Élus ciblés 2024</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-attribue-presse">Attribution par la presse</span></li>
+      
+        <li class="reseau-liste__lien--etabli"><a href="/1007/reseaux/#fbi">FBI</a> · détecte, signale ou évalue · <a href="/1007/reseaux/#apt31-parlementaires-2024">Élus ciblés 2024</a> <span class="badge badge--certitude-etabli">Lien établi</span> <span class="badge badge--statut-etabli">Fait établi</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#maroc">Maroc</a> · désigné comme auteur ou bénéficiaire · <a href="/1007/reseaux/#pegasus-2021">Pegasus 2021</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-allegation">Allégation</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#nso">NSO Group</a> · outil ou relais · <a href="/1007/reseaux/#pegasus-2021">Pegasus 2021</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-allegation">Allégation</span></li>
+      
+        <li class="reseau-liste__lien--presume"><a href="/1007/reseaux/#gouvernement-federal">Gouvernement fédéral</a> · visé · <a href="/1007/reseaux/#pegasus-2021">Pegasus 2021</a> <span class="badge badge--certitude-presume">Lien présumé</span> <span class="badge badge--statut-allegation">Allégation</span></li>
+      
+        <li class="reseau-liste__lien--etabli"><a href="/1007/reseaux/#apt31">APT31</a> · désigné comme auteur ou bénéficiaire · <a href="/1007/reseaux/#cyberattaques-spf-2022">Cyberattaques SPF 2022</a> <span class="badge badge--certitude-etabli">Lien établi</span> <span class="badge badge--statut-etabli">Fait établi</span></li>
+      
+        <li class="reseau-liste__lien--etabli"><a href="/1007/reseaux/#gouvernement-federal">Gouvernement fédéral</a> · riposte : déjoue, expulse, sanctionne · <a href="/1007/reseaux/#cyberattaques-spf-2022">Cyberattaques SPF 2022</a> <span class="badge badge--certitude-etabli">Lien établi</span> <span class="badge badge--statut-etabli">Fait établi</span></li>
+      
+        <li class="reseau-liste__lien--etabli"><a href="/1007/reseaux/#parlement-europeen">Parlement européen</a> · visé · <a href="/1007/reseaux/#logiciels-espions-pe">Logiciels espions PE 2024</a> <span class="badge badge--certitude-etabli">Lien établi</span> <span class="badge badge--statut-etabli">Fait établi</span></li>
+      
+      </ul>
+    </details>
+  </figure>
+
+  <h3>Les failles qu'il exploite</h3>
+  <ul class="panorama__failles">
+  
+    <li><a href="/1007/vulnerabilites/elus/">Élus, assistants et entourages</a> <a href="/1007/vulnerabilites/#matrice" class="badge badge--vuln-elevee" title="Score de vulnérabilité sur 15">Élevée · 11/15</a> <small>↗ en hausse</small></li>
+  
+    <li><a href="/1007/vulnerabilites/ports-infrastructures/">Ports, logistique et infrastructures critiques</a> <a href="/1007/vulnerabilites/#matrice" class="badge badge--vuln-elevee" title="Score de vulnérabilité sur 15">Élevée · 11/15</a> <small>→ stable</small></li>
+  
+    <li><a href="/1007/vulnerabilites/lanceurs-d-alerte/">Signalement et protection des lanceurs d&#39;alerte</a> <a href="/1007/vulnerabilites/#matrice" class="badge badge--vuln-moderee" title="Score de vulnérabilité sur 15">Modérée · 8/15</a> <small>↘ en baisse</small></li>
+  
+  </ul>
+
+  
+  
+  <h3>Croisements</h3>
+  <ul class="panorama__croisements">
+  
+    <li><a href="/1007/themes/entre-allies/">Entre alliés : l&#39;espionnage que l&#39;on ne dénonce pas</a> : 2 affaires en commun (Belgacom 2013, Câbles et BND 2015)</li>
+  
+    <li><a href="/1007/themes/chine/">La Chine à Bruxelles : la stratégie de l&#39;étendue</a> : 1 affaire en commun (Élus ciblés 2024)</li>
+  
+    <li><a href="/1007/themes/institutions-europeennes/">Les institutions européennes : une cible sans contre-espionnage propre</a> : 1 affaire en commun (Logiciels espions PE 2024)</li>
+  
+    <li><a href="/1007/themes/partenaires/">Les partenaires qui paient : Golfe, Maroc et l&#39;influence des amis</a> : 1 affaire en commun (Pegasus 2021)</li>
+  
+    <li><a href="/1007/themes/repression-transnationale/">Répression transnationale : quand un État poursuit ses opposants jusqu&#39;à Bruxelles</a> : 1 affaire en commun (Élus ciblés 2024)</li>
+  
+  </ul>
+  
+
+  
+  <h3>Repères</h3>
+  <ol class="reperes">
+  
+    <li><span class="reperes__date">2011</span> <a href="/1007/dossiers/belgacom-2013/">Compromission progressive de Belgacom</a> <span class="badge badge--statut-attribue-presse">Attribution par la presse</span></li>
+  
+    <li><span class="reperes__date">juillet 2013</span> <a href="/1007/dossiers/belgacom-2013/">Belgacom porte plainte</a> <span class="badge badge--statut-etabli">Fait établi</span></li>
+  
+    <li><span class="reperes__date">20 septembre 2013</span> <a href="/1007/dossiers/belgacom-2013/">« Operation Socialist » révélée</a> <span class="badge badge--statut-attribue-presse">Attribution par la presse</span></li>
+  
+    <li><span class="reperes__date">28 mai 2015</span> <a href="/1007/dossiers/bnd-2015/">Soupçons d’interceptions allemandes sur des câbles belges</a> <span class="badge badge--statut-allegation">Allégation</span></li>
+  
+    <li><span class="reperes__date">2021</span> <a href="/1007/dossiers/apt31-parlementaires-2024/">Des élus belges ciblés par APT31</a> <span class="badge badge--statut-attribue-presse">Attribution par la presse</span></li>
+  
+    <li><span class="reperes__date">21 juillet 2021</span> <a href="/1007/analyses/hors-de-l-etat/">Pegasus : le numéro de Charles Michel sur une liste de cibles</a> <span class="badge badge--statut-allegation">Allégation</span></li>
+  
+    <li><span class="reperes__date">18 juillet 2022</span> <a href="/1007/themes/cyber/">La Belgique attribue des cyberattaques à des groupes chinois</a> <span class="badge badge--statut-etabli">Fait établi</span></li>
+  
+    <li><span class="reperes__date">21 février 2024</span> <a href="/1007/analyses/hors-de-l-etat/">Logiciels espions sur les téléphones de deux eurodéputés</a> <span class="badge badge--statut-non-attribue">Non attribué</span></li>
+  
+    <li><span class="reperes__date">29 avril 2024</span> <a href="/1007/dossiers/apt31-parlementaires-2024/">Les élus ciblés par APT31 réclament une attribution</a> <span class="badge badge--statut-attribue-presse">Attribution par la presse</span></li>
+  
+  </ol>
+  <p><a href="/1007/chronologie/">Toute la chronologie →</a></p>
+  
+</section>
+
+  
+  <section class="biblio" id="sources">
+    <h2>Sources citées</h2>
+    <ol>
+    
+      <li id="src-intercept-2018-belgacom">
+        <span class="badge badge--fiab-B" title="Fiabilité de la source (voir la charte)">B</span>
+        The Intercept (Ryan Gallagher), « <a href="https://theintercept.com/2018/02/17/gchq-belgacom-investigation-europe-hack/" rel="noopener external">Belgian investigation into GCHQ Belgacom hack</a> », 17 février 2018 <small>[en]</small>.
+        
+      </li>
+    
+      <li id="src-lalibre-2013-belgacom">
+        <span class="badge badge--fiab-B" title="Fiabilité de la source (voir la charte)">B</span>
+        La Libre Belgique, « <a href="https://www.lalibre.be/international/2013/09/21/operation-socialiste-sur-belgacom-DNK7SNIYEFDXPGIWA2UKFZTTPE/" rel="noopener external">« Opération socialiste » sur Belgacom</a> », 21 septembre 2013.
+        
+      </li>
+    
+      <li id="src-dh-2015-bnd">
+        <span class="badge badge--fiab-B" title="Fiabilité de la source (voir la charte)">B</span>
+        La DH, « <a href="https://www.dhnet.be/actu/monde/2015/05/28/berlin-accuse-davoir-pirate-des-cables-de-belgacom-pour-la-nsa-34ZRGZPAQBCQLHADWYQVPHLIRE/" rel="noopener external">Berlin accusé d’avoir piraté des câbles de Belgacom pour la NSA</a> », 28 mai 2015.
+        
+      </li>
+    
+      <li id="src-be-2022-cyber-chine">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        SPF Affaires étrangères (diplomatie.belgium.be), « <a href="https://diplomatie.belgium.be/en/news/declaration-minister-foreign-affairs-malicious-cyber-activities" rel="noopener external">China: Declaration by the Minister for Foreign Affairs on behalf of the Belgian Government urging Chinese authorities to take action against malicious cyber activities undertaken by Chinese actors</a> », 18 juillet 2022 <small>[en]</small>.
+        <small class="biblio__note">Attribution officielle des intrusions visant le SPF Intérieur (APT27, APT30, APT31) et la Défense (UNC2814/Gallium/Softcell).</small>
+      </li>
+    
+      <li id="src-doj-2024-apt31">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        U.S. Department of Justice, « <a href="https://www.justice.gov/archives/opa/pr/seven-hackers-associated-chinese-government-charged-computer-intrusions-targeting-perceived" rel="noopener external">Seven Hackers Associated with Chinese Government Charged with Computer Intrusions Targeting Perceived Critics of China and U.S. Businesses and Politicians</a> », 25 mars 2024 <small>[en]</small>.
+        <small class="biblio__note">Acte d&#39;accusation : les personnes visées sont présumées innocentes.</small>
+      </li>
+    
+      <li id="src-belga-2024-apt31">
+        <span class="badge badge--fiab-B" title="Fiabilité de la source (voir la charte)">B</span>
+        Belga News Agency, « <a href="https://www.belganewsagency.eu/belgian-mps-targeted-by-chinese-hackers-call-for-investigation-and-sanctions" rel="noopener external">Belgian MPs targeted by Chinese hackers call for investigation and sanctions</a> », avril 2024 <small>[en]</small>.
+        
+      </li>
+    
+      <li id="src-bt-2021-pegasus">
+        <span class="badge badge--fiab-B" title="Fiabilité de la source (voir la charte)">B</span>
+        The Brussels Times, « <a href="https://www.brusselstimes.com/news/belgium-all-news/178377/revealed-charles-michel-as-pm-was-targetted-by-pegasus-spyware/" rel="noopener external">Revealed: Charles Michel as PM was targetted by Pegasus spyware</a> », 21 juillet 2021 <small>[en]</small>.
+        <small class="biblio__note">Le titre va plus loin que le contenu : la présence d&#39;un numéro sur la liste ne prouve pas une infection.</small>
+      </li>
+    
+      <li id="src-bt-2024-sede">
+        <span class="badge badge--fiab-B" title="Fiabilité de la source (voir la charte)">B</span>
+        The Brussels Times, « <a href="https://brusselstimes.com/934463/spyware-found-on-phones-of-meps-sitting-on-security-and-defence-committee" rel="noopener external">Spyware found on phones of MEPs sitting on security and defence committee</a> », 21 février 2024 <small>[en]</small>.
+        
+      </li>
+    
+      <li id="src-pe-2023-pega">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        Parlement européen, « <a href="https://www.europarl.europa.eu/news/en/press-room/20230505IPR84901/spyware-meps-sound-alarm-on-threat-to-democracy-and-demand-reforms" rel="noopener external">Spyware: MEPs sound alarm on threat to democracy and demand reforms</a> », 8 mai 2023 <small>[en]</small>.
+        
+      </li>
+    
+      <li id="src-eurojust-2025-noname">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        Eurojust, « <a href="https://www.eurojust.europa.eu/news/hacktivist-group-responsible-cyberattacks-critical-infrastructure-europe-taken-down" rel="noopener external">Hacktivist group responsible for cyberattacks on critical infrastructure in Europe taken down</a> », 16 juillet 2025 <small>[en]</small>.
+        
+      </li>
+    
+      <li id="src-vsse-ir-2025">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        Sûreté de l’État (VSSE), « <a href="https://vsse.be/sites/default/files/2026-01/IR25-FR_0.pdf" rel="noopener external">Intelligence Report 2025</a> », janvier 2026.
+        <small class="biblio__note">Rapport public publié en janvier 2026. Pages citées d’après la version française.</small>
+      </li>
+    
+      <li id="src-sgrs-ra-2025">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        Service général du renseignement et de la sécurité (SGRS), « <a href="https://www.sgrs.be/wp-content/uploads/RA25FR.pdf" rel="noopener external">Rapport annuel 2025</a> », 2026.
+        
+      </li>
+    
+      <li id="src-ccb-2024-nis2">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        Centre pour la Cybersécurité Belgique (news.belgium.be), « <a href="https://news.belgium.be/fr/node/38221/pdf" rel="noopener external">La Belgique est le premier État membre de l&#39;Union européenne à mettre complètement en œuvre les nouvelles règles en matière de cybersécurité (NIS2)</a> », 18 octobre 2024.
+        
+      </li>
+    
+      <li id="src-ce-2025-pqc">
+        <span class="badge badge--fiab-A" title="Fiabilité de la source (voir la charte)">A</span>
+        Commission européenne, « <a href="https://digital-strategy.ec.europa.eu/en/news/eu-reinforces-its-cybersecurity-post-quantum-cryptography" rel="noopener external">EU reinforces its cybersecurity with post-quantum cryptography</a> », 23 juin 2025 <small>[en]</small>.
+        <small class="biblio__note">Feuille de route coordonnée de transition vers la cryptographie post-quantique.</small>
+      </li>
+    
+    </ol>
+  </section>
+  
+  
+  
+  
+  
+  
+  
+  <section class="voiraussi"><h2>Voir aussi</h2><ul><li><a href="/1007/dossiers/belgacom-2013/">Belgacom et l&#39;« Operation Socialist »</a></li><li><a href="/1007/dossiers/apt31-parlementaires-2024/">Des parlementaires belges visés par APT31</a></li><li><a href="/1007/analyses/hors-de-l-etat/">Évaluation : hors de l&#39;État</a></li><li><a href="/1007/acteurs/sgrs/">Fiche : SGRS</a></li></ul></section>
+  
+  <p class="fiche__contribuer"><a href="https://github.com/ouaisfieu/1007/edit/main/src/themes/cyber.md">Proposer une correction</a> — une erreur, une source manquante ? Le contenu est ouvert aux contributions.</p>
+</article>
+
+</main>
+<footer class="pied">
+  <div class="marquage marquage--pied">NON CLASSIFIÉ — SOURCES OUVERTES</div>
+  <p><strong>1007</strong> est un projet pédagogique indépendant fondé exclusivement sur des sources ouvertes. Il n'est lié à aucun service de renseignement. Les personnes citées dans des procédures en cours sont présumées innocentes. <a href="/1007/a-propos/">Charte éditoriale</a> · <a href="/1007/glossaire/">Glossaire</a> · <a href="https://github.com/ouaisfieu/1007">Code source</a></p>
+</footer>
+<div class="infobulle" role="tooltip" hidden=""></div>
+<script src="/1007/assets/js/site.js" defer=""></script>
+
+</body>
+</html>

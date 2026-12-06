@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils interactifs · 1007 — Le renseignement vu de Bruxelles</title>
+<meta name="description" content="Calibrer sa perception des probabilités, coter une source, pratiquer l&#39;analyse des hypothèses concurrentes sur un cas fictif.">
+<link rel="stylesheet" href="/1007/assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>◉</text></svg>">
+
+</head>
+<body data-base="/1007/">
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<div class="marquage" role="note">NON CLASSIFIÉ — SOURCES OUVERTES</div>
+<header class="entete">
+  <a class="logo" href="/1007/"><span class="logo__num">1007</span><span class="logo__txt">Le renseignement vu de Bruxelles</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav" aria-label="Navigation principale">
+    
+    <a href="/1007/">Briefing</a>
+    
+    <a href="/1007/dossiers/">Dossiers</a>
+    
+    <a href="/1007/themes/">Thèmes</a>
+    
+    <a href="/1007/analyses/">Analyses</a>
+    
+    <a href="/1007/acteurs/">Acteurs</a>
+    
+    <a href="/1007/comparer/">Comparer</a>
+    
+    <a href="/1007/vulnerabilites/">Vulnérabilités</a>
+    
+    <a href="/1007/prospective/">Prospective</a>
+    
+    <a href="/1007/cadre-legal/">Cadre légal</a>
+    
+    <a href="/1007/chronologie/">Chronologie</a>
+    
+    <a href="/1007/carte/">Carte</a>
+    
+    <a href="/1007/reseaux/">Réseaux</a>
+    
+    <a href="/1007/methode/">Méthode</a>
+    
+    <a href="/1007/parcours/">Parcours</a>
+    
+    <a href="/1007/outils/" aria-current="page">Outils</a>
+    
+    <a href="/1007/sources/">Sources</a>
+    
+    <a href="/1007/recherche/" class="nav__recherche" aria-label="Rechercher">⌕</a>
+  </nav>
+</header>
+<main id="contenu" data-pagefind-body="">
+<header class="hero">
+  <p class="fiche__surtitre">Atelier</p>
+  <h1>Outils de l'analyste</h1>
+  <p class="chapo">Trois exercices pour pratiquer ce que la <a href="/1007/methode/">méthodologie</a> décrit. Tout se passe dans votre navigateur : rien n'est enregistré ni envoyé.</p>
+</header>
+
+<section class="outil" id="calibration">
+  <h2>1. Calibrer les mots de l'incertitude</h2>
+  <p>Pour chaque expression, indiquez la probabilité (en %) qu'elle évoque pour vous, puis comparez avec l'échelle utilisée sur ce site (<a href="/1007/methode/probabilites/">ICD 203</a>). Les lecteurs donnent souvent des valeurs très différentes aux mêmes mots, et c'est précisément le problème que Sherman Kent voulait résoudre.</p>
+  <div id="calib-zone"></div>
+  <p><button type="button" id="calib-go">Comparer</button></p>
+  <div id="calib-res" class="resultat" hidden="" aria-live="polite"></div>
+</section>
+
+<section class="outil" id="cotation">
+  <h2>2. Coter une information (code de l'Amirauté)</h2>
+  <p>Choisissez un cas, évaluez la source et l'information, puis comparez avec la cotation proposée.</p>
+  <label>Cas : <select id="cot-cas"></select></label>
+  <p id="cot-texte"></p>
+  <label>Fiabilité de la source : <select id="cot-src"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></label>
+  <label>Crédibilité de l'information : <select id="cot-info"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+  <p><button type="button" id="cot-go">Voir la cotation proposée</button></p>
+  <div id="cot-res" class="resultat" hidden="" aria-live="polite"></div>
+</section>
+
+<section class="outil" id="ach">
+  <h2>3. Analyse des hypothèses concurrentes : le cas « Atomium »</h2>
+  <p><strong>⚠ Cas entièrement fictif</strong>, construit pour l'exercice à partir de schémas observés dans des affaires publiques. Toute ressemblance avec des personnes ou organisations réelles serait fortuite.</p>
+  <details open="">
+    <summary>Le scénario</summary>
+    <p>Léa, assistante d'un eurodéputé membre de la commission de l'industrie, est contactée sur un réseau professionnel par « K-Insights », un cabinet de conseil se présentant comme basé à Dubaï. Le cabinet lui propose 800 € par mois pour des « notes de contexte » sur les négociations en cours sur un règlement relatif aux semi-conducteurs. Le consultant qui la rencontre dans un café du quartier européen se montre très bien informé, insiste sur la discrétion et suggère que son eurodéputé pourrait déposer un amendement « de bon sens » préparé par le cabinet.</p>
+  </details>
+  <p>Pour chaque élément, indiquez s'il est <strong>C</strong>ohérent, <strong>I</strong>ncohérent ou <strong>N</strong>eutre avec chaque hypothèse. Le décompte des incohérences se met à jour automatiquement : l'hypothèse la moins contredite est surlignée.</p>
+  <div class="ach"><table id="ach-table"></table></div>
+  <p><button type="button" id="ach-corrige" class="secondaire">Comparer avec une proposition de corrigé</button></p>
+  <div id="ach-res" class="resultat" hidden="" aria-live="polite"></div>
+</section>
+<script src="/1007/assets/js/outils.js" defer=""></script>
+
+</main>
+<footer class="pied">
+  <div class="marquage marquage--pied">NON CLASSIFIÉ — SOURCES OUVERTES</div>
+  <p><strong>1007</strong> est un projet pédagogique indépendant fondé exclusivement sur des sources ouvertes. Il n'est lié à aucun service de renseignement. Les personnes citées dans des procédures en cours sont présumées innocentes. <a href="/1007/a-propos/">Charte éditoriale</a> · <a href="/1007/glossaire/">Glossaire</a> · <a href="https://github.com/ouaisfieu/1007">Code source</a></p>
+</footer>
+<div class="infobulle" role="tooltip" hidden=""></div>
+<script src="/1007/assets/js/site.js" defer=""></script>
+
+</body>
+</html>
